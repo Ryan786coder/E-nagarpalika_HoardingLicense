@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2025-09-11 15:59:59.766971",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-10-30 19:09:43.676041",
+ "modified_by": "Administrator",
+ "module": "Road Cutting",
+ "name": "application-for-road",
+ "owner": "Administrator",
+ "page_name": "application-for-road",
+ "roles": [
+  {
+   "role": "Road Cutting Clerk"
+  },
+  {
+   "role": "Road Cutting HOD"
+  },
+  {
+   "role": "Road Cutting Inspector"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Road Cutting Action Item "
+}

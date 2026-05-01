@@ -1,0 +1,144 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"XcLp-Zw5tp\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Fire Extinguisher</span>\",\"col\":12}},{\"id\":\"QcZF4Hyx9Q\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Fire Extinguisher Status Count Card\",\"col\":12}},{\"id\":\"fWR2YjrnTS\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Fire Extinguisher Pending Applications\",\"col\":12}},{\"id\":\"iE3uUWGTuz\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk\",\"col\":4}},{\"id\":\"1Lq5Dwf3es\",\"type\":\"card\",\"data\":{\"card_name\":\"Registration & Work\",\"col\":4}},{\"id\":\"4zVRgXUusS\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Report\",\"col\":4}}]",
+ "creation": "2025-10-22 14:29:14.144602",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Fire Extinguisher Status Count Card",
+   "label": "Fire Extinguisher Status Count Card"
+  },
+  {
+   "custom_block_name": "Fire Extinguisher Pending Applications",
+   "label": "Fire Extinguisher Pending Applications"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Fire Extinguisher",
+ "links": [
+  {
+   "card_icon": "recommend",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Report",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#2F9BB2",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection Report",
+   "link_count": 0,
+   "link_to": "service-collection-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "add_notes",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#169439",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 0,
+   "link_to": "sor-cash-desk",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duplicate Receipt",
+   "link_count": 0,
+   "link_to": "services-duplicate-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "select_check_box",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registration & Work",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#ABA632",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "New",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Request",
+   "link_count": 0,
+   "link_to": "Request for Fire Extinguisher",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Item",
+   "link_count": 0,
+   "link_to": "fireextiguisher-acti",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-11-11 11:25:41.526112",
+ "modified_by": "Administrator",
+ "module": "Fire Extinguisher",
+ "name": "Fire Extinguisher",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Fire Extinguisher Clerk"
+  },
+  {
+   "role": "Fire Extinguisher HOD"
+  }
+ ],
+ "sequence_id": 74.0,
+ "shortcuts": [],
+ "title": "Fire Extinguisher"
+}

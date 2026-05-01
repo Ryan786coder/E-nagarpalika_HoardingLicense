@@ -1,0 +1,134 @@
+{
+ "actions": [],
+ "autoname": "MVD.##########",
+ "creation": "2025-10-01 15:17:57.569166",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9fba",
+  "ulb_city_code",
+  "application_id",
+  "collection_id",
+  "transaction_id",
+  "is_cleared",
+  "column_break_biiz",
+  "approval_issue_date",
+  "permission_charges",
+  "other_charges",
+  "total_amount",
+  "is_system_generated"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9fba",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "search_index": 1
+  },
+  {
+   "fieldname": "collection_id",
+   "fieldtype": "Link",
+   "label": "Collection ID",
+   "options": "Movie Shooting Collection"
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Link",
+   "label": "Transaction ID",
+   "options": "Marriage Certificate Cash Desk"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cleared",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Cleared"
+  },
+  {
+   "fieldname": "column_break_biiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approval_issue_date",
+   "fieldtype": "Date",
+   "label": "Approval Issue Date"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Movie Shooting ID",
+   "options": "Movie Shooting Permission",
+   "read_only": 1,
+   "reqd": 1,
+   "set_only_once": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "permission_charges",
+   "fieldtype": "Currency",
+   "label": "Permission Charges"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Currency",
+   "label": "Other Charges"
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-16 15:59:36.052561",
+ "modified_by": "Administrator",
+ "module": "Movie Shooting",
+ "name": "Movie Shooting Demand",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Movie Shooting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Movie Shooting Clerk",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

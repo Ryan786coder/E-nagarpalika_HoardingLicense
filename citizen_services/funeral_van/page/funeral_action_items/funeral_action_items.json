@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-08-25 14:10:13.447344",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-08-25 14:10:13.447344",
+ "modified_by": "Administrator",
+ "module": "Funeral van",
+ "name": "funeral-action-items",
+ "owner": "Administrator",
+ "page_name": "funeral-action-items",
+ "roles": [
+  {
+   "role": "Funeral Clerk"
+  },
+  {
+   "role": "Funeral HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Funeral Action Items"
+}

@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Tree Cutting Certificate</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+		rel="stylesheet"> -->
+	<style>
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+
+			body {
+				background-color: #fff;
+				font-family: "Inter", sans-serif;
+				margin: 0;
+				padding: 0;
+			}
+
+			@page {
+				size: A4;
+				margin: 5mm; /* Reduced margin for print */
+			}
+
+			.page-container {
+				position: relative;
+				width: 100%;
+				height: 100vh;
+				background: url("{{ borderimage }}") no-repeat center center;
+				background-size: 100% 100%;
+				margin: 0;
+				padding: 10mm; /* Add spacing between border and content */
+				overflow: hidden;
+				border: none;
+			}
+
+			.certificate {
+				background: transparent;
+				width: 100%;
+				height: 100%;
+				padding: 0;
+				border-radius: 0;
+				display: flex;
+				flex-direction: column;
+			}
+
+			.page-container.single-page {
+				page-break-after: auto;
+			}
+
+			.page-container:last-child {
+				page-break-after: auto;
+			}
+
+			.certificate-content {
+				position: relative;
+				z-index: -1;
+				width: 100%;
+				height: 100%;
+				overflow: hidden;
+			}
+
+			.single-page .certificate {
+				min-height: auto;
+			}
+
+			.certificate-header {
+				text-align: center;
+				margin-top: 10px;
+			}
+
+			.certificate-header img {
+				width: 60px;
+				height: 60px;
+			}
+
+			.certificate-header h2 {
+				margin: 5px 0;
+				font-size: 18px;
+			}
+
+			.certificate-header p {
+				font-size: 12px;
+				margin: 2px 0;
+			}
+
+			.certificate-table,
+			.certificate-table-top,
+			.certificate-table-item {
+				width: 100%;
+				border-collapse: collapse;
+			}
+
+			.certificate-table {
+				margin-top: 10px;
+			}
+
+			.certificate-table th,
+			.certificate-table td {
+				padding: 4px;
+				text-align: left;
+				font-size: 12px;
+			}
+
+			.certificate-table-top {
+				margin-top: 5px;
+				background-color: #F2F3F4;
+				border-top: 1px solid #000;
+				border-bottom: 1px solid #000;
+			}
+
+			.certificate-table-top th,
+			.certificate-table-top td {
+				text-align: center;
+				font-size: 12px;
+				background-color: rgb(231, 231, 231);
+				padding: 4px 2px;
+			}
+
+			.certificate-table-item {
+				margin-top: 10px;
+			}
+
+			.certificate-table-item th {
+				background-color: #fff;
+				border-top: 2px solid black;
+				border-bottom: 2px solid black;
+				padding: 6px;
+				text-align: left;
+				font-size: 12px;
+				color: #000;
+			}
+
+			.certificate-table-item td {
+				border-bottom: 1px solid black;
+				padding: 6px;
+				font-size: 12px;
+			}
+
+			.sign-box {
+				width: 150px;
+				height: 100px;
+				border: 1px solid #000;
+				background-color: #f9f9f9;
+				margin-left: 75px;
+				font-size: 14px;
+				color: #333;
+			}
+
+			.notes {
+				font-size: 8px;
+				margin-top: 15px;
+			}
+
+			.notes ol {
+				padding-left: 20px;
+				margin: 5px 0;
+			}
+
+			.footer {
+				width: 100%;
+				overflow: hidden;
+				margin-top: auto;
+				margin-bottom: 10px;
+				padding-top: 20px;
+			}
+
+			.qr-code {
+				float: left;
+				width: 45%;
+				margin-top: 30px;
+			}
+
+			.qr-code img {
+				height: 80px;
+				width: 80px;
+			}
+
+			.footer-text {
+				float: right;
+				width: 50%;
+				text-align: center;
+				margin-top: 20px;
+				font-size: 12px;
+			}
+
+			.font-heading {
+				font-weight: 600;
+				font-size: 13px;
+			}
+
+			.font-value {
+				font-weight: 400;
+				font-size: 13px;
+			}
+
+			.bottom-text {
+				margin-top: 0px;
+			}
+
+			.second-page-content {
+				flex-grow: 1;
+				display: flex;
+				flex-direction: column;
+			}
+
+			.table-container {
+				flex-grow: 1;
+			}
+
+			.bottom-footer {
+				position: absolute;
+				bottom: 0;
+				width: 100%;
+				left: 7px;
+			}
+
+			@media (max-width: 700px) {
+				.page-container {
+					padding: 30px;
+				}
+			}
+
+			@media (max-width: 500px) {
+				.page-container {
+					padding: 20px;
+				}
+
+				.certificate {
+					padding: 10px;
+				}
+			}
+
+			@media print {
+				body {
+					padding: 0;
+					margin: 0;
+				}
+
+				.page-container {
+					width: 100%;
+					height: 100%;
+					padding: 8mm; /* Keep spacing for print */
+					margin: 0;
+					border: none;
+					border-radius: 0;
+					background-size: 100% 100%;
+				}
+
+				.certificate {
+					border-radius: 0;
+				}
+			}
+	</style>
+
+
+</head>
+
+<body>
+	<!-- First Page -->
+<div class="page-container">
+	<div class="certificate-content">
+		<div class="certificate">
+			<div class="certificate-header">
+				<img src="{{ logo_photo }}" alt="State Logo"
+						style="height: 65px; width: 60px; border: 0px solid #ffffff; z-index: 5;" />
+
+				{% set ns = namespace(services=[]) %}
+
+				{% for row in items %}
+					{% if row.type_of_service and row.type_of_service not in ns.services %}
+						{% set _ = ns.services.append(row.type_of_service) %}
+					{% endif %}
+				{% endfor %}
+				
+
+				<h1>
+					<span style="font-family: serif; font-weight: lighter; font-size: 18px;">Government of Madhya Pradesh</span>
+					<span style="font-size: 18px; font-weight: bold;"> / मध्य प्रदेश शासन, भारत</span>
+				</h1>
+				<p style="font-weight: bolder; font-size: 12px; margin-top: 6px;">उद्यान विभाग</p>
+				{% if "Tree Transplant" in ns.services and "Tree Cutting" in ns.services and "Tree Trimming" in ns.services %}
+					<h4>
+						<span style="font-family: serif; font-weight: normal;">
+							वृक्ष को काटकर गिराने एवं <br>
+							वृक्ष प्रत्यारोपण की अनुमति
+						</span>
+					</h4>
+
+				{% elif "Tree Transplant" in ns.services and "Tree Cutting" in ns.services%}
+					<h4>
+						<span style="font-family: serif; font-weight: normal;">
+							वृक्ष को काटकर गिराने एवं <br>
+							वृक्ष प्रत्यारोपण की अनुमति
+						</span>
+					</h4>
+
+				{% elif "Tree Transplant" in ns.services and "Tree Trimming" in ns.services%}
+					<h4>
+						<span style="font-family: serif; font-weight: normal;">
+							वृक्ष को काटकर गिराने एवं <br>
+							वृक्ष प्रत्यारोपण की अनुमति
+						</span>
+					</h4>
+
+				{% elif "Tree Cutting" in ns.services and "Tree Trimming" in ns.services %}
+					<h4>
+						<span style="font-family: serif; font-weight: normal;">
+							वृक्ष को काटकर गिराने की अनुमति
+						</span>
+					</h4>
+
+				{% elif "Tree Transplant" in ns.services %}
+					<h4>
+						<span style="font-family: serif; font-weight: normal;">
+							वृक्ष प्रत्यारोपण की अनुमति
+						</span>
+					</h4>
+
+				{% elif "Tree Cutting" in ns.services %}
+					<h4>
+						<span style="font-family: serif; font-weight: normal;">
+							वृक्ष को काटकर गिराने की अनुमति
+						</span>
+					</h4>
+
+				{% elif "Tree Trimming" in ns.services %}
+					<h4>
+						<span style="font-family: serif; font-weight: normal;">
+							वृक्ष को काटकर गिराने की अनुमति
+						</span>
+					</h4>
+
+				{% endif %}
+
+
+					 <h2><span style="text-align: center;">{{select_ulbcity}}-({{ulb_code}})</span></h2>
+					
+			</div>
+			<table style="width:100%;">
+			 <tr>
+				<td style="padding-bottom: 10px;" colspan="2">
+					क्रमांक : {{application_id}}/{{ frappe.utils.now_datetime().year }}
+				</td>
+				<td style="padding-bottom: 10px;">
+					प्रमाणपत्र जारी दिनांक - {{ frappe.utils.formatdate(frappe.utils.nowdate(), "MMM dd, yyyy") }}
+				</td>
+			</tr>
+
+			<tr>
+				<td style="padding-bottom: 10px;">
+					<strong>प्रति,</strong><br>{{applicant_name}}
+				</td>
+			</tr>
+
+			<tr>
+				<td style="padding-bottom: 10px;"></td>
+			</tr>
+
+			{% if "Tree Transplant" in ns.services and "Tree Cutting" in ns.services and "Tree Trimming" in ns.services %}
+				<tr>
+					<td style="padding-bottom: 10px;">
+						<strong>
+							विषय: वृक्ष की कटाई / छंटाई एवं वृक्ष प्रत्यारोपण हेतु अनुमति
+						</strong>
+					</td>
+				</tr>
+
+				{% elif "Tree Transplant" in ns.services and "Tree Cutting" in ns.services %}
+				<tr>
+					<td style="padding-bottom: 10px;">
+						<strong>
+							विषय: वृक्ष की कटाई / छंटाई एवं वृक्ष प्रत्यारोपण हेतु अनुमति
+						</strong>
+					</td>
+				</tr>
+
+				{% elif "Tree Transplant" in ns.services and "Tree Trimming" in ns.services %}
+				<tr>
+					<td style="padding-bottom: 10px;">
+						<strong>
+							विषय: वृक्ष की कटाई / छंटाई एवं वृक्ष प्रत्यारोपण हेतु अनुमति
+						</strong>
+					</td>
+				</tr>
+
+				{% elif "Tree Cutting" in ns.services and "Tree Trimming" in ns.services %}
+				<tr>
+					<td style="padding-bottom: 10px;">
+						<strong>
+							विषय: वृक्ष की कटाई / छंटाई हेतु अनुमति
+						</strong>
+					</td>
+				</tr>
+
+				{% elif "Tree Transplant" in ns.services %}
+				<tr>
+					<td style="padding-bottom: 10px;">
+						<strong>
+							विषय: वृक्ष प्रत्यारोपण हेतु अनुमति
+						</strong>
+					</td>
+				</tr>
+
+				{% elif "Tree Cutting" in ns.services %}
+				<tr>
+					<td style="padding-bottom: 10px;">
+						<strong>
+							विषय: वृक्ष की कटाई / छंटाई हेतु अनुमति
+						</strong>
+					</td>
+				</tr>
+
+				{% elif "Tree Trimming" in ns.services %}
+				<tr>
+					<td style="padding-bottom: 10px;">
+						<strong>
+							विषय: वृक्ष की कटाई / छंटाई हेतु अनुमति
+						</strong>
+					</td>
+				</tr>
+				{% endif %}
+
+
+				<tr>
+					<td style="padding-bottom: 10px;" colspan="2"><strong>संदर्भ:</strong> आपका पत्र क्रमांक {{application_id}}</td>
+					<td>आवेदन दिनांक - {{creation}}</td>
+				</tr>
+				<tr>
+					<td></td>
+				</tr>
+			</table>
+			<hr>
+			<br>
+			<div style="font-family: 'Noto Sans Devanagari', 'Mangal', sans-serif; line-height: 1.6;">
+					<p>
+						उपरोक्त संदर्भित पत्र के माध्यम से आपके द्वारा 
+						<em>म.प्र. वृक्षों का संरक्षण (नगरीय क्षेत्र) अधिनियम - 2001</em> के 
+						नियमों के पालन में निगम प्रशासन को आवेदन प्रस्तुत कर नगर क्षेत्र 
+						{{select_ulbcity}} में स्थित कुल 
+						{% if "Tree Transplant" in ns.services and "Tree Cutting" in ns.services and "Tree Trimming" in ns.services %}
+							<strong>{{ total_no_of_trees }} वृक्षों की कटाई / छंटाई</strong> एवं
+							<strong>प्रत्यारोपण</strong>
+
+						{% elif "Tree Transplant" in ns.services and "Tree Cutting" in ns.services %}
+							<strong>{{ total_no_of_trees }} वृक्षों की कटाई / छंटाई</strong> एवं
+							<strong>प्रत्यारोपण</strong>
+
+						{% elif "Tree Transplant" in ns.services and "Tree Trimming" in ns.services %}
+							<strong>{{ total_no_of_trees }} वृक्षों की कटाई / छंटाई</strong> एवं
+							<strong>प्रत्यारोपण</strong>
+
+						{% elif "Tree Cutting" in ns.services and "Tree Trimming" in ns.services %}
+							<strong>{{ total_no_of_trees }} वृक्षों की कटाई / छंटाई</strong>
+
+						{% elif "Tree Transplant" in ns.services %}
+							<strong>{{ total_no_of_trees }} वृक्षों का प्रत्यारोपण</strong>
+
+						{% elif "Tree Cutting" in ns.services %}
+							<strong>{{ total_no_of_trees }} वृक्षों की कटाई / छंटाई</strong>
+
+						{% elif "Tree Trimming" in ns.services %}
+							<strong>{{ total_no_of_trees }} वृक्षों की कटाई / छंटाई</strong>
+						{% endif %}
+
+						के 
+						संबंध में कारण पत्र संलग्न किया गया था।
+					</p>
+					<br>
+					<p>
+						प्रकरण जांच एवं परीक्षण के उपरांत <strong>अधिकृत / वृक्ष अधिकारी</strong> द्वारा 
+						दिनांक — {{ frappe.utils.formatdate(frappe.utils.nowdate(), "MMM dd, yyyy") }} को सक्षम स्वीकृति प्रदान की गई है, जो निम्नलिखित शर्तों के 
+						अधीन जारी की जा रही है:
+					</p>
+					<br>
+					<div style="counter-reset: item; padding-left: 20px;">
+						
+						<div>1. कोई भी व्यक्ति तत्समय प्रचलित किसी रूढ़ि, प्रथा, संविदा या स्थानीय विधि के होते हुए भी नगर क्षेत्र के भीतर स्थित किसी भूमि में, चाहे वह उसके स्वामित्व की ही क्यों न हो, इस अधिनियम के उपबंधों के बिना किसी वृक्ष को काटकर नहीं गिरा सकेगा या वृक्ष को क्षति नहीं पहुँचाएगा।</div>
+						<div>2. म.प्र. वृक्षों का संरक्षण (नगरीय क्षेत्र) अधिनियम - 2001 के अंतर्गत बिंदु क्रमांक 6 के खंड-2 में वर्णित परिस्थितियों के आधार पर नियमानुसार अनुमति प्रदान की जा रही है।</div>
+						<div>3. इस अनुमति पत्र के अनुसार आवेदक अपने केवल निजी उपयोग हेतु परिवहन अनुमति पत्र नियमानुसार प्राप्त कर सकेगा।</div>
+						<div>4. वृक्ष काटने के पूर्व यदि विद्युत लाइन है तो विद्युत विभाग से अनुमति लेना अनिवार्य होगा।</div>
+						<div>5. वृक्ष संबंधित जानकारी संलग्न है।</div>
+					</div>
+		</div>
+
+
+			
+			<hr>
+
+			<div style="width: 100%; margin-top: 15px; font-size: 10px;">
+
+				<table style="width: 100%; margin-top: 12px; border-collapse: collapse;">
+					<tr>
+						<!-- QR box (centered inside left cell) -->
+						<td style="width: 50%; vertical-align: middle; text-align: left; padding-left: 20px;">
+							<div style="
+									width: 90px;
+									height: 90px;
+									display: inline-block;">
+								<img src="{{ qr_code }}" alt="QR Code" style="width: 100%; height: 100%; object-fit: contain;">
+							</div>
+						</td>
+
+
+						<!-- Signature box -->
+						<td style="width: 50%; text-align: right; vertical-align: top; padding-right: 30px;">
+							<div style="width: 120px; height: 100px; display: inline-block; padding: 6px; box-sizing: border-box;">
+								<table style="width: 100%; font-size: 10px; border-collapse: collapse;">
+									</tr>
+								</table>
+							</div>
+								<p style="font-weight: 600; font-size: 14px; margin: 0 0 4px; text-align: center; padding-left: 150px;">E-sign</p>
+						</td>
+					</tr>
+				</table>
+
+
+				<p style="margin: 6px 0; margin-top: 20px; font-size: 9.2px; font-weight: bold; text-align: center;">
+					Location of Tree Cutting : {{houseplot_no or ''}} , {{road_name or ''}} , {{colony or ''}} , Ward: {{ward or ''}} WARD
+				</p>
+				<br><br>
+				<table style="border:1px solid black;border-collapse: collapse;">
+						 <tr style="border:1px solid black;">
+								<th style="width: 5%;border:1px solid black;">Sr. No.</th>
+								<th style="width: 15%;border:1px solid black;">Serial Transaction No.</th>
+								<th style="width: 15%;border:1px solid black;">Type of Service</th>
+								<th style="width: 15%;border:1px solid black;">No. of Trees</th>
+								<th style="width: 15%;border:1px solid black;">Species</th>
+								<th style="width: 15%;border:1px solid black;">Reason for Tree Cutting</th>
+								<th style="width: 15%;border:1px solid black;">Girth (1.37m above the ground)</th>
+							</tr>
+						</thead>
+						<tbody style="text-align:center;">
+							{% for row in items %}
+							<tr style="border:1px solid black;">
+								<td style="border:1px solid black;">{{ loop.index }}</td>
+								<td style="border:1px solid black;">{{ application_id or '' }}</td>
+								<td style="border:1px solid black;">{{ row.type_of_service or '' }}</td>
+								<td style="border:1px solid black;">{{row.noof_tree or ''}}</td>
+								<td style="border:1px solid black;">{{ row.species or '' }}</td>
+								<td style="border:1px solid black;">{{ row.reason_of_tree_cutting or '' }}</td>
+								<td style="border:1px solid black;">{{ row.girth or '' }}</td>
+							</tr>
+							{% endfor %}
+						</tbody>
+				</table>
+			</div>
+			<div style="font-size: 14px; line-height: 1.6;">
+				<strong>Verified Tree(s) Details :</strong><br>
+				<strong>वृक्ष कटाई हेतु शर्तें :</strong><br><br>
+
+				<div>1. वृक्ष को काटने अथवा छटाई करने से किसी अन्य सार्वजनिक अथवा निजी संपत्ति को क्षति न हो यह सुनिश्चित करने की सम्पूर्ण जिम्मेदारी आवेदक की होगी।</div>
+				<div>2. केवल स्वीकृत वृक्षों को ही काटा अथवा छांटा जायेगा।</div>
+				<div>3. आवेदन में दी गई किसी भी जानकारी के असत्य, त्रुटिपूर्ण पाए जाने पर अथवा मध्य प्रदेश वृक्षों का संरक्षण (नगरीय क्षेत्र) अधिनियम-2001 एवं मध्य प्रदेश वृक्षों का संरक्षण (नगरीय क्षेत्र) नियम, 2002 की किसी भी धारा अथवा नियम का उल्लंघन होने पर स्वीकृति स्वतः निरस्त मानी जाएगी।</div>
+				<div>4. आवेदक इस स्वीकृति के अधीन प्रस्तावित भूमि में वृक्ष लगाने हेतु बाध्य होगा तथा यथास्थिति आदेश या निर्देश की प्राप्ति की तिथि से तीस दिनों के भीतर प्रारंभिक कार्य (तैयारी) शुरू करेगा और ऐसे आदेश या निर्देश के अनुसार आगामी या अनुगामी वर्षा ऋतु में या बढ़ाए गए समय के भीतर वृक्षारोपण करेगा। वृक्ष अधिकारी आवश्यकता होने पर वृक्षारोपण करवा सकेगा और उसकी लागत बकाया के रूप में वसूल सकेगा।</div>
+				<div>5. यह अनुमति पत्र जारी दिनांक से भू-राजस्व वर्ष के 30 दिवस की कार्यवाही तक वैध है।</div>
+				<div>6. स्वीकृति के क्रम में वृक्ष अधिकारी तथा निकाय के अन्य अधिकारी को भूमि पर प्रवेश कर निरीक्षण करने, जांच करने तथा साक्ष्य ग्रहण करने व अभिलेख करने की शक्ति होगी। राज्य सरकार अधिसूचना द्वारा वृक्ष अधिकारी एवं अन्य अधिकारियों को निम्न शक्तियाँ प्रदान कर सकती है —</div>
+				<div style="margin-left: 20px;">
+					(क) किसी भूमि पर प्रवेश कर सर्वेक्षण, सीमांकन करने तथा उसका मानचित्र (नक्शा) बनाने की शक्ति।<br>
+					(ख) इस अधिनियम के अधीन अपराध की जांच करने तथा ऐसी जांच के क्रम में साक्ष्य ग्रहण करने व अभिलेख करने की शक्ति।
+				</div>
+				<div>7. अधिनियम एवं नियमों के अधीन कोई अपराध पाए जाने पर यदि वृक्ष अधिकारी या किसी वन अधिकारी को यह विश्वास करने का कारण है कि किसी वृक्ष के संबंध में मध्य प्रदेश वृक्षों का संरक्षण (नगरीय क्षेत्र) अधिनियम-2001 एवं नियम, 2002 के अधीन अपराध किया गया है, तो वह संबंधित वृक्ष या उसके भाग को तथा काटने में प्रयुक्त औजारों एवं उपकरणों सहित अधिग्रहण कर सकेगा। जब वन अधिकारी द्वारा अधिग्रहण किया जाता है, तो वह मामला आगे की कार्यवाही के लिए वृक्ष अधिकारी को अग्रेषित करेगा।</div>
+				<div>8. समय-समय पर शासन अथवा निकाय द्वारा जारी अन्य निर्देशों का पालन करना अनिवार्य होगा।</div>
+			</div>
+
+
+		</div>
+	</div>
+</div>
+
+
+</html>

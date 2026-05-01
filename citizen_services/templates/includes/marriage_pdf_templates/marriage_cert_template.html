@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 13px;
+            margin: 20px;
+            background-color: white;
+            color: #333;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+
+        th {
+            background-color: #eee;
+        }
+
+        img {
+            max-width: 100px;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        @media print {
+            img {
+                max-width: 100px;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h2>Marriage Certificate Registration Report</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Application No.</th>
+            <th>Groom Name</th>
+            <th>Bride Name</th>
+            <th>Date of Marriage</th>
+            <th>Application Date</th>
+            <th>Groom UID SSSM ID No.</th>
+            <th>Bride UID SSSM ID No.</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for app in applications %}
+        <tr>
+            <td>{{ app.name }}</td>
+            <td>
+                {% if app.groom_first_name or app.groom_middle_name or app.groom_last_name %}
+                    {{ app.groom_first_name or '' }}
+                    {{ app.groom_middle_name or '' }}
+                    {{ app.groom_last_name or '' }}
+                {% endif %}
+            </td> 
+            <td>
+                {% if app.bride_first_name or app.bride_middle_name or app.bride_last_name %}
+                    {{ app.bride_first_name or '' }}
+                    {{ app.bride_middle_name or '' }}
+                    {{ app.bride_last_name or '' }}
+                {% endif %}
+            </td>           
+            <td>{{app.date_of_marriage or ''}}</td>
+            <td>{{ app.creation.strftime('%d/%m/%Y') if app.creation else '' }}</td>
+            <td>{{app.bride_samagra}}</td>
+            <td>{{app.groom_samagra}}</td>
+            <td>{{ app.workflow_state or '' }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+</body>
+</html>

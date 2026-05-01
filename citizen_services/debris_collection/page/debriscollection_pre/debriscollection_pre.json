@@ -1,0 +1,25 @@
+{
+ "content": null,
+ "creation": "2025-09-26 12:52:11.708586",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-09-26 12:52:11.708586",
+ "modified_by": "Administrator",
+ "module": "Debris Collection",
+ "name": "debriscollection-pre",
+ "owner": "Administrator",
+ "page_name": "debriscollection-pre",
+ "roles": [
+  {
+   "role": "Debris Collection Clerk"
+  },
+  {
+   "role": "Debris Collection HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

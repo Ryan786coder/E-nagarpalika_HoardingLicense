@@ -1,0 +1,1253 @@
+{
+ "actions": [],
+ "autoname": "TCA-.YY.-.##########.",
+ "creation": "2025-10-07 11:48:46.452335",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "applicant_location_details_tab",
+  "is_legacy",
+  "section_break_uzts",
+  "select_ulbcity",
+  "ulb_name",
+  "posting_date",
+  "column_break_jdwl",
+  "requesting_authority",
+  "type_of_service",
+  "company_details_section",
+  "company_name",
+  "column_break_zzsc",
+  "gst_number",
+  "column_break_ljjs",
+  "department_details_section",
+  "organisation_name",
+  "column_break_pvvc",
+  "department_name",
+  "column_break_hdww",
+  "contact_person",
+  "section_break_jpfd",
+  "first_name",
+  "mobile_number",
+  "address",
+  "column_break_eiyy",
+  "middle_name",
+  "alternate_mobile_no",
+  "landmark",
+  "column_break_caki",
+  "last_name",
+  "concatenation_name",
+  "email_address",
+  "pin_code",
+  "office_address_section",
+  "office_address",
+  "column_break_zmki",
+  "office_landmark",
+  "column_break_pdyw",
+  "office_pin_code",
+  "description_of_road_section",
+  "houseplot_no",
+  "colony",
+  "specify",
+  "column_break_vrer",
+  "road_name",
+  "district",
+  "district_name",
+  "column_break_eeio",
+  "ward",
+  "khasra_no",
+  "colony_name",
+  "column_break_eion",
+  "zone",
+  "patwari_halka_no",
+  "section_break_xsvm",
+  "transplant_address",
+  "transplant_district",
+  "column_break_zwxm",
+  "transplant_ward",
+  "column_break_zqde",
+  "transplant_zone",
+  "details_of_destination",
+  "transported_address",
+  "transported_district",
+  "column_break_hmjb",
+  "transported_ward",
+  "column_break_uxqj",
+  "transported_zone",
+  "details_of_vehicle_section",
+  "type_of_vehicle",
+  "proposed_date_of_transport",
+  "column_break_zlyt",
+  "registration_no",
+  "column_break_ztjc",
+  "no_of_trip_required",
+  "column_break_jkjx",
+  "makemodel",
+  "tree_afforestation_tab",
+  "items_details_section",
+  "column_break_fplx",
+  "items",
+  "tree_details_section",
+  "total_no_of_trees",
+  "compensatory_afforestation_section",
+  "afforestation_proposed_by_self",
+  "column_break_wzfl",
+  "pay_to_ulb_for_afforestation",
+  "column_break_rmhc",
+  "land_details_for_compensatory_plantation_section",
+  "location_of_sale",
+  "column_break_olzc",
+  "area_available_for_planting",
+  "column_break_wvke",
+  "nature_of_ownership_of_land",
+  "afforestation_attachments",
+  "attachments_documents",
+  "section_break_oqml",
+  "pay_to_ulb",
+  "section_break_vwmg",
+  "timber_details",
+  "section_break_nrfe",
+  "wood_details",
+  "section_break_gcyx",
+  "html_term",
+  "accept_terms",
+  "attachments_tab",
+  "attachments_section",
+  "document_attachment",
+  "public_private_attachment",
+  "preview_final_submission_tab",
+  "amended_from",
+  "review_html",
+  "payment_transaction_details_section",
+  "payment_status",
+  "total_amount",
+  "tree_trimming_charges",
+  "compensatory_afforestation_charges",
+  "column_break_dvty",
+  "mode_of_collection",
+  "tree_cutting_charges",
+  "tree_transplant_charges",
+  "other_charges",
+  "section_break_cquu",
+  "clerk_remarks",
+  "er_remarks",
+  "hod_remarks",
+  "hod_completion_remarks",
+  "section_break_wcve",
+  "column_break_mujq",
+  "column_break_mnxr",
+  "column_break_qyrv",
+  "confirm",
+  "column_break_ybtq",
+  "column_break_fccu",
+  "payments_tab",
+  "application_fee",
+  "section_break_njma",
+  "cash",
+  "column_break_zitb",
+  "upi",
+  "column_break_puqz",
+  "pos",
+  "column_break_iaaj",
+  "cheque",
+  "cheque_approval_section",
+  "is_cheque_approved",
+  "column_break_xiec",
+  "approval_date",
+  "column_break_byxt",
+  "remarks_for_approvalrejection",
+  "section_break_puor",
+  "cheque_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "enp_payment_gateway",
+  "column_break_zmgo",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "epay_mobile_number",
+  "column_break_qdzk",
+  "cheque_drawer_name",
+  "bank_card_name",
+  "epay_bank_date",
+  "column_break_qxaa",
+  "cheque_bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "track_documents_tab",
+  "e_mudra_section",
+  "e_signed",
+  "file",
+  "is_digitally_signed",
+  "certificate_url",
+  "signed_by",
+  "esigned_cerificate_url"
+ ],
+ "fields": [
+  {
+   "fieldname": "applicant_location_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Applicant & Location Details"
+  },
+  {
+   "fieldname": "section_break_uzts",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "select_ulbcity",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB/City",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "select_ulbcity.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "ULB Name"
+  },
+  {
+   "fieldname": "column_break_jdwl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "requesting_authority",
+   "fieldtype": "Select",
+   "label": "Requesting Authority",
+   "options": "\nCitizen\nPublic Sector\nPrivate Sector",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type of Service",
+   "options": "Tree Cutting/Tree Trimming/Tree Transplant\nTree Transit",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "depends_on": "eval:doc.requesting_authority == \"Private Sector\";",
+   "fieldname": "company_details_section",
+   "fieldtype": "Section Break",
+   "label": "Company Details"
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "label": "Company Name",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Private Sector\";"
+  },
+  {
+   "fieldname": "column_break_zzsc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gst_number",
+   "fieldtype": "Data",
+   "label": "GST Number",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Private Sector\";"
+  },
+  {
+   "fieldname": "column_break_ljjs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.requesting_authority == \"Public Sector\";",
+   "fieldname": "department_details_section",
+   "fieldtype": "Section Break",
+   "label": "Department Details"
+  },
+  {
+   "fieldname": "organisation_name",
+   "fieldtype": "Data",
+   "label": "Organisation Name",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Public Sector\";"
+  },
+  {
+   "fieldname": "column_break_pvvc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department_name",
+   "fieldtype": "Data",
+   "label": "Department Name",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Public Sector\";"
+  },
+  {
+   "fieldname": "column_break_hdww",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "A person who will supervise this work",
+   "fieldname": "contact_person",
+   "fieldtype": "Data",
+   "label": "Contact Person",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Public Sector\";"
+  },
+  {
+   "fieldname": "section_break_jpfd",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_eiyy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_caki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "concatenation_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Applicant Name"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "alternate_mobile_no",
+   "fieldtype": "Data",
+   "label": "Alternate Mobile No",
+   "length": 10
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Data",
+   "label": "Landmark",
+   "mandatory_depends_on": "eval: doc.requesting_authority == 'Private Sector' || doc.requesting_authority == 'Public Sector';"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Data",
+   "label": "Pin Code",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval: doc.requesting_authority == 'Private Sector' || doc.requesting_authority == \"Public Sector\";",
+   "fieldname": "office_address_section",
+   "fieldtype": "Section Break",
+   "label": "Company Address"
+  },
+  {
+   "fieldname": "office_address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "mandatory_depends_on": "eval: doc.requesting_authority == 'Public Sector' || doc.requesting_authority == 'Private Sector';"
+  },
+  {
+   "fieldname": "column_break_zmki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "office_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "column_break_pdyw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "office_pin_code",
+   "fieldtype": "Data",
+   "label": "Pin Code",
+   "length": 6,
+   "mandatory_depends_on": "eval: doc.requesting_authority == 'Public Sector' || doc.requesting_authority == 'Private Sector';"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service != \"Tree Transit\";",
+   "fieldname": "description_of_road_section",
+   "fieldtype": "Section Break",
+   "label": "Service Address Details"
+  },
+  {
+   "fieldname": "houseplot_no",
+   "fieldtype": "Data",
+   "label": "House/Plot No.",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "fieldname": "column_break_vrer",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "road_name",
+   "fieldtype": "Data",
+   "label": "Road Name",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";"
+  },
+  {
+   "fetch_from": "district_name.district_name",
+   "fieldname": "district",
+   "fieldtype": "Data",
+   "label": "District",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";"
+  },
+  {
+   "fieldname": "column_break_eeio",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "colony",
+   "fieldtype": "Link",
+   "label": "Colony",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "options": "Colony"
+  },
+  {
+   "fieldname": "khasra_no",
+   "fieldtype": "Data",
+   "label": "Khasra No."
+  },
+  {
+   "fieldname": "column_break_eion",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "patwari_halka_no",
+   "fieldtype": "Data",
+   "label": "Patwari Halka No."
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "fieldname": "section_break_xsvm",
+   "fieldtype": "Section Break",
+   "label": "Details of Location where forest produce is stored"
+  },
+  {
+   "fieldname": "transplant_address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Transit\";"
+  },
+  {
+   "fieldname": "transplant_district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "column_break_zwxm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transplant_ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "column_break_zqde",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transplant_zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "fieldname": "details_of_destination",
+   "fieldtype": "Section Break",
+   "label": "Details of Destination where forest produce is to be Transported"
+  },
+  {
+   "fieldname": "transported_address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Transit\";"
+  },
+  {
+   "fieldname": "transported_district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "column_break_hmjb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transported_ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "column_break_uxqj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transported_zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "fieldname": "details_of_vehicle_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Vehicle"
+  },
+  {
+   "fieldname": "type_of_vehicle",
+   "fieldtype": "Select",
+   "label": "Type of Vehicle",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "options": "\nBullock Cart\nTractor/Trolly\nTruck\nContainer"
+  },
+  {
+   "fieldname": "proposed_date_of_transport",
+   "fieldtype": "Date",
+   "label": "Proposed Date of Transport"
+  },
+  {
+   "fieldname": "column_break_zlyt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "registration_no",
+   "fieldtype": "Data",
+   "label": "Registration No.",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Transit\";"
+  },
+  {
+   "fieldname": "column_break_ztjc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "no_of_trip_required",
+   "fieldtype": "Data",
+   "label": "No. of Trip Required",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Transit\";"
+  },
+  {
+   "fieldname": "column_break_jkjx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "makemodel",
+   "fieldtype": "Data",
+   "label": "Make/Model",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Transit\";"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "depends_on": "eval:doc.requesting_authority == \"Citizen\";",
+   "fieldname": "document_attachment",
+   "fieldtype": "Table",
+   "label": "Document Attachment",
+   "options": "Tree Cutting Document Template"
+  },
+  {
+   "fieldname": "tree_afforestation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tree & Afforestation"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "fieldname": "tree_details_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_no_of_trees",
+   "fieldtype": "Data",
+   "label": "Total No. of Trees"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "items_details_section",
+   "fieldtype": "Section Break",
+   "label": "Tree Details"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "mandatory_depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "options": "Tree Items"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "fieldname": "compensatory_afforestation_section",
+   "fieldtype": "Section Break",
+   "label": "Compensatory Afforestation"
+  },
+  {
+   "default": "0",
+   "fieldname": "afforestation_proposed_by_self",
+   "fieldtype": "Check",
+   "label": "Afforestation Proposed by Self"
+  },
+  {
+   "depends_on": "eval:doc.afforestation_proposed_by_self == 1 && doc.type_of_service == 'Tree Cutting/Tree Trimming/Tree Transplant';",
+   "fieldname": "land_details_for_compensatory_plantation_section",
+   "fieldtype": "Section Break",
+   "label": "Land Details for Compensatory Plantation"
+  },
+  {
+   "fieldname": "location_of_sale",
+   "fieldtype": "Data",
+   "label": "Location of Site",
+   "mandatory_depends_on": "eval:doc.afforestation_proposed_by_self == 1;"
+  },
+  {
+   "fieldname": "column_break_olzc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "area_available_for_planting",
+   "fieldtype": "Data",
+   "label": "Area Available for Planting(in sqm)",
+   "mandatory_depends_on": "eval:doc.afforestation_proposed_by_self == 1;"
+  },
+  {
+   "fieldname": "column_break_wvke",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nature_of_ownership_of_land",
+   "fieldtype": "Data",
+   "label": "Nature of Ownership of Land",
+   "mandatory_depends_on": "eval:doc.afforestation_proposed_by_self == 1;"
+  },
+  {
+   "depends_on": "eval:doc.afforestation_proposed_by_self == 1 && doc.type_of_service == 'Tree Cutting/Tree Trimming/Tree Transplant';",
+   "fieldname": "afforestation_attachments",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "attachments_documents",
+   "fieldtype": "Table",
+   "label": "Attachments Documents",
+   "options": "Tree Cutting Document Template"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "fieldname": "section_break_oqml",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pay_to_ulb_for_afforestation",
+   "fieldtype": "Check",
+   "label": "Pay to ULB for Afforestation"
+  },
+  {
+   "fieldname": "pay_to_ulb",
+   "fieldtype": "HTML",
+   "label": "Pay to ULB"
+  },
+  {
+   "fieldname": "section_break_gcyx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "html_term",
+   "fieldtype": "HTML",
+   "label": "HTML Term"
+  },
+  {
+   "fieldname": "preview_final_submission_tab",
+   "fieldtype": "Tab Break",
+   "label": "Preview & Final Submission"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Tree Cutting Application",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_puor",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "review_html",
+   "fieldtype": "HTML",
+   "label": "Review HTML"
+  },
+  {
+   "fieldname": "section_break_vwmg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "fieldname": "timber_details",
+   "fieldtype": "Table",
+   "label": "Timber Details",
+   "options": "Tree Cutting Timber Details"
+  },
+  {
+   "fieldname": "section_break_nrfe",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "fieldname": "wood_details",
+   "fieldtype": "Table",
+   "label": "Fuel Wood Details",
+   "options": "Tree Cutting Wood Details"
+  },
+  {
+   "depends_on": "eval:doc.requesting_authority == \"Public Sector\" || doc.requesting_authority == \"Private Sector\";",
+   "fieldname": "public_private_attachment",
+   "fieldtype": "Table",
+   "label": "Document Attachment",
+   "options": "Tree Cutting Document Template"
+  },
+  {
+   "fieldname": "payments_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Payments"
+  },
+  {
+   "fieldname": "application_fee",
+   "fieldtype": "Currency",
+   "label": "Application Fee"
+  },
+  {
+   "fieldname": "section_break_njma",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_zitb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "upi",
+   "fieldtype": "Check",
+   "label": "UPI"
+  },
+  {
+   "fieldname": "column_break_puqz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "label": "POS"
+  },
+  {
+   "fieldname": "column_break_iaaj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_date",
+   "fieldtype": "Date",
+   "label": "Cheque Date"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number",
+   "translatable": 1
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Link",
+   "label": "ENP Payment Gateway",
+   "options": "ENP Payment Gateway",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zmgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qdzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_drawer_name",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer Name"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date"
+  },
+  {
+   "fieldname": "column_break_qxaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name"
+  },
+  {
+   "fieldname": "column_break_xiec",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_byxt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks_for_approvalrejection",
+   "fieldtype": "Data",
+   "label": "Remarks for approval and Rejection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_wcve",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_mujq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mnxr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qyrv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval: doc.__islocal || doc.workflow_state == 'Returned by Clerk' || frappe.user_roles.includes('Tree Cutting HOD');",
+   "fieldname": "confirm",
+   "fieldtype": "Button",
+   "label": "Confirm"
+  },
+  {
+   "fieldname": "column_break_ybtq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fccu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:!(doc.__islocal)",
+   "fieldname": "payment_transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Transaction Details"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "Pending\nCompleted\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dvty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "track_documents_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Track Documents"
+  },
+  {
+   "fieldname": "e_mudra_section",
+   "fieldtype": "Section Break",
+   "label": "E Mudra"
+  },
+  {
+   "default": "0",
+   "description": "Set the default value to 1 temporarily; it will be removed once the e-Mudra integration is working properly.",
+   "fieldname": "e_signed",
+   "fieldtype": "Check",
+   "label": "E Signed"
+  },
+  {
+   "fieldname": "file",
+   "fieldtype": "Data",
+   "label": "File"
+  },
+  {
+   "fetch_from": "select_ulbcity.district",
+   "fieldname": "district_name",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "District Name",
+   "options": "District"
+  },
+  {
+   "fieldname": "column_break_wzfl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_rmhc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:![\"Pending\", \"Payment Success\", \"Approved by Clerk\"].includes(doc.workflow_state);",
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount"
+  },
+  {
+   "depends_on": "eval:doc.cheque == 1;",
+   "fieldname": "cheque_approval_section",
+   "fieldtype": "Section Break",
+   "label": "Cheque Approval"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cheque_approved",
+   "fieldtype": "Check",
+   "label": "Is Cheque Approved",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_cquu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "clerk_remarks",
+   "fieldtype": "Small Text",
+   "label": "Clerk Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hod_remarks",
+   "fieldtype": "Small Text",
+   "label": "HOD Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hod_completion_remarks",
+   "fieldtype": "Small Text",
+   "label": "HOD Completion Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tree_cutting_charges",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Tree Cutting Charges"
+  },
+  {
+   "fieldname": "tree_trimming_charges",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Tree Trimming Charges"
+  },
+  {
+   "fieldname": "compensatory_afforestation_charges",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Compensatory Afforestation Charges"
+  },
+  {
+   "fieldname": "tree_transplant_charges",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Tree Transit Charges"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Other Charges"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_digitally_signed",
+   "fieldtype": "Check",
+   "label": "Is Digitally Signed"
+  },
+  {
+   "fieldname": "certificate_url",
+   "fieldtype": "Attach",
+   "label": "Certificate URL"
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Data",
+   "label": "Signed By"
+  },
+  {
+   "fieldname": "esigned_cerificate_url",
+   "fieldtype": "Attach",
+   "label": "E-Signed Certificate URL"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Posting Date"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.is_legacy == 1;",
+   "fieldname": "is_legacy",
+   "fieldtype": "Check",
+   "label": "Is Legacy"
+  },
+  {
+   "depends_on": "eval:doc.colony == \"Others\";",
+   "fieldname": "specify",
+   "fieldtype": "Data",
+   "label": "Specify"
+  },
+  {
+   "fieldname": "column_break_fplx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "accept_terms",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Accept Terms"
+  },
+  {
+   "fieldname": "er_remarks",
+   "fieldtype": "Small Text",
+   "label": "ER Remarks",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "colony.colony",
+   "fieldname": "colony_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Colony Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-12 15:50:43.907009",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting Application",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Clerk",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting HOD",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Inspector",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting ER",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,168 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"dy5xPvUKK7\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Water Tanker</span>\",\"col\":12}},{\"id\":\"28VaZLvbgu\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Water Tanker Supply Status Count Cards\",\"col\":12}},{\"id\":\"hK5go4Wk1n\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Water Tanker Pending Application Card\",\"col\":12}},{\"id\":\"RHVY7xRQyW\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk\",\"col\":4}},{\"id\":\"CdbBmX28ND\",\"type\":\"card\",\"data\":{\"card_name\":\"Registration & Work\",\"col\":4}},{\"id\":\"_mvwL1loMn\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Report\",\"col\":4}}]",
+ "creation": "2025-09-09 17:40:59.077727",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Water Tanker Supply Status Count Cards",
+   "label": "Water Tanker Supply Status Count Cards"
+  },
+  {
+   "custom_block_name": "Water Tanker Pending Application Card",
+   "label": "Water Tanker Pending Application Card"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Water Tanker",
+ "links": [
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Item",
+   "link_count": 0,
+   "link_to": "water-tanker-action-",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "recommend",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Report",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#2F9BB2",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection Report",
+   "link_count": 0,
+   "link_to": "service-collection-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "select_check_box",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registration & Work",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#ABA632",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "New",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Request",
+   "link_count": 0,
+   "link_to": "Request for Water Tanker Supply",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Item",
+   "link_count": 0,
+   "link_to": "water-tanker-action-",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cheque Approval",
+   "link_count": 0,
+   "link_to": "citizen-services-che",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "add_notes",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#169439",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 0,
+   "link_to": "sor-cash-desk",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duplicate Receipt",
+   "link_count": 0,
+   "link_to": "services-duplicate-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-11-19 13:32:38.868935",
+ "modified_by": "Administrator",
+ "module": "Water Tanker",
+ "name": "Water Tanker",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Water Tanker Clerk"
+  },
+  {
+   "role": "Water Tanker HOD"
+  }
+ ],
+ "sequence_id": 66.0,
+ "shortcuts": [],
+ "title": "Water Tanker"
+}

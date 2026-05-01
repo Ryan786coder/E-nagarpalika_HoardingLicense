@@ -1,0 +1,376 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-10-22 10:48:54.869013",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_datetime",
+  "column_break_utld",
+  "naming_series",
+  "column_break_kyyg",
+  "column_break_igjk",
+  "section_break_xblf",
+  "ulb_city_code",
+  "column_break_htds",
+  "column_break_pedk",
+  "column_break_jxkf",
+  "service_details_section",
+  "service",
+  "column_break_eynr",
+  "type_of_service",
+  "column_break_vuue",
+  "service_required_date",
+  "column_break_dbis",
+  "total_service_charge",
+  "address_where_service_is_required_section",
+  "address",
+  "landmark",
+  "column_break_cfli",
+  "ward",
+  "column_break_tkpq",
+  "pin_code",
+  "section_break_ldtd",
+  "first_name",
+  "column_break_fteo",
+  "middle_name",
+  "column_break_umwf",
+  "last_name",
+  "applicant_details_section",
+  "address1",
+  "landmarkif_any",
+  "column_break_unqw",
+  "ward1",
+  "column_break_uojm",
+  "pincode",
+  "contact_details_section",
+  "mobile_number",
+  "column_break_xqcj",
+  "alternate_number",
+  "column_break_vpzk",
+  "email_address",
+  "column_break_djwr",
+  "section_break_ceqp",
+  "remark",
+  "column_break_epah",
+  "complete_remark"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_datetime",
+   "fieldtype": "Data",
+   "label": "Request Date & Time",
+   "read_only_depends_on": "eval:doc.application_datetime"
+  },
+  {
+   "fieldname": "column_break_utld",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kyyg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_igjk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_xblf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB/City",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_htds",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pedk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_details_section",
+   "fieldtype": "Section Break",
+   "label": "Service Details"
+  },
+  {
+   "default": "Request for Fire Extinguisher",
+   "fieldname": "service",
+   "fieldtype": "Data",
+   "label": "Service",
+   "placeholder": "Select",
+   "read_only_depends_on": "eval:doc.service",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_service_charge",
+   "fieldtype": "Currency",
+   "label": "Total Service Charge",
+   "read_only_depends_on": "eval:doc.total_service_charge"
+  },
+  {
+   "fieldname": "column_break_eynr",
+   "fieldtype": "Column Break",
+   "placeholder": "Select"
+  },
+  {
+   "fieldname": "column_break_vuue",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_required_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Service Required Date",
+   "reqd": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "column_break_dbis",
+   "fieldtype": "Column Break",
+   "placeholder": "Enter Reason for Service"
+  },
+  {
+   "fieldname": "section_break_ldtd",
+   "fieldtype": "Section Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_fteo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_umwf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_xqcj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alternate_number",
+   "fieldtype": "Data",
+   "label": "Alternate Number",
+   "length": 10
+  },
+  {
+   "fieldname": "column_break_vpzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "fieldname": "column_break_djwr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address_where_service_is_required_section",
+   "fieldtype": "Section Break",
+   "label": "Address where Service is Required"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "column_break_cfli",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tkpq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Data",
+   "label": "Pin Code",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "complete_remark",
+   "fieldtype": "Data",
+   "label": "Completion Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jxkf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "FE.-.YY.-.##########",
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Series "
+  },
+  {
+   "fieldname": "applicant_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "address1",
+   "fieldtype": "Data",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "pincode",
+   "fieldtype": "Data",
+   "label": "Pin Code",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_unqw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "landmarkif_any",
+   "fieldtype": "Data",
+   "label": "Landmark(If any)"
+  },
+  {
+   "fieldname": "column_break_uojm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_ceqp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_epah",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Link",
+   "label": "Type of Service",
+   "options": "Types of Services",
+   "reqd": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-30 16:06:10.112477",
+ "modified_by": "Administrator",
+ "module": "Fire Extinguisher",
+ "name": "Request for Fire Extinguisher",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fire Extinguisher Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fire Extinguisher HOD",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

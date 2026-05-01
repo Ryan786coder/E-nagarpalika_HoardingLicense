@@ -1,0 +1,186 @@
+{
+ "actions": [],
+ "creation": "2025-11-12 12:17:36.553901",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_id",
+  "zclkrmk",
+  "zclkapp",
+  "zclkrej",
+  "ztoffrmk",
+  "ztoffprej",
+  "ztoffpapp",
+  "select_ulbcity",
+  "column_break_xtrb",
+  "zinsprmk",
+  "zinspapp",
+  "zinsprej",
+  "zgardrmk",
+  "zgardapp",
+  "zgardrej",
+  "amountstatus"
+ ],
+ "fields": [
+  {
+   "fieldname": "zclkrmk",
+   "fieldtype": "Small Text",
+   "label": "ZCLKRMK"
+  },
+  {
+   "default": "0",
+   "fieldname": "zclkapp",
+   "fieldtype": "Check",
+   "label": "ZCLKAPP"
+  },
+  {
+   "default": "0",
+   "fieldname": "zclkrej",
+   "fieldtype": "Check",
+   "label": "ZCLKREJ"
+  },
+  {
+   "fieldname": "zinsprmk",
+   "fieldtype": "Small Text",
+   "label": "ZINSPRMK"
+  },
+  {
+   "default": "0",
+   "fieldname": "zinspapp",
+   "fieldtype": "Check",
+   "label": "ZINSPAPP"
+  },
+  {
+   "default": "0",
+   "fieldname": "zinsprej",
+   "fieldtype": "Check",
+   "label": "ZINSPREJ"
+  },
+  {
+   "fieldname": "ztoffrmk",
+   "fieldtype": "Small Text",
+   "label": "ZTOFFRMK"
+  },
+  {
+   "default": "0",
+   "fieldname": "ztoffprej",
+   "fieldtype": "Check",
+   "label": "ZTOFFPREJ"
+  },
+  {
+   "default": "0",
+   "fieldname": "ztoffpapp",
+   "fieldtype": "Check",
+   "label": "ZTOFFPAPP"
+  },
+  {
+   "fieldname": "zgardrmk",
+   "fieldtype": "Small Text",
+   "label": "ZGARDRMK"
+  },
+  {
+   "default": "0",
+   "fieldname": "zgardapp",
+   "fieldtype": "Check",
+   "label": "ZGARDAPP"
+  },
+  {
+   "fieldname": "column_break_xtrb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "zgardrej",
+   "fieldtype": "Check",
+   "label": "ZGARDREJ"
+  },
+  {
+   "fieldname": "select_ulbcity",
+   "fieldtype": "Data",
+   "label": "select_ulbcity"
+  },
+  {
+   "fieldname": "amountstatus",
+   "fieldtype": "Data",
+   "label": "AMOUNTSTATUS"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Data",
+   "label": "Application ID",
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-19 16:21:07.172035",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting ENP 1",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Inspector",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

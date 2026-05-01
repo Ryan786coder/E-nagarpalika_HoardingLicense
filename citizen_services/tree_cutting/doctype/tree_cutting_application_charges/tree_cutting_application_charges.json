@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "autoname": "field:ulb_code",
+ "creation": "2025-11-07 17:36:49.188988",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb_code",
+  "ulb_name",
+  "application_fees",
+  "concatenation_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb_code",
+   "fieldtype": "Data",
+   "label": "ULB Code",
+   "unique": 1
+  },
+  {
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "label": "ULB Name"
+  },
+  {
+   "fieldname": "application_fees",
+   "fieldtype": "Currency",
+   "label": "Application Fees"
+  },
+  {
+   "fieldname": "concatenation_name",
+   "fieldtype": "Data",
+   "label": "Concatenation Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-20 15:54:08.256078",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting Application Charges",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Inspector",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting ER",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "concatenation_name"
+}

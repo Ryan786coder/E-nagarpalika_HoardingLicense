@@ -1,0 +1,475 @@
+{
+ "actions": [],
+ "autoname": "SORC.##########",
+ "creation": "2025-08-26 16:17:38.337421",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9fba",
+  "column_break_lgyf",
+  "ulb_city_code",
+  "penalty",
+  "applicant_name",
+  "column_break_biiz",
+  "user_id",
+  "static_amount",
+  "address",
+  "column_break_pzib",
+  "application_id",
+  "mobile_number",
+  "application_datetime",
+  "column_break_ljfh",
+  "service_name",
+  "type_of_service",
+  "section_break_otaf",
+  "remarks",
+  "payment_details_section",
+  "total_amount",
+  "column_break_czdo",
+  "payment_mode",
+  "column_break_qjst",
+  "column_break_htki",
+  "section_break_tflm",
+  "cheque_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "enp_payment_gateway",
+  "column_break_zmgo",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "epay_mobile_number",
+  "column_break_qdzk",
+  "cheque_drawer_name",
+  "bank_card_name",
+  "epay_bank_date",
+  "column_break_qxaa",
+  "cheque_bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "payment_transaction_details_section",
+  "payment_status",
+  "column_break_dvty",
+  "mode_of_collection"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9fba",
+   "fieldtype": "Section Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Data",
+   "label": "Application ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_biiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Data",
+   "label": "User ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pzib",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ljfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_otaf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Details"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_czdo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payment Mode",
+   "options": "Cash\nCheque\nPOS\nUPI",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qjst",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_htki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_tflm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cheque_date",
+   "fieldtype": "Data",
+   "label": "Cheque Date"
+  },
+  {
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number"
+  },
+  {
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number"
+  },
+  {
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Data",
+   "label": "ENP Payment Gateway"
+  },
+  {
+   "fieldname": "column_break_zmgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name"
+  },
+  {
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name"
+  },
+  {
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number"
+  },
+  {
+   "fieldname": "column_break_qdzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_drawer_name",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer Name"
+  },
+  {
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name"
+  },
+  {
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date"
+  },
+  {
+   "fieldname": "column_break_qxaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name"
+  },
+  {
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits"
+  },
+  {
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name"
+  },
+  {
+   "fieldname": "payment_transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Transaction Details"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "\nPending\nCompleted\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dvty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB/City",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "penalty",
+   "fieldtype": "Currency",
+   "label": "Penalty",
+   "read_only": 1
+  },
+  {
+   "fieldname": "static_amount",
+   "fieldtype": "Currency",
+   "label": "Fixed Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Data",
+   "label": "Type of Service",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Applicant Mobile No.",
+   "length": 14,
+   "read_only": 1
+  },
+  {
+   "fieldname": "applicant_name",
+   "fieldtype": "Data",
+   "label": "Applicant Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lgyf",
+   "fieldtype": "Column Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_datetime",
+   "fieldtype": "Data",
+   "label": "Date of Application",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-13 11:06:04.819962",
+ "modified_by": "Administrator",
+ "module": "Services On Request",
+ "name": "Services On Request Collection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Septic Sewerage Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Septic Sewerage HOD",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Mobile Toilet Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Mobile Toilet HOD",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Tanker Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Tanker HOD",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Litter Collection Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Litter Collection HOD",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Debris Collection Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Debris Collection HOD",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fire Extinguisher Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fire Extinguisher HOD",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Funeral Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Funeral HOD",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,408 @@
+{% set ulb_name = frappe.db.get_value("ULB", doc.ulb, "ulb_name") %}
+{% set conn_date = frappe.db.get_value("Hoarding Non Company License Master", doc.registration_number, "connection_date") %}
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ _("Hoarding Charges Receipt")}}</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+    }
+
+    .header {
+      display: table;
+      width: 100%;
+      margin-bottom: 8px;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+    }
+
+    .header img {
+      max-height: 100px;
+      max-width: 100px;
+      display: table-cell;
+      vertical-align: middle;
+    }
+
+    .header-content {
+      display: table-cell;
+      vertical-align: middle;
+      text-align: left;
+      padding-left: 10px;
+    }
+
+    .header-content h1 {
+      margin: 0;
+      font-size: 14px;
+      font-weight: bold;
+      color: #000000;
+    }
+
+    .copy {
+      display: table-cell;
+      vertical-align: middle;
+      text-align: right;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .section {
+      margin-top: 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    th,
+    td {
+      padding: 6px;
+      text-align: left;
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f8f9fa;
+      font-weight: bold;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .info-table tr td:first-child {
+      width: 25%;
+      white-space: nowrap;
+      padding-right: 5px;
+      font-weight: normal;
+      color: #555;
+    }
+
+    .info-table tr td:nth-child(2) {
+      width: 25%;
+      font-weight: bold;
+    }
+
+    .info-table tr td:nth-child(3) {
+      width: 20%;
+      white-space: nowrap;
+      padding-right: 5px;
+      font-weight: normal;
+      color: #555;
+    }
+
+    .info-table tr td:nth-child(4) {
+      width: 30%;
+      font-weight: bold;
+    }
+
+    .amount-in-words {
+      font-style: italic;
+      font-size: 14px;
+    }
+
+    .footer {
+      text-align: right;
+      margin-top: 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    @media print {
+      body {
+        zoom: 70%;
+      }
+
+      table {
+        font-size: 14px;
+      }
+
+      th,
+      td {
+        padding: 6px;
+      }
+
+      .header img {
+        width: 80px;
+      }
+
+      .header h1 {
+        font-size: 24px;
+        text-align: left;
+        padding-left: 20px;
+      }
+
+      .payment-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        border: none;
+      }
+
+      .payment-table th,
+      .payment-table td {
+        padding: 4px;
+        text-align: left;
+        font-size: 14px;
+        border: none;
+      }
+
+      .payment-table th {
+        background: #ffffff;
+      }
+
+      .payment-table-top {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 5px;
+        background-color: #F2F3F4;
+        border-top: 1px solid #000;
+        border-bottom: 1px solid #000;
+      }
+
+      .payment-table-top th,
+      .payment-table-top td {
+        text-align: center;
+        font-size: 14px;
+        background-color: rgb(231, 231, 231);
+        padding: 4px 2px;
+      }
+
+      .payment-table-top th {
+        padding-top: 5px;
+      }
+
+      .payment-table-top td {
+        padding-bottom: 8px;
+      }
+
+      .font-heading {
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      .font-value {
+        font-weight: 400;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+    <div class="header">
+      <img src="/files/logo.png" alt="Logo">
+      <div class="header-content">
+        {% if doc.is_non_company == 1 %}
+        <h1>{{ _("Hoarding License Receipt") }}</h1>
+        {% else %}
+        <h1>{{ _("Hoarding Company Registration Receipt") }}</h1>
+        {% endif %}
+        <h1 style="font-size: small;">{{ ulb_name or '' }}</h1>
+      </div>
+      <div class="copy">{{ _("Customer Copy") }}</div>
+    </div>
+    </br></br>
+    <div>
+        <table class="payment-table" style="width: 100%; margin-top: 15px;">
+            <tr>
+                <th style="width: 25%;">{{ _("Receipt/रसीद क्र.") }}:</th>
+                <td style="width: 25%;">{{ doc.collection_id or '' }}</td>
+                <th style="width: 25%;">{{ _("Receipt Date/दिनांक ") }}:</th>
+                <td style="width: 25%;">{{ frappe.utils.formatdate(doc.creation, "dd-MM-yyyy") }}</td>
+              </tr>
+              {% if doc.is_non_company == 1 %}
+              <!-- Non-Company Fields -->
+              <tr>
+                <th style="width: 25%;">{{ _("ReferenceNo/संदर्भ क्र.") }}:</th>
+                <td style="width: 25%;">{{ doc.application_id or '' }}</td>
+                <th style="width: 25%;">{{ _("Received From/से प्राप्त किया") }}:</th>
+                <td style="width: 25%;">{{ doc.applicant_name or '' }}</td>
+              </tr>
+              <tr>
+                <th style="width: 25%;">{{ _("Mobile No.") }}:</th>
+                <td style="width: 25%;">{{ '******' + doc.mobile_number[-4:] if doc.mobile_number else "N/A" }}</td>
+              </tr>
+              {% else %}
+              <!-- Company Fields -->
+              <tr>
+                <th style="width: 25%;">{{ _("Company Application Number") }}:</th>
+                <td style="width: 25%;">{{ doc.application_id or '' }}</td>
+                <th style="width: 25%;">{{ _("Company Name") }}:</th>
+                <td style="width: 25%;">{{ doc.company_name or '' }}</td>
+              </tr>
+              <tr>
+                <th style="width: 25%;">{{ _("Type of Registration") }}:</th>
+                <td style="width: 25%;">{{ doc.type_of_registration or '' }}</td>
+                <th style="width: 25%;">{{ _("Property Agency Owner Name") }}:</th>
+                <td style="width: 25%;">{{ doc.property_agency_owner_name or '' }}</td>
+              </tr>
+              {% endif %}
+    
+             
+            </table>
+          </div>
+        
+          </br>
+          <table class="payment-table-top">
+            <tr>
+              <th class="font-heading" style="width: 14%;">{{ _("Total Amount Paid") }}</th>
+              <th class="font-heading" style="width: 14%;">{{ _("Payment Mode") }}</th>   
+            </tr>
+            <tr>
+              <td class="font-value">
+                {% if doc.total_payable %}
+                {{ "%.2f"|format(doc.total_payable) }}
+                {% endif %}
+              </td>
+               {% if doc.cash == 1 %}
+                <td style="width: 25%;">{{ _("Cash") }}</td>
+                {% elif doc.cheque == 1 %}
+                <td style="width: 25%;">{{ _("Cheque") }}</td>
+                {% elif doc.pos == 1 %}
+                <td style="width: 25%;">{{ _("POS") }}</td>
+                {% else %}
+                <td style="width: 25%;">{{ _("UPI") }}</td>
+                {% endif %}
+            </tr>
+          </table>
+        </br>
+        <div
+          style="display: flex; justify-content: space-between; align-items: flex-start; font-size: 14px; margin-top: 20px;">
+          <div>
+            {% if doc.total_payable %}
+            <p style="margin: 0;"><strong>{{ _("Total in Words")}}: </strong>{{
+              frappe.utils.money_in_words(doc.total_payable) }}</p>
+            {% endif %}
+            <p style="margin: 0;"><strong>{{ _("Remarks")}}: </strong>{{ doc.remarks if doc.remarks else "" }}</p>
+          </div>
+          <div style="text-align: right;">
+            <p style="margin: 0;"><strong>{{ _("Received By/प्राप्तकर्ता ")}}: </strong>
+            {% if doc.mode_of_collection == "Citizen Mobile"  or doc.mode_of_collection == "Citizen Web"%} 
+                {{ _("Online Payment") }}
+            {% else %}
+              {{ frappe.get_fullname(doc.owner) or '' }}
+            {% endif %}
+            </p>
+          </div>
+        </div>
+        </br></br>
+      
+        {% if office_copy %}
+        <p style="text-align: center;">
+            -----------------------------------------------------------------------------------------------------------------------------------------------
+        </p>
+        </br>
+        <div class="header">
+          <img src="/files/logo.png" alt="Logo">
+          <div class="header-content">
+            {% if doc.is_non_company == 1 %}
+            <h1>{{ _("Hoarding License Receipt") }}</h1>
+            {% else %}
+            <h1>{{ _("Hoarding Company Registration Receipt") }}</h1>
+            {% endif %}
+            <h1 style="font-size: small;">{{ ulb_name or '' }}</h1>
+          </div>
+          <div class="copy">{{ _("Office Copy") }}</div>
+        </div>
+        </br></br>
+        <div>
+          <table class="payment-table" style="width: 100%; margin-top: 15px;">
+            <tr>
+                <th style="width: 25%;">{{ _("Receipt/रसीद क्र.") }}:</th>
+                <td style="width: 25%;">{{ doc.collection_id or '' }}</td>
+                <th style="width: 25%;">{{ _("Receipt Date/दिनांक") }}:</th>
+                <td style="width: 25%;">{{ frappe.utils.formatdate(doc.creation, "dd-MM-yyyy") }}</td>
+              </tr>
+              {% if doc.is_non_company == 1 %}
+              <!-- Non-Company Fields -->
+              <tr>
+                <th style="width: 25%;">{{ _("ReferenceNo/संदर्भ क्र.") }}:</th>
+                <td style="width: 25%;">{{ doc.application_id or '' }}</td>
+                <th style="width: 25%;">{{ _("Received From/से प्राप्त किया") }}:</th>
+                <td style="width: 25%;">{{ doc.applicant_name or '' }}</td>
+              </tr>
+              <tr>
+                <th style="width: 25%;">{{ _("Mobile No.") }}:</th>
+                <td style="width: 25%;">{{ '******' + doc.mobile_number[-4:] if doc.mobile_number else "N/A" }}</td>
+              </tr>
+              {% else %}
+              <!-- Company Fields -->
+              <tr>
+                <th style="width: 25%;">{{ _("Company Application Number") }}:</th>
+                <td style="width: 25%;">{{ doc.application_id or '' }}</td>
+                <th style="width: 25%;">{{ _("Company Name") }}:</th>
+                <td style="width: 25%;">{{ doc.company_name or '' }}</td>
+              </tr>
+              <tr>
+                <th style="width: 25%;">{{ _("Type of Registration") }}:</th>
+                <td style="width: 25%;">{{ doc.type_of_registration or '' }}</td>
+                <th style="width: 25%;">{{ _("Property Agency Owner Name") }}:</th>
+                <td style="width: 25%;">{{ doc.property_agency_owner_name or '' }}</td>
+              </tr>
+              {% endif %}
+    
+             
+            </table>
+          </div>
+        
+          </br>
+          <table class="payment-table-top">
+            <tr>
+              <th class="font-heading" style="width: 14%;">{{ _("Total Amount Paid") }}</th>
+              <th class="font-heading" style="width: 14%;">{{ _("Payment Mode") }}</th>   
+            </tr>
+            <tr>
+              <td class="font-value">
+                {% if doc.total_payable %}
+                {{ "%.2f"|format(doc.total_payable) }}
+                {% endif %}
+              </td>
+               {% if doc.cash == 1 %}
+                <td style="width: 25%;">{{ _("Cash") }}</td>
+                {% elif doc.cheque == 1 %}
+                <td style="width: 25%;">{{ _("Cheque") }}</td>
+                {% elif doc.pos == 1 %}
+                <td style="width: 25%;">{{ _("POS") }}</td>
+                {% else %}
+                <td style="width: 25%;">{{ _("UPI") }}</td>
+                {% endif %}
+            </tr>
+          </table>
+        </br>
+        <div
+          style="display: flex; justify-content: space-between; align-items: flex-start; font-size: 14px; margin-top: 20px;">
+          <div>
+            {% if doc.total_payable %}
+            <p style="margin: 0;"><strong>{{ _("Total in Words")}}: </strong>{{
+              frappe.utils.money_in_words(doc.total_payable) }}</p>
+            {% endif %}
+            <p style="margin: 0;"><strong>{{ _("Remarks")}}: </strong>{{ doc.remarks if doc.remarks else "" }}</p>
+          </div>
+          <div style="text-align: right;">
+            <p style="margin: 0;"><strong>{{ _("Received By/प्राप्तकर्ता ")}}: </strong>
+            {% if doc.mode_of_collection == "Citizen Mobile"  or doc.mode_of_collection == "Citizen Web"%} 
+                {{ _("Online Payment") }}
+            {% else %}
+              {{ frappe.get_fullname(doc.owner) or '' }}
+            {% endif %}
+            </p>
+          </div>
+        </div>
+        {% endif %}
+      </body>
+      
+      </html>
+
+   

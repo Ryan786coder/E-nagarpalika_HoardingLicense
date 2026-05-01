@@ -1,0 +1,147 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"u15b5lrE6-\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Mobile Toilet</span>\",\"col\":12}},{\"id\":\"p9kvKLSlyD\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Mobile Toilet Number Card\",\"col\":12}},{\"id\":\"c7Q05TTDPq\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Mobile Toilet Pending Applications\",\"col\":12}},{\"id\":\"fSyV3vqaUI\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk\",\"col\":4}},{\"id\":\"qUOwSaTuLi\",\"type\":\"card\",\"data\":{\"card_name\":\"Registration & Work \",\"col\":4}},{\"id\":\"xk_WVPOYOE\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Report\",\"col\":4}}]",
+ "creation": "2025-08-05 12:14:50.871638",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Mobile Toilet Number Card",
+   "label": "Mobile Toilet Number Card"
+  },
+  {
+   "custom_block_name": "Mobile Toilet Pending Applications",
+   "label": "Mobile Toilet Pending Applications"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Mobile Toilet",
+ "links": [
+  {
+   "card_icon": "add_notes",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#169439",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 0,
+   "link_to": "sor-cash-desk",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duplicate Receipt",
+   "link_count": 0,
+   "link_to": "services-duplicate-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "recommend",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Report",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#2F9BB2",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection Report",
+   "link_count": 0,
+   "link_to": "service-collection-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "only_for": "India",
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "select_check_box",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registration & Work ",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#ABA632",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "New",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Request",
+   "link_count": 0,
+   "link_to": "Request For Mobile Toilet",
+   "link_type": "DocType",
+   "onboard": 0,
+   "only_for": "India",
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Item",
+   "link_count": 0,
+   "link_to": "mobile-toilet-action",
+   "link_type": "Page",
+   "onboard": 0,
+   "only_for": "India",
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-10-27 14:57:02.764614",
+ "modified_by": "Administrator",
+ "module": "Mobile Toilet",
+ "name": "Mobile Toilet",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Mobile Toilet Clerk"
+  },
+  {
+   "role": "Mobile Toilet HOD"
+  }
+ ],
+ "sequence_id": 1.0,
+ "shortcuts": [],
+ "title": "Mobile Toilet"
+}

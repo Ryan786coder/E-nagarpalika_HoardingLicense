@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2025-10-22 11:05:40.063728",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-10-22 13:41:22.933876",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "hoarding-license-action-item",
+ "owner": "Administrator",
+ "page_name": "hoarding-license-action-item",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Hoarding License Action Item"
+}

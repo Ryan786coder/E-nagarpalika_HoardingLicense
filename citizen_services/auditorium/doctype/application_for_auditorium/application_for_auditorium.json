@@ -1,0 +1,327 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "AUD.-.YY.-.##########",
+ "creation": "2025-09-09 12:58:01.860713",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "details_of_servioce_required_section",
+  "application_date",
+  "column_break_kcwh",
+  "ulb_city_code",
+  "column_break_qyfx",
+  "column_break_hfgq",
+  "facilites_and_schedule_details_section",
+  "type_of_services",
+  "from_booking_date",
+  "days",
+  "column_break_hccb",
+  "sub_services",
+  "to_booking_date",
+  "column_break_uwgq",
+  "service_time",
+  "reason_for_booking",
+  "column_break_yrho",
+  "capacity",
+  "total_service_charges",
+  "applicant_details_section",
+  "first_name",
+  "column_break_vgda",
+  "middle_name",
+  "column_break_nxds",
+  "last_name",
+  "contact_details_section",
+  "mobile_number",
+  "column_break_oxsz",
+  "alternate_number",
+  "column_break_eksp",
+  "email_address",
+  "address_section",
+  "address",
+  "landmark",
+  "column_break_gsew",
+  "ward",
+  "remark",
+  "column_break_gfrg",
+  "pin_code",
+  "completion_remark"
+ ],
+ "fields": [
+  {
+   "fieldname": "details_of_servioce_required_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Service Required"
+  },
+  {
+   "fieldname": "application_date",
+   "fieldtype": "Data",
+   "label": "Application Date & Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_kcwh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB/City",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_qyfx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "facilites_and_schedule_details_section",
+   "fieldtype": "Section Break",
+   "label": "Facilites and Schedule Details"
+  },
+  {
+   "fieldname": "column_break_hccb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reason_for_booking",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reason for Booking",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_uwgq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_service_charges",
+   "fieldtype": "Currency",
+   "label": "Total Service Charges",
+   "read_only_depends_on": "eval:doc.total_service_charges"
+  },
+  {
+   "fieldname": "column_break_yrho",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_vgda",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_nxds",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_oxsz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alternate_number",
+   "fieldtype": "Data",
+   "label": "Alternate Number",
+   "length": 10
+  },
+  {
+   "fieldname": "column_break_eksp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "fieldname": "address_section",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gsew",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_gfrg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Data",
+   "label": "Pin Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "completion_remark",
+   "fieldtype": "Data",
+   "label": "Completion Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hfgq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type_of_services",
+   "fieldtype": "Link",
+   "label": "Type of Services",
+   "options": "Type of Auditorium Services",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "sub_services",
+   "fieldtype": "Link",
+   "label": "Sub-Service",
+   "options": "Auditorium Sub-Services",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "service_time",
+   "fieldtype": "Link",
+   "label": "Service Time",
+   "options": "Auditorium Service Time",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Link",
+   "label": "Capacity",
+   "options": "Auditorium Capacity",
+   "search_index": 1
+  },
+  {
+   "fieldname": "from_booking_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "From Booking Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "to_booking_date",
+   "fieldtype": "Date",
+   "label": "To Booking Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "days",
+   "fieldtype": "Data",
+   "label": "Days"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-30 16:06:55.774260",
+ "modified_by": "Administrator",
+ "module": "Auditorium",
+ "name": "Application for Auditorium",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Auditorium Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Auditorium HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

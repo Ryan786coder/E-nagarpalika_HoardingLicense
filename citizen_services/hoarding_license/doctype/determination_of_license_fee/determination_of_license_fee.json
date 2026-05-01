@@ -1,0 +1,84 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-16 14:33:26.977851",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "typology",
+  "typology_name",
+  "type_of_omd",
+  "type_name",
+  "location",
+  "size",
+  "license_fee"
+ ],
+ "fields": [
+  {
+   "fieldname": "typology",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Typology",
+   "options": "Typology",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "type_of_omd",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "Hoarding Type",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Location",
+   "read_only": 1
+  },
+  {
+   "fieldname": "size",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Size",
+   "read_only": 1
+  },
+  {
+   "fieldname": "license_fee",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "License Fee",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "typology.typology_name",
+   "fieldname": "typology_name",
+   "fieldtype": "Data",
+   "label": "Typology Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "type_of_omd.hoarding_type_name",
+   "fieldname": "type_name",
+   "fieldtype": "Data",
+   "label": "Type Name",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-12-09 17:44:09.645116",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Determination of License Fee",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

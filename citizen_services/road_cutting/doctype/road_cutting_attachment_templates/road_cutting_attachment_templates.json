@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:type_of_category",
+ "creation": "2025-10-08 16:39:18.649264",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "type_of_category",
+  "column_break_zzmd",
+  "section_break_ogzv",
+  "road_cutting_attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "type_of_category",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Category",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_zzmd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ogzv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "road_cutting_attachment",
+   "fieldtype": "Table",
+   "label": "Road Cutting Attachment",
+   "options": "Road Cutting Attachment Table",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-05 11:21:37.473361",
+ "modified_by": "Administrator",
+ "module": "Road Cutting",
+ "name": "Road Cutting Attachment Templates",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting Inspector",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

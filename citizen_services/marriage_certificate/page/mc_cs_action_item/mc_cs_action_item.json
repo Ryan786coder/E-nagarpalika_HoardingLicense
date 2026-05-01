@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-07-21 12:09:02.737959",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-08-22 16:47:34.844670",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "mc-cs-action-item",
+ "owner": "Administrator",
+ "page_name": "mc-cs-action-item",
+ "roles": [
+  {
+   "role": "Marriage Clerk"
+  },
+  {
+   "role": "Marriage Registrar"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Action item"
+}

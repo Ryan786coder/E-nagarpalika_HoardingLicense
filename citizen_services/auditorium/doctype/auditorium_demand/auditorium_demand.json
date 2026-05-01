@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "autoname": "AD-.##########",
+ "creation": "2025-09-14 12:19:20.019711",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9fba",
+  "ulb_city_code",
+  "application_id",
+  "collection_id",
+  "transaction_id",
+  "is_cleared",
+  "column_break_biiz",
+  "approval_issue_date",
+  "static_amount",
+  "penalty",
+  "total_amount",
+  "is_system_generated"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9fba",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "collection_id",
+   "fieldtype": "Link",
+   "label": "Collection ID",
+   "options": "Auditorium Collection"
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Link",
+   "label": "Transaction ID",
+   "options": "Auditorium Cash Desk"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cleared",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Cleared"
+  },
+  {
+   "fieldname": "column_break_biiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approval_issue_date",
+   "fieldtype": "Date",
+   "label": "Approval Issue Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "static_amount",
+   "fieldtype": "Currency",
+   "label": "Static Amount"
+  },
+  {
+   "fieldname": "penalty",
+   "fieldtype": "Currency",
+   "label": "Penalty"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Application ID",
+   "options": "Application for Auditorium",
+   "read_only": 1,
+   "set_only_once": 1,
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-16 00:06:06.924298",
+ "modified_by": "Administrator",
+ "module": "Auditorium",
+ "name": "Auditorium Demand",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Auditorium Clerk",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

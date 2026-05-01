@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "field:attachment_name",
+ "creation": "2025-09-26 12:56:06.288137",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "attachment_name",
+  "attachment_name_in_hindi",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "attachment_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Attachment Name (English)",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "attachment_name_in_hindi",
+   "fieldtype": "Data",
+   "label": "Attachment Name (Hindi)"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-05 11:24:01.762238",
+ "modified_by": "Administrator",
+ "module": "Road Cutting",
+ "name": "Road Cutting Document List",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting Inspector",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

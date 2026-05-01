@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>रसीद</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff; 
+      padding: 20px;
+      margin: 0;
+    }
+
+    .customer-copy {
+      text-align: right;
+      font-size: 12px;
+      color: #000000; 
+      margin-bottom: 0px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-table {
+      width: 100%;
+      border: none;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    .header-table td {
+      border: none;
+      vertical-align: middle;
+      padding: 5px;
+    }
+
+    .header-left {
+        position: absolute;
+        left: 0;
+        transform: none;
+        top: -8px;
+        width: 80px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .header-left img {
+        display: block;
+        width: 80px;
+        height: auto;
+        max-height: 80px;
+        margin: 0 auto;
+    }
+
+    .header-text {
+      width: 70%;
+      text-align: center;
+      left: -5%;
+    }
+
+    .header-right {
+      width: 15%;
+      text-align: right;
+    }
+
+    .info-full {
+      margin: 10px 0;
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .info-table, .payment-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    .info-table td,
+    .payment-table td {
+      padding: 6px 10px;
+      vertical-align: top;
+    }
+
+    .info-table td:nth-child(1),
+    .info-table td:nth-child(3) {
+      width: 25%;
+      font-weight: bold;
+    }
+
+    .info-table td:nth-child(2),
+    .info-table td:nth-child(4) {
+      width: 25%;
+    }
+
+    .payment-table {
+      margin-top: 25px;
+      border: 1px solid #ddd;
+      background: #f9f9f9;
+    }
+
+    .payment-table td {
+      border: none;
+      padding: 10px;
+    }
+
+    .footer {
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer p {
+      margin: 5px 0;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #000000; 
+      margin-top: 10px;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .info-table td {
+      padding: 6px 10px;
+      vertical-align: top;
+    }
+
+    .info-table tr td:nth-child(odd) { 
+      width: 25%;
+    }
+
+    .info-table tr td:nth-child(even) {
+      width: 30%;
+    }
+
+    .info-table .full-address {
+      padding-top: 10px;
+      font-weight: 600;
+    }
+
+    .info-table .full-address + td {
+      font-weight: normal;
+    }
+
+    .watermark-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    .watermark-wrapper::before {
+      content: "";
+      background-image: url('/files/Logo.png');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: 300px auto; 
+      opacity: 0.07; 
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+    <div class="customer-copy">ग्राहक प्रति</div>
+    
+    <div class="watermark-wrapper">
+
+      <table class="header-table">
+        <tr>
+          <td class="header-left">
+            <img src="{{ logo_photo }}" alt="Logo" />
+          </td>
+          <td class="header-text">
+            <h4 style="font-size:16px; margin:2px 0; text-align:center; font-weight:bold;">
+                {% set ulb_name = "" %}
+                {% if doc.ulb_city_code %}
+                    {% set ulb_doc = frappe.get_doc("ULB", doc.ulb_city_code) %}
+                    {{ ulb_doc.ulb_name or "" }}
+                {% endif %}
+            </h4>
+            <h4 style="font-size:14px; margin:2px 0; text-align:center;">
+              ऑडिटोरियम / पब्लिक अम्यूज़मेंट / पब्लिक गार्डन रसीद
+            </h4>
+          </td>
+        </tr>
+      </table>
+      <hr>
+      <table class="info-table">
+        <tr>
+          <td><strong>रसीद संख्या:</strong></td>
+          <td>{{ doc.name }}</td>
+          <td><strong>रसीद दिनांक:</strong></td>
+          <td>{{ frappe.utils.formatdate(doc.creation, "dd.MM.yyyy") }}</td>
+        </tr>
+        <tr>
+          <td><strong>आवेदन संख्या:</strong></td>
+          <td>{{ doc.application_id }}</td>
+          <td><strong>आवेदन दिनांक:</strong></td>
+          <td>{{ frappe.utils.format_datetime(doc.application_datetime, "dd.MM.yyyy") }}</td>
+        </tr>
+        <tr>
+          <td><strong>आवेदक का नाम:</strong></td>
+          <td>{{ doc.applicant_name }}</td>
+          <td><strong>मोबाइल नंबर:</strong></td>
+          <td>{{ doc.mobile_number or '-' }}</td>
+        </tr>
+        {% if doc.upi|int %}
+        <tr>
+          <td><strong>लेनदेन आईडी:</strong></td>
+          <td>{{ doc.epay_transaction_number }}</td>
+          <td class="full-address">आवेदक का पता:</td>
+          <td>{{ doc.address or '-' }}</td>
+        </tr>
+        {% else %}
+        <tr>
+          <td class="full-address">आवेदक का पता:</td>
+          <td colspan="3">{{ doc.address or '-' }}</td>
+        </tr>
+        {% endif %}
+
+        <tr>
+          <td><strong>बुकिंग दिनांक</strong></td>
+          <td>{{ service_date }}</td>
+        </tr> 
+
+      </table>
+
+      <table class="payment-table">
+        <tr>
+          <td>
+            <strong>प्रदान की गई राशि:</strong><br>
+            ₹ {{ doc.total_amount or '0.00' }}
+          </td>
+          <td>
+            <strong>भुगतान का तरीका:</strong><br>
+              {% if doc.upi|int %} UPI
+              {% elif doc.pos|int %} POS
+              {% elif doc.cash|int %} Cash
+              {% elif doc.cheque|int %} Cheque
+              {% else %} {{ doc.payment_mode or "-" }}
+              {% endif %}
+          </td>
+        </tr>
+      </table>
+
+      <div class="footer">
+        <p><strong>शब्दों में कुल राशि:</strong> {{ frappe.utils.money_in_words(doc.total_amount) }}</p>
+        <p><strong>प्राप्तकर्ता:</strong> {{ frappe.session.user }}</p>
+        <p class="note"><b>नोट:</b> यह कंप्यूटर जनित रसीद है</p>
+      </div>
+  
+    </div>
+
+</body>
+</html>

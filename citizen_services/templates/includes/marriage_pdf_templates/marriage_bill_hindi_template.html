@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>विवाह प्रमाणपत्र रसीद</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        @page {
+            margin: 10mm;
+        }
+
+        html,
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            color: #000;
+            margin: 0;
+            padding: 0;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .page {
+            padding: 10px 20px;
+        }
+
+        .receipt {
+            position: relative;
+            padding: 10px 0;
+            margin-bottom: 2px;
+        }
+
+        .header {
+            position: relative;
+            padding: 8px 0;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .header-left {
+            position: absolute;
+            left: 0;
+            top: -8px;
+            transform: none;
+            width: 80px;
+            text-align: center;
+        }
+
+        .header-left img {
+            display: block;
+            width: 80px;
+            height: auto;
+            max-height: 80px;
+            margin: 0 auto;
+        }
+
+        .header-text {
+            text-align: center;
+            margin-top: 5px;
+        }
+
+        .header-text h1,
+        .header-text h2 {
+            margin: 0;
+        }
+
+        .header-text h1 {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .header-text h2 {
+            font-size: 14px;
+            font-weight: normal;
+        }
+
+        .header-copy {
+            position: absolute;
+            top: 12px;
+            right: 0;
+            width: 110px;
+            text-align: center;
+        }
+
+        .title {
+            text-align: center;
+            font-weight: bold;
+            font-size: 14px;
+            text-decoration: underline;
+            margin-top: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .details {
+            margin-top: 12px;
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        .details td {
+            padding: 6px 8px;
+            vertical-align: top;
+            word-wrap: break-word;
+        }
+
+        .details td.label {
+            font-weight: bold;
+            width: 25%;
+        }
+
+        .payment-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 12px;
+        }
+
+        .payment-table th,
+        .payment-table td {
+            padding: 6px 10px;
+            text-align: left;
+        }
+
+        .payment-table tr {
+            background-color: #f6f7f9;
+        }
+
+        .payment-table th {
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 15px;
+            font-size: 11px;
+        }
+
+        .footer-pair {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 4px;
+        }
+
+        .footer-pair .bold {
+            min-width: 100px;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        {% for copy in ["ग्राहक प्रति", "कार्यालय प्रति"] %}
+        <div class="receipt">
+            <div class="content">
+                <div class="header">
+                    <div class="header-left">
+                        <img src="{{ logo_photo }}" alt="Logo" />
+                    </div>
+                    <div class="header-text">
+                        <h1>{{ ulb_city }}</h1>
+                        <h2>स्वच्छता एवं ठोस अपशिष्ट प्रबंधन</h2>
+                    </div>
+                    <div class="header-copy">
+                        <p>{{ copy }}</p>
+                    </div>
+                </div>
+
+                <div class="title">विवाह प्रमाणपत्र रसीद</div>
+
+                <table class="details">
+                    <tr>
+                        <td class="label">रसीद संख्या:</td>
+                        <td>{{ doc.name }}</td>
+                        <td class="label">तारीख:</td>
+                        <td>{{ frappe.utils.today() }}</td>
+                    </tr>
+                    <tr>
+                        <td class="label">पंजीकरण संख्या:</td>
+                        <td>{{ doc.application_id }}</td>
+                        <td class="label">आवेदन तिथि:</td>
+                        <td>{{ application_date }}</td>
+                    </tr>
+                    <tr>
+                        <td class="label">आवेदक का नाम:</td>
+                        <td>{{ doc.groom_first_name }} {{ doc.groom_last_name }}</td>
+                        <td class="label">मोबाइल नंबर:</td>
+                        <td>{{ doc.groom_mobile_no }}</td>
+                    </tr>
+                    {% if doc.upi and doc.epay_transaction_number %}
+                    <tr>
+                        <td class="label">लेन-देन संख्या:</td>
+                        <td>{{ doc.epay_transaction_number }}</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    {% endif %}
+
+                    {% if doc.challan and doc.challan_number %}
+                    <tr>
+                        <td class="label">चालान संख्या:</td>
+                        <td>{{ doc.challan_number }}</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    {% endif %}
+
+                </table>
+
+                <table class="payment-table">
+                    <tr>
+                        <th>आवेदन का प्रकार</th>
+                        <th>भुगतान राशि</th>
+                        <th>भुगतान माध्यम</th>
+                        <th>बैंक का नाम</th>
+                    </tr>
+                    <tr>
+                        <td>विवाह प्रमाणपत्र</td>
+                        <td>₹ {{ doc.total_amount }}</td>
+                        <td>
+                            {% if doc.upi|int %} यूपीआई
+                            {% elif doc.pos|int %} पीओएस
+                            {% elif doc.cash|int %} नकद
+                            {% elif doc.cheque|int %} चेक
+                            {% elif doc.challan|int %} चालान
+                            {% else %} {{ doc.payment_mode or "-" }}
+                            {% endif %}
+                        </td>
+                        <td>{{ doc.challan_bank_name or "-" }}</td>
+                    </tr>
+                </table>
+
+                <div class="footer">
+                    <div class="footer-pair">
+                        <span class="bold">शब्दों में राशि:</span> {{ amount_in_words }}
+                    </div>
+                    <div class="footer-pair">
+                        <span class="bold">प्राप्तकर्ता:</span> {{ doc.user_id }}
+                    </div>
+                    <p><b>नोट:</b> यह कंप्यूटर जनित रसीद है</p>
+                </div>
+            </div>
+        </div>
+
+        {% if not loop.last %}
+        <hr style="border: none; border-top: 1px dashed #524f4f; margin: 30px 0;">
+ 
+        {% endif %}
+        {% endfor %}
+    </div>
+</body>
+
+</html>

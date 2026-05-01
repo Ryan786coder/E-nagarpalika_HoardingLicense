@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-03 15:26:42.493994",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "vkyc_response_section",
+  "requestid",
+  "dobpercentage",
+  "videourl",
+  "column_break_tplu",
+  "status",
+  "facepercentage",
+  "photourl",
+  "column_break_lesp",
+  "namepercentage",
+  "statementpercentage",
+  "identitydocumenturl"
+ ],
+ "fields": [
+  {
+   "fieldname": "vkyc_response_section",
+   "fieldtype": "Section Break",
+   "label": "VKYC Response"
+  },
+  {
+   "fieldname": "requestid",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "RequestId"
+  },
+  {
+   "fieldname": "column_break_tplu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dobpercentage",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "DOBPercentage"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status"
+  },
+  {
+   "fieldname": "facepercentage",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "FacePercentage"
+  },
+  {
+   "fieldname": "column_break_lesp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "namepercentage",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "NamePercentage"
+  },
+  {
+   "fieldname": "statementpercentage",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "StatementPercentage"
+  },
+  {
+   "fieldname": "videourl",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "VideoURL"
+  },
+  {
+   "fieldname": "photourl",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "PhotoURL"
+  },
+  {
+   "fieldname": "identitydocumenturl",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "IdentityDocumentURL"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-03 16:00:26.660917",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage VKYC Child",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,703 @@
+{
+ "actions": [],
+ "autoname": "RC-.YY.-.##########.",
+ "creation": "2025-09-11 15:21:25.583143",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "is_legacy",
+  "section_break_uzts",
+  "select_ulbcity",
+  "ulb_name",
+  "mandt",
+  "column_break_jdwl",
+  "requesting_authority",
+  "authority_type",
+  "posting_date",
+  "company_details_section",
+  "company_name",
+  "column_break_zzsc",
+  "gst_number",
+  "column_break_ljjs",
+  "company_conatct_person",
+  "department_details_section",
+  "organisation_name",
+  "column_break_pvvc",
+  "department_name",
+  "column_break_hdww",
+  "contact_person",
+  "section_break_jpfd",
+  "first_name",
+  "applicant_address",
+  "mobile_number",
+  "street",
+  "column_break_eiyy",
+  "middle_name",
+  "applicant_landmark",
+  "alternate_mobile_no",
+  "column_break_caki",
+  "last_name",
+  "pin_code",
+  "concatenation_name",
+  "email_address",
+  "contact_details_section",
+  "office_conatct_no",
+  "column_break_yyvv",
+  "office_email_address",
+  "column_break_dpvf",
+  "office_address_section",
+  "office_address",
+  "column_break_zmki",
+  "office_landmark",
+  "column_break_pdyw",
+  "office_pin_code",
+  "description_of_road_section",
+  "road_type",
+  "column_break_vrer",
+  "road_name",
+  "column_break_eeio",
+  "grade",
+  "section_break_fary",
+  "from_house_nolocation",
+  "heightin_meter",
+  "column_break_gxzn",
+  "to_house_nolocation",
+  "purpose_of_road_cutting",
+  "column_break_lrrn",
+  "lengthin_meter",
+  "specify",
+  "column_break_pmcd",
+  "widthin_meter",
+  "section_break_pesb",
+  "ward",
+  "section_break_hvbq",
+  "description_of_work",
+  "section_break_ojuh",
+  "citizen",
+  "organisation",
+  "company_check",
+  "column_break_xubt",
+  "ulb",
+  "column_break_msit",
+  "attachments_section",
+  "document_attachment",
+  "section_break_puvd",
+  "bank_guarantee",
+  "section_break_zszq",
+  "final_inspection_attachments",
+  "remarks",
+  "section_break_cqqg",
+  "total_amount",
+  "security_deposit",
+  "html_term",
+  "section_break_shko",
+  "column_break_fwzt",
+  "column_break_yzod",
+  "column_break_icqc",
+  "preview",
+  "column_break_lqej",
+  "amended_from",
+  "section_break_envj",
+  "clerk_remarks",
+  "hod_remarks",
+  "hod_completion_remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "select_ulbcity",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB/City",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_jpfd",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_eiyy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_caki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_dpvf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.requesting_authority == \"Citizen\";",
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "fieldname": "column_break_gxzn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "road_type",
+   "fieldtype": "Link",
+   "label": "Road Type",
+   "options": "Road Cutting Road Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_lrrn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "road_name",
+   "fieldtype": "Data",
+   "label": "Road Lane/Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_pmcd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "grade",
+   "fieldtype": "Link",
+   "label": "Grade",
+   "options": "Road Cutting Grade"
+  },
+  {
+   "fieldname": "from_house_nolocation",
+   "fieldtype": "Data",
+   "label": "From House No./Location",
+   "reqd": 1
+  },
+  {
+   "fieldname": "to_house_nolocation",
+   "fieldtype": "Data",
+   "label": "To House No./Location",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lengthin_meter",
+   "fieldtype": "Data",
+   "label": "Length(in meter)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "widthin_meter",
+   "fieldtype": "Data",
+   "label": "Width(in meter)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "heightin_meter",
+   "fieldtype": "Data",
+   "label": "Depth(in meter)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description_of_work",
+   "fieldtype": "Small Text",
+   "label": "Description of Work",
+   "reqd": 1
+  },
+  {
+   "fieldname": "purpose_of_road_cutting",
+   "fieldtype": "Link",
+   "label": "Purpose of Road Cutting",
+   "options": "Purpose of Road Cutting",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "section_break_cqqg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "preview",
+   "fieldtype": "Button",
+   "label": "Preview"
+  },
+  {
+   "fieldname": "section_break_uzts",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_jdwl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Data",
+   "label": "Pin Code",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "description_of_road_section",
+   "fieldtype": "Section Break",
+   "label": "Description of Road"
+  },
+  {
+   "fieldname": "column_break_vrer",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_eeio",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_fary",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_ojuh",
+   "fieldtype": "Section Break",
+   "label": "Road Cutting to be Done By:"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval: doc.requesting_authority == 'Citizen';",
+   "fieldname": "citizen",
+   "fieldtype": "Check",
+   "label": "Citizen",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_xubt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "ulb",
+   "fieldtype": "Check",
+   "label": "ULB",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_msit",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_shko",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_fwzt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_yzod",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_icqc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_lqej",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "html_term",
+   "fieldtype": "HTML",
+   "label": "HTML Term"
+  },
+  {
+   "fetch_from": "select_ulbcity.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "ULB Name"
+  },
+  {
+   "fieldname": "column_break_yyvv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.requesting_authority == \"Citizen\";",
+   "fieldname": "alternate_mobile_no",
+   "fieldtype": "Data",
+   "label": "Alternate Mobile No.",
+   "length": 10
+  },
+  {
+   "depends_on": "eval:doc.requesting_authority == \"Public Sector\";",
+   "fieldname": "department_details_section",
+   "fieldtype": "Section Break",
+   "label": "Department Details"
+  },
+  {
+   "fieldname": "organisation_name",
+   "fieldtype": "Data",
+   "label": "Organisation Name",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Public Sector\";"
+  },
+  {
+   "fieldname": "column_break_pvvc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department_name",
+   "fieldtype": "Data",
+   "label": "Department Name",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Public Sector\";"
+  },
+  {
+   "fieldname": "column_break_hdww",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "A person who will supervise this work",
+   "fieldname": "contact_person",
+   "fieldtype": "Data",
+   "label": "Contact Person",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Public Sector\";"
+  },
+  {
+   "depends_on": "eval: doc.requesting_authority == 'Public Sector' || doc.requesting_authority == 'Private Sector';",
+   "fieldname": "office_conatct_no",
+   "fieldtype": "Data",
+   "label": "Office Conatct No.",
+   "length": 10
+  },
+  {
+   "depends_on": "eval: doc.requesting_authority == 'Public Sector' || doc.requesting_authority == 'Private Sector';",
+   "fieldname": "office_email_address",
+   "fieldtype": "Data",
+   "label": "Office Email Address"
+  },
+  {
+   "depends_on": "eval: doc.requesting_authority == 'Public Sector' || doc.requesting_authority == 'Private Sector';",
+   "fieldname": "office_address_section",
+   "fieldtype": "Section Break",
+   "label": "Office Address"
+  },
+  {
+   "fieldname": "office_address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "mandatory_depends_on": "eval: doc.requesting_authority == 'Public Sector' || doc.requesting_authority == 'Private Sector';"
+  },
+  {
+   "fieldname": "column_break_zmki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "office_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "column_break_pdyw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "office_pin_code",
+   "fieldtype": "Data",
+   "label": "Pin Code",
+   "length": 6,
+   "mandatory_depends_on": "eval: doc.requesting_authority == 'Public Sector' || doc.requesting_authority == 'Private Sector';"
+  },
+  {
+   "depends_on": "eval:doc.requesting_authority == \"Private Sector\";",
+   "fieldname": "company_details_section",
+   "fieldtype": "Section Break",
+   "label": "Company Details"
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "label": "Company Name",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Private Sector\";"
+  },
+  {
+   "fieldname": "column_break_zzsc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gst_number",
+   "fieldtype": "Data",
+   "label": "GST Number",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Private Sector\";"
+  },
+  {
+   "fieldname": "column_break_ljjs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "A person who will supervise this work",
+   "fieldname": "company_conatct_person",
+   "fieldtype": "Data",
+   "label": "Contact Person",
+   "mandatory_depends_on": "eval:doc.requesting_authority == \"Private Sector\";"
+  },
+  {
+   "fieldname": "applicant_address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "applicant_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval: doc.requesting_authority == 'Public Sector';",
+   "fieldname": "organisation",
+   "fieldtype": "Check",
+   "label": "Organisation",
+   "search_index": 1
+  },
+  {
+   "fieldname": "requesting_authority",
+   "fieldtype": "Select",
+   "label": "Requesting Authority",
+   "options": "Citizen\nPublic Sector\nPrivate Sector",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Road Cutting Application",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.requesting_authority == 'Private Sector';",
+   "fieldname": "company_check",
+   "fieldtype": "Check",
+   "label": "Company",
+   "search_index": 1
+  },
+  {
+   "fieldname": "concatenation_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Applicant Name"
+  },
+  {
+   "depends_on": "eval:doc.purpose_of_road_cutting == \"Other\";",
+   "fieldname": "specify",
+   "fieldtype": "Data",
+   "label": "Specify",
+   "mandatory_depends_on": "eval:doc.purpose_of_road_cutting == \"Other\";"
+  },
+  {
+   "fieldname": "section_break_hvbq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "document_attachment",
+   "fieldtype": "Table",
+   "label": "Document Attachemnt",
+   "options": "Road Cutting Document Templates"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Table",
+   "label": "Ward",
+   "options": "Road Cutting Ward"
+  },
+  {
+   "fieldname": "section_break_pesb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "authority_type",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Authority Type"
+  },
+  {
+   "fieldname": "street",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Street"
+  },
+  {
+   "fieldname": "mandt",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Mandt"
+  },
+  {
+   "fieldname": "section_break_zszq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "final_inspection_attachments",
+   "fieldtype": "Table",
+   "label": "Final Inspection Attachments",
+   "options": "Road Cutting Document Templates"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "depends_on": "eval:doc.workflow_state == \"Payment Pending\";",
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount"
+  },
+  {
+   "fieldname": "section_break_puvd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.workflow_state == \"Payment Pending\";",
+   "fieldname": "security_deposit",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Security Deposit"
+  },
+  {
+   "depends_on": "eval:doc.ulb == 0;",
+   "fieldname": "bank_guarantee",
+   "fieldtype": "Table",
+   "label": "Bank Guarantee",
+   "options": "Road Cutting Document Templates"
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "section_break_envj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:!(doc.__islocal)",
+   "fieldname": "clerk_remarks",
+   "fieldtype": "Small Text",
+   "label": "Clerk Remarks"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.is_legacy == 1;",
+   "fieldname": "is_legacy",
+   "fieldtype": "Check",
+   "label": "Is Legacy"
+  },
+  {
+   "fieldname": "hod_remarks",
+   "fieldtype": "Small Text",
+   "label": "HOD Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hod_completion_remarks",
+   "fieldtype": "Small Text",
+   "label": "HOD Completion Remarks",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-26 13:17:50.832451",
+ "modified_by": "Administrator",
+ "module": "Road Cutting",
+ "name": "Road Cutting Application",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting HOD",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting Inspector",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

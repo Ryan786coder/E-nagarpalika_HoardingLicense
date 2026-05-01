@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2026-03-02 12:05:59.228989",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-03-12 15:24:47.669165",
+ "modified_by": "Administrator",
+ "module": "Citizen Services",
+ "name": "ulb-wise-collection-",
+ "owner": "Administrator",
+ "page_name": "ulb-wise-collection-",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "ULB Wise Collection Report"
+}

@@ -1,0 +1,93 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"44ZO8TBAi_\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Road Cutting Configuration</span>\",\"col\":12}},{\"id\":\"6JdTCUGuwp\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":4}}]",
+ "creation": "2025-09-26 12:10:38.525808",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "setting-gear",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Road Cutting Configuration",
+ "links": [
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Road Cutting Document List",
+   "link_count": 0,
+   "link_to": "Road Cutting Document List",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Road Cutting Grade",
+   "link_count": 0,
+   "link_to": "Road Cutting Grade",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Road Cutting Road Type",
+   "link_count": 0,
+   "link_to": "Road Cutting Road Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purpose of Road Cutting",
+   "link_count": 0,
+   "link_to": "Purpose of Road Cutting",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-12-29 16:28:51.849890",
+ "modified_by": "Administrator",
+ "module": "Road Cutting",
+ "name": "Road Cutting Configuration",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 70.0,
+ "shortcuts": [],
+ "title": "Road Cutting Configuration"
+}

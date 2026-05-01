@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-02-27 16:39:58.196071",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "head_remark",
+  "section_break_ilsq",
+  "posting_date",
+  "column_break_lipq",
+  "remarks",
+  "generate"
+ ],
+ "fields": [
+  {
+   "default": "now",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lipq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks",
+   "reqd": 1
+  },
+  {
+   "fieldname": "generate",
+   "fieldtype": "Button",
+   "label": "Generate"
+  },
+  {
+   "fieldname": "head_remark",
+   "fieldtype": "Heading",
+   "label": "Note : The tool updates the certificate details based on connection date as issue date and certificate if exist for old licenses. "
+  },
+  {
+   "fieldname": "section_break_ilsq",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-27 16:47:39.751133",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Certificate Details Update for Existing Connection",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,856 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HLCD-.YY.-.######.",
+ "creation": "2025-10-23 16:47:12.103123",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "is_non_company",
+  "column_break_lwdi",
+  "service_name",
+  "column_break_ffhf",
+  "is_legacy",
+  "registration_details_section",
+  "ulb",
+  "column_break_krjs",
+  "company_registration_number",
+  "column_break_sbgf",
+  "application_no",
+  "company_registration_details_section",
+  "select_ulb",
+  "column_break_ejuj",
+  "company_application_number",
+  "column_break_lzok",
+  "type_of_registration",
+  "company_details_section",
+  "company_name",
+  "column_break_pcif",
+  "property_agency_owner_name",
+  "column_break_cxof",
+  "gst_number",
+  "details_of_the_owners__directors__properietor__partners_section",
+  "owners_details",
+  "applicant__owner_details_section",
+  "applicant_name",
+  "column_break_owir",
+  "mobile_number",
+  "column_break_nezx",
+  "registration_number",
+  "email_id",
+  "processing_fee_section_section",
+  "table_ukni",
+  "determination_of_license_fee_section",
+  "table_lfmt",
+  "illumination_and_position_details_section",
+  "is_the_sign_single_or_double_sided",
+  "type_of_illumination",
+  "illumination_applied_for",
+  "position__location_omd",
+  "street_address",
+  "describe_position_on_the_site__property",
+  "application_processing_fee",
+  "column_break_wsjt",
+  "application_processing_fee_demand_draft_cheque_details_section",
+  "demand_draft",
+  "column_break_mvql",
+  "cheque_from_applicaton",
+  "column_break_navy",
+  "upload_document",
+  "column_break_gvtu",
+  "upload_document_view",
+  "column_break_qvrq",
+  "upload_required_documents_section",
+  "attach_one",
+  "attach_one_view",
+  "attach_two",
+  "attach_two_view",
+  "attach_three",
+  "attach_three_view",
+  "attach_four",
+  "attach_four_view",
+  "attach_five",
+  "attach_five_view",
+  "attach_six",
+  "attach_six_view",
+  "column_break_cuez",
+  "section_break_tegb",
+  "column_break_edid",
+  "total_payable",
+  "column_break_zgfw",
+  "total_amount",
+  "column_break_gehm",
+  "mode_of_payment_section",
+  "cash",
+  "column_break_eydo",
+  "cheque",
+  "column_break_iwjl",
+  "upi",
+  "column_break_oqmc",
+  "pos",
+  "section_break_cnlc",
+  "cheque_issue_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "cheque_status",
+  "column_break_heik",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "enp_payment_gateway",
+  "column_break_gxof",
+  "account_holder_name",
+  "bank_card_name",
+  "epay_mobile_number",
+  "epay_bank_date",
+  "column_break_nsae",
+  "bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "section_break_rfxe",
+  "remarks",
+  "column_break_gmcn",
+  "pay_button",
+  "column_break_bixz",
+  "section_break_abbc",
+  "payment_status",
+  "column_break_mfzb",
+  "mode_of_collection",
+  "column_break_zhco",
+  "collection_id",
+  "column_break_gsae",
+  "application_id"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "is_non_company",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Is Non Company"
+  },
+  {
+   "fieldname": "column_break_lwdi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ffhf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "registration_details_section",
+   "fieldtype": "Section Break",
+   "label": "Registration Details"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "mandatory_depends_on": "is_non_company",
+   "options": "ULB",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_krjs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "company_registration_number",
+   "fieldtype": "Data",
+   "label": "Company Registration Number",
+   "mandatory_depends_on": "is_non_company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_sbgf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "application_no",
+   "fieldtype": "Data",
+   "label": "Application No",
+   "mandatory_depends_on": "is_non_company",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.is_non_company==0",
+   "fieldname": "company_registration_details_section",
+   "fieldtype": "Section Break",
+   "label": "Company Registration Details"
+  },
+  {
+   "fieldname": "select_ulb",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ejuj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "company_application_number",
+   "fieldtype": "Link",
+   "label": "Company Application Number",
+   "options": "Hoarding Company Registration",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lzok",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type_of_registration",
+   "fieldtype": "Data",
+   "label": "Type of Registration",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.is_non_company==0",
+   "fieldname": "company_details_section",
+   "fieldtype": "Section Break",
+   "label": "Company Details"
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "label": "Company Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pcif",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_agency_owner_name",
+   "fieldtype": "Data",
+   "label": "Property/Agency/Owner Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cxof",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gst_number",
+   "fieldtype": "Data",
+   "label": "GST Number",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.is_non_company==0",
+   "fieldname": "details_of_the_owners__directors__properietor__partners_section",
+   "fieldtype": "Section Break",
+   "label": "Details of The Owners / Directors / Proprietor / Partners"
+  },
+  {
+   "depends_on": "eval:doc.is_non_company==0",
+   "fieldname": "owners_details",
+   "fieldtype": "Table",
+   "label": "Owners Details",
+   "options": "Hoarding Owners Details"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "applicant__owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant / Owner Details"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "applicant_name",
+   "fieldtype": "Data",
+   "label": "Name of the owner of the property/Applicant Name",
+   "mandatory_depends_on": "is_non_company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_owir",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "mandatory_depends_on": "is_non_company",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "processing_fee_section_section",
+   "fieldtype": "Section Break",
+   "label": "Processing Fee Section"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "table_ukni",
+   "fieldtype": "Table",
+   "options": "Processing Fee Section Details ReadOnly"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "determination_of_license_fee_section",
+   "fieldtype": "Section Break",
+   "label": "Determination of License Fee"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "table_lfmt",
+   "fieldtype": "Table",
+   "options": "Determination of License Fee ReadOnly"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "illumination_and_position_details_section",
+   "fieldtype": "Section Break",
+   "label": "Illumination and Position Details"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "is_the_sign_single_or_double_sided",
+   "fieldtype": "Data",
+   "label": "Is the sign single or double sided",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "type_of_illumination",
+   "fieldtype": "Data",
+   "label": "Type of Illumination",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "illumination_applied_for",
+   "fieldtype": "Data",
+   "label": "Illumination applied for",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "position__location_omd",
+   "fieldtype": "Data",
+   "label": "Position / Location OMD",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "street_address",
+   "fieldtype": "Small Text",
+   "label": "Street Address",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "describe_position_on_the_site__property",
+   "fieldtype": "Data",
+   "label": "Describe position on the site / Property",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "application_processing_fee",
+   "fieldtype": "Currency",
+   "label": "Application Processing Fee",
+   "mandatory_depends_on": "is_non_company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wsjt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_payment_section",
+   "fieldtype": "Section Break",
+   "label": "Mode Of Payment"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_eydo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "fieldname": "column_break_iwjl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "upi",
+   "fieldtype": "Check",
+   "label": "UPI"
+  },
+  {
+   "fieldname": "column_break_oqmc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "label": "POS"
+  },
+  {
+   "fieldname": "section_break_rfxe",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remarks",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gmcn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bixz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_tegb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_edid",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_payable",
+   "fieldtype": "Currency",
+   "label": "Total Payable",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zgfw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gehm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pay_button",
+   "fieldtype": "Button",
+   "label": "Pay"
+  },
+  {
+   "fieldname": "column_break_nezx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "registration_number",
+   "fieldtype": "Data",
+   "label": "Registration Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_cnlc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque == 1",
+   "fieldname": "cheque_issue_date",
+   "fieldtype": "Date",
+   "label": "Cheque Issue date",
+   "mandatory_depends_on": "cheque"
+  },
+  {
+   "depends_on": "eval:doc.pos==1",
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.upi==1",
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.cheque == 1",
+   "fieldname": "cheque_status",
+   "fieldtype": "Data",
+   "label": "Cheque Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_heik",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque == 1",
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number",
+   "mandatory_depends_on": "cheque"
+  },
+  {
+   "depends_on": "eval:doc.pos==1",
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.upi==1",
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.upi == 1",
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Link",
+   "label": "ENP Payment Gateway",
+   "options": "ENP Payment Gateway",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gxof",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque == 1",
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name",
+   "mandatory_depends_on": "cheque"
+  },
+  {
+   "depends_on": "eval:doc.pos==1",
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.upi==1",
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.upi == 1",
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nsae",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.cheque == 1",
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "mandatory_depends_on": "cheque"
+  },
+  {
+   "depends_on": "eval:doc.pos==1",
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.upi==1",
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_abbc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "\nPending\nCompleted\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mfzb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "ULB",
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "application_processing_fee_demand_draft_cheque_details_section",
+   "fieldtype": "Section Break",
+   "label": "Application Processing Fee Demand Draft/ Cheque Details"
+  },
+  {
+   "default": "0",
+   "depends_on": "is_non_company",
+   "fieldname": "demand_draft",
+   "fieldtype": "Check",
+   "label": "Demand Draft",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mvql",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "depends_on": "is_non_company",
+   "fieldname": "cheque_from_applicaton",
+   "fieldtype": "Check",
+   "label": "Cheque",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_navy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "upload_document",
+   "fieldtype": "Data",
+   "label": "Upload Document",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gvtu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qvrq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "upload_required_documents_section",
+   "fieldtype": "Section Break",
+   "label": "Upload Required Documents"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "attach_one",
+   "fieldtype": "Attach",
+   "label": "A drawing showing the locatlity plan, marginal open spaces (MOS)",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "attach_two",
+   "fieldtype": "Attach",
+   "label": "Complete specification and drawing showing dimension of outdoor media device, if applicable",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "attach_three",
+   "fieldtype": "Attach",
+   "label": "Design and structure certified by a structural engineer, if applicable",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "attach_four",
+   "fieldtype": "Attach",
+   "label": "Approved building plan approved by competent authority, if applicable",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "attach_five",
+   "fieldtype": "Attach",
+   "label": "Any other updated information in the application form (Form-III) as required by the competent authority",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "attach_six",
+   "fieldtype": "Attach",
+   "label": "Self-certification confirming the property is not in any prohibited zone for the purpose of advertisement",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_cuez",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "upload_document_view",
+   "fieldtype": "Button",
+   "label": "View"
+  },
+  {
+   "fieldname": "attach_one_view",
+   "fieldtype": "Button",
+   "label": "View"
+  },
+  {
+   "fieldname": "attach_two_view",
+   "fieldtype": "Button",
+   "label": "View"
+  },
+  {
+   "fieldname": "attach_three_view",
+   "fieldtype": "Button",
+   "label": "View"
+  },
+  {
+   "fieldname": "attach_four_view",
+   "fieldtype": "Button",
+   "label": "View"
+  },
+  {
+   "fieldname": "attach_five_view",
+   "fieldtype": "Button",
+   "label": "View"
+  },
+  {
+   "fieldname": "attach_six_view",
+   "fieldtype": "Button",
+   "label": "View"
+  },
+  {
+   "fieldname": "column_break_zhco",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "collection_id",
+   "fieldtype": "Data",
+   "label": "Collection ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gsae",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Data",
+   "label": "Application ID",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Service Name"
+  },
+  {
+   "depends_on": "is_non_company",
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_legacy",
+   "fieldtype": "Check",
+   "label": "Is Legacy",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Total Amount",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-19 15:29:50.768058",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding Cash Desk",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Inspector",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

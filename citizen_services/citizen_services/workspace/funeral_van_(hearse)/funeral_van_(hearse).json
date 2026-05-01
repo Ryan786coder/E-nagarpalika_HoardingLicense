@@ -1,0 +1,152 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"n5v2UM5lkW\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Funeral Van (Hearse)</span>\",\"col\":12}},{\"id\":\"fL0h7ZV3Ey\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Funeral Van Number Cards\",\"col\":12}},{\"id\":\"ov5bpohCzL\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Funeral Van\",\"col\":12}},{\"id\":\"VjESqXH04z\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Quick Services</b></span>\",\"col\":12}},{\"id\":\"DHT4wwUkR6\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk\",\"col\":4}},{\"id\":\"CQYLE6V5C4\",\"type\":\"card\",\"data\":{\"card_name\":\"Registration & Work\",\"col\":4}},{\"id\":\"dctl72KCSF\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Report\",\"col\":4}}]",
+ "creation": "2025-08-20 16:16:40.127428",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Funeral Van Number Cards",
+   "label": "Funeral Van Number Cards"
+  },
+  {
+   "custom_block_name": "Funeral Van",
+   "label": "Funeral Van"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "folder-normal-large",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Funeral Van (Hearse)",
+ "links": [
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Funeral Van Registration",
+   "link_count": 0,
+   "link_to": "Funeral Van",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 0,
+   "link_to": "sor-cash-desk",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duplicate Receipt",
+   "link_count": 0,
+   "link_to": "services-duplicate-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Report",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection Report",
+   "link_count": 0,
+   "link_to": "service-collection-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registration & Work",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "New",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Application",
+   "link_count": 0,
+   "link_to": "Funeral Van",
+   "link_type": "DocType",
+   "onboard": 0,
+   "only_for": "India",
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Items",
+   "link_count": 0,
+   "link_to": "funeral-action-items",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-10-29 13:13:05.204230",
+ "modified_by": "Administrator",
+ "module": "Citizen Services",
+ "name": "Funeral Van (Hearse)",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Funeral Clerk"
+  },
+  {
+   "role": "Funeral HOD"
+  }
+ ],
+ "sequence_id": 47.0,
+ "shortcuts": [],
+ "title": "Funeral Van (Hearse)"
+}

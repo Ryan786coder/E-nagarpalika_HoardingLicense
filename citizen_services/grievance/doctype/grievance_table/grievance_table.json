@@ -1,0 +1,32 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-14 12:27:53.032051",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "complaint_subtype"
+ ],
+ "fields": [
+  {
+   "fieldname": "complaint_subtype",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Complaint Sub-Type"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-06 16:00:04.691100",
+ "modified_by": "Administrator",
+ "module": "Grievance",
+ "name": "Grievance table",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Trade License Certificate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet"> -->
+
+  <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #fff;
+        font-family: "Inter", sans-serif;
+      }
+
+      @page {
+        size: A4;
+        margin: 5mm;
+      }
+
+      .page-container {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        background: url("{{ borderimage }}") no-repeat center center;
+        background-size: 100% 100%;
+        padding: 10mm;
+        overflow: hidden;
+      }
+
+      .certificate-bg {
+        border: 0px;
+        position: absolute;
+        top: 0; 
+        left: 0;
+        width: 50%; 
+        height: 50%;
+        background-image: url("{{ camera_logo }}");
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: 100%;
+        background-origin: content-box;
+        opacity: 0.14;
+        z-index: -1;
+        filter: blur(0.2px);
+        padding: 0;
+        margin-top: 22rem;
+        margin-left: 11rem;
+        overflow: hidden;
+      }
+
+      .certificate-bg-aggressive {
+        border: 0px;
+        position: absolute;
+        top: 0; 
+        left: 0;
+        width: 50%; 
+        height: 50%;
+        background-image: url("{{ camera_logo }}");
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: 130%;
+        background-origin: content-box;
+        opacity: 0.14;
+        z-index: -1;
+        filter: blur(0.2px);
+        padding: 0;
+        margin-top: 22rem;
+        margin-left: 11rem;
+        overflow: hidden;
+      }
+
+      /* If the camera logo PNG itself has borders, this alternative approach clips them */
+      .certificate-bg-alternative {
+        border: 0px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80%; /* Adjust to crop borders */
+        height: 80%; /* Adjust to crop borders */
+        background-image: url("{{ camera_logo }}");
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: 120%; /* Zoom in to crop borders */
+        opacity: 0.14;
+        z-index: -1;
+        filter: blur(0.2px);
+        overflow: hidden; /* Clips anything outside */
+      }
+
+      @media print {
+        .certificate-bg,
+        .certificate-bg-alternative {
+          opacity: 0.17;
+        }
+      }
+
+      .certificate {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .certificate-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      .certificate-header {
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .certificate-header img {
+        width: 60px;
+        height: 60px;
+      }
+
+      .certificate-header h2 {
+        margin: 5px 0;
+        font-size: 18px;
+      }
+
+      .certificate-header p {
+        font-size: 12px;
+        margin: 2px 0;
+      }
+
+      /* Table styles unchanged */
+      .certificate-table,
+      .certificate-table-top,
+      .certificate-table-item {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .certificate-table {
+        margin-top: 10px;
+      }
+
+      .certificate-table th,
+      .certificate-table td {
+        padding: 4px;
+        text-align: left;
+        font-size: 12px;
+      }
+
+      .certificate-table-top {
+        margin-top: 5px;
+        background-color: #F2F3F4;
+        border-top: 1px solid #000;
+        border-bottom: 1px solid #000;
+      }
+
+      .certificate-table-top th,
+      .certificate-table-top td {
+        text-align: center;
+        font-size: 12px;
+        background-color: rgb(231, 231, 231);
+        padding: 4px 2px;
+      }
+  </style>
+
+</head>
+
+<body>
+<div class="page-container">
+
+  <div class="certificate-bg"></div> <!-- updated watermark -->
+
+  <div class="certificate-content">
+    <div class="certificate">
+      <div class="certificate-header">
+        <img src="{{ logo_photo }}" alt="State Logo"
+            style="height: 65px; width: 60px; border: 0px solid #ffffff; z-index: 5;" />
+        <h1>
+          <span style="font-family: serif; font-weight: bold; font-size: 18px;">Government of Madhya Pradesh</span>
+          <span style="font-size: 16px; font-weight: bold;">/ मध्य प्रदेश शासन, भारत</span>
+        </h1>
+        <h4 style="font-family: serif; font-weight: normal; font-size: 12px; margin-top: 6px;">Sanitation &amp; Solid Waste Management Department/योजना, आर्थिक एवं सांख्यिकी विभाग</h4>
+        <h5><span style="font-family: serif; font-weight: normal; font-size: 13.5px;">Certificate of Permission for Flim Production and Shooting/</span></h5>
+        <h4><span style="font-family: serif; font-weight: bold; font-size: 12px;">चलचित्र/फिल्म निर्माण तथा शूटिंग हेतु अनुमति प्रमाण–पत्र</span></h4>
+        <h4><span style="font-family: serif; font-weight: lighter; font-size: 12.5px;">Madhya Pradesh Film Development Corporation (MDFDC) Act, 2004</span></h4>
+        <h6><span style="font-family: serif; font-weight: bold;">{{ ulb_name }}</span></h6>
+        <p style="margin-bottom: 5px;"><span style="font-family: serif; font-weight: normal;">{{ year_period }}</span></p>
+      </div>
+
+      <hr>
+
+      <div style="background-color: #f2f3f4; padding: 8px 12px; text-align: center; font-size: 12px; line-height: 1.5; margin: 2px 0;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 13px; background: #f2f3f4;">
+            <tr>
+                <th style="padding: 2px; text-align: center;">Production House</th>
+                <th style="padding: 2px; text-align: center;">Production Registration Number</th>
+                <th style="padding: 2px; text-align: center;">Certificate Issue Date</th>
+            </tr>
+
+            <tr>
+                <td style="padding: 2px; text-align: center;">
+                    {{ doc.production_house_name or "-" }}
+                </td>
+                <td style="padding: 2px; text-align: center;">
+                    {{ doc.production_registration_no or "-" }}
+                </td>
+                <td style="padding: 2px; text-align: center;">
+                    {{ issued_date or "-" }}
+                </td>
+            </tr>
+        </table>
+      </div>
+
+      <hr>
+
+      <!-- ======================= TABLE CONTENT REMAINS SAME ===================== -->
+      <!-- NO CHANGE DONE HERE TO AVOID BREAKING FUNCTIONALITY -->
+
+      <table style="width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 10px;">
+        <tr>
+          <th style="width: 25%; text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Application No./</strong><br>आवेदन की तिथि:
+          </th>
+          <td style="width: 25%; padding: 4px; vertical-align: top;">{{ doc.name }}</td>
+          <th style="width: 25%; text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Application Date/</strong><br>वधू का नाम:
+          </th>
+          <td style="width: 25%; padding: 4px; vertical-align: top;">{{ frappe.utils.formatdate(doc.creation, "dd-MM-yyyy") }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Applicant Name/</strong><br>आवेदक का नाम:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ applicant_name }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Certificate No./</strong><br>प्रमाण पत्र संख्या:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ certificate_number }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+           <strong>Firm Type/</strong><br>संस्था क्रमांक:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ doc.company_type }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Project Name/</strong><br>परियोजना का नाम:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ doc.project_name }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Sub-Service/</strong><br>उप-सेवा:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ doc.sub_service }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Ph. No./</strong><br>दूरभाष संख्या:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ doc.applicant_mobile_number }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Production Address/</strong><br>निर्माण / प्रोडक्शन का पता:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ doc.office_address }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            <strong>Applicant Address/</strong><br>आवेदक का पता:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ doc.applicant_address }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: bold; font-size: 12px;">
+            Total Fee:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ doc.total_amount }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: bold; font-size: 12px;">
+            
+          </th>
+          <td style="padding: 4px; vertical-align: top;"></td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: bold; font-size: 12px;">
+            Charges Detail
+          </th>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            
+          </th>
+          <td style="padding: 4px; vertical-align: top;"></td>
+        </tr>
+      </table>
+
+      <table style="width: 100%; border-collapse: collapse; font-size: 11px; margin-top: 10px;">
+        <thead>
+            <tr style="border-bottom: 1px solid #000;">
+                <th style="padding: 6px; text-align: left;">DESCRIPTION</th>
+                <th style="padding: 6px; text-align: center;">PERMISSION CHARGES</th>
+                <th style="padding: 6px; text-align: center;">OTHER CHARGES</th>
+                <th style="padding: 6px; text-align: right;">AMOUNT</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr style="border-bottom: 1px solid #ddd;">
+                <td style="padding: 6px;">
+                    {{ doc.description or "Movie Shooting" }}
+                </td>
+                <td style="padding: 6px; text-align: center;">
+                    ₹{{ "{:,.2f}".format(doc.permission_charges|float) if doc.permission_charges else "0.00" }}
+                </td>
+                <td style="padding: 6px; text-align: center;">
+                    ₹{{ "{:,.2f}".format(doc.other_charges|float) if doc.other_charges else "0.00" }}
+                </td>
+                <td style="padding: 6px; text-align: right;">
+                    ₹{{ "{:,.2f}".format(doc.total_amount|float) if doc.total_amount else "0.00" }}
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+      <hr>
+
+      <div style="width: 100%; margin-top: 15px; font-size: 10px;">
+        <table style="width: 100%; margin-top: 12px; border-collapse: collapse;">
+          <tr>
+            <td style="width: 50%; vertical-align: middle; text-align: left; padding-left: 20px;">
+              <div style="
+                  width: 90px;
+                  height: 90px;
+                  display: inline-block;">
+                <img src="{{ qr_code }}" alt="QR Code" style="width: 100%; height: 100%; object-fit: contain;">
+              </div>
+            </td>
+
+            <td style="width: 50%; text-align: right; vertical-align: top; padding-right: 30px;">
+              <div style="width: 120px; height: 100px; display: inline-block; padding: 6px; box-sizing: border-box;">
+                <table style="width: 100%; font-size: 10px; border-collapse: collapse;">
+                  </tr>
+                </table>
+              </div>
+                <p style="font-weight: 600; font-size: 14px; margin: 0 0 4px; text-align: center; padding-left: 150px;">E-sign</p>
+            </td>
+          </tr>
+        </table>
+
+        <p style="margin: 6px 0; margin-top: 20px; font-size: 9.2px; font-weight: bold; text-align: center;">
+          THIS IS A COMPUTER GENERATED CERTIFICATE. THIS CERTIFICATE IS A VALID LEGAL DOCUMENT FOR ALL OFFICIAL PURPOSE
+        </p>
+        <p style="margin: 4px 0; text-align: center;">
+          "यह केवल कंप्यूटर द्वारा जारी किया गया प्रमाण पत्र है, जो सभी शासकीय कार्यों हेतु मान्य दस्तावेज़ है"
+        </p>
+        <p style="margin: 4px 0; text-align: center;">
+          THE AUTHENTICITY OF THE CERTIFICATE CAN BE VERIFIED FROM THE WEBSITE www.enagarapalika.mp.gov.in
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>

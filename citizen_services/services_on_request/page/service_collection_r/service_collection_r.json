@@ -1,0 +1,55 @@
+{
+ "content": null,
+ "creation": "2025-09-25 11:31:31.923405",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-10-03 17:32:05.576240",
+ "modified_by": "Administrator",
+ "module": "Services On Request",
+ "name": "service-collection-r",
+ "owner": "Administrator",
+ "page_name": "service-collection-r",
+ "roles": [
+  {
+   "role": "Mobile Toilet Clerk"
+  },
+  {
+   "role": "Mobile Toilet HOD"
+  },
+  {
+   "role": "Auditorium Clerk"
+  },
+  {
+   "role": "Auditorium HOD"
+  },
+  {
+   "role": "Water Tanker Clerk"
+  },
+  {
+   "role": "Water Tanker HOD"
+  },
+  {
+   "role": "Litter Collection Clerk"
+  },
+  {
+   "role": "Litter Collection HOD"
+  },
+  {
+   "role": "Debris Collection Clerk"
+  },
+  {
+   "role": "Debris Collection HOD"
+  },
+  {
+   "role": "Septic Sewerage Clerk"
+  },
+  {
+   "role": "Septic Sewerage HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

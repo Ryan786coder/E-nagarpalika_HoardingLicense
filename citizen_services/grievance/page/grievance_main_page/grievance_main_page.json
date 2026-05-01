@@ -1,0 +1,25 @@
+{
+ "content": null,
+ "creation": "2025-10-10 10:48:36.132910",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-10-10 10:48:36.132910",
+ "modified_by": "Administrator",
+ "module": "Grievance",
+ "name": "grievance-main-page",
+ "owner": "Administrator",
+ "page_name": "grievance-main-page",
+ "roles": [
+  {
+   "role": "Grievance Clerk"
+  },
+  {
+   "role": "Grievance CMO"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

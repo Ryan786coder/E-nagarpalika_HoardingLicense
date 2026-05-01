@@ -1,0 +1,153 @@
+{
+ "actions": [],
+ "creation": "2025-09-18 16:53:08.463948",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9fba",
+  "ulb_city_code",
+  "application_id",
+  "approval_issue_date",
+  "column_break_biiz",
+  "drillingcutting_charges",
+  "labour_charges",
+  "security_deposit",
+  "restoration_charges",
+  "other_charges",
+  "total_amount",
+  "attachments_section",
+  "attachments_demand",
+  "section_break_tplf",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9fba",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB/City",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Application ID",
+   "options": "Road Cutting Application",
+   "set_only_once": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_biiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approval_issue_date",
+   "fieldtype": "Date",
+   "label": "Approval Issue Date"
+  },
+  {
+   "fieldname": "drillingcutting_charges",
+   "fieldtype": "Currency",
+   "label": "Drilling/Cutting Charges"
+  },
+  {
+   "fieldname": "labour_charges",
+   "fieldtype": "Currency",
+   "label": "Labour Charges"
+  },
+  {
+   "fieldname": "security_deposit",
+   "fieldtype": "Currency",
+   "label": "Security Deposit"
+  },
+  {
+   "fieldname": "restoration_charges",
+   "fieldtype": "Currency",
+   "label": "Restoration Charges"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Currency",
+   "label": "Other Charges"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "section_break_tplf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "attachments_demand",
+   "fieldtype": "Table",
+   "label": "Attachments Demand",
+   "options": "Road Cutting Document Templates"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-12 18:08:05.250626",
+ "modified_by": "Administrator",
+ "module": "Road Cutting",
+ "name": "Road Cutting Demand",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Road Cutting Inspector",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "read_only": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

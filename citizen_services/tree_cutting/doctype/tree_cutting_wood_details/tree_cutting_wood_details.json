@@ -1,0 +1,51 @@
+{
+ "actions": [],
+ "creation": "2025-10-11 16:46:01.336827",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "species",
+  "type_of_produce_wood",
+  "width",
+  "volume"
+ ],
+ "fields": [
+  {
+   "fieldname": "species",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Species"
+  },
+  {
+   "fieldname": "type_of_produce_wood",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Type of Produce wood"
+  },
+  {
+   "fieldname": "width",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Weight(qtl)"
+  },
+  {
+   "fieldname": "volume",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Volume(m3)"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-13 14:52:21.167324",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting Wood Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

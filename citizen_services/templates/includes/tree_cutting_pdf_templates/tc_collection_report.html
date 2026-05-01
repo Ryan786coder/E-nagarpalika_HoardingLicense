@@ -1,0 +1,170 @@
+{% set ulb_name = frappe.db.get_value('ULB', transactions[0].ulb_city_code, 'ulb_name') %}
+<html>
+<head>
+    <style>
+        body {
+            font-family: 
+            "Noto Sans Devanagari",
+            "Mangal",
+            "Kalimati",
+            "Lohit-Devanagari",
+            Arial,
+            sans-serif;
+            font-size: 13px;
+        }
+    
+        #header {
+            background: #D8BFD8;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 20px; /* Adjusted header size */
+            border-radius: 5px;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .table th, .table td {
+            border: 1px solid #000;
+            text-align: center;
+            padding: 8px; /* Adjusted padding */
+            font-size: 13px; /* Smaller font size for better fit */
+        }
+
+        .table th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        .highlight {
+            background-color: #FFB400;
+        }
+
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        .heading {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 13px;
+        }
+
+        .summary-table th, 
+        .summary-table td {
+            border: 1px solid #ddd;
+            padding: 5px 8px;
+            text-align: right;
+        }
+
+        .summary-table th {
+            background-color: #e8d7f3;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .summary-table td:first-child {
+            text-align: left;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .total-highlight {
+            background-color: #fca311;
+            font-weight: bold;
+            padding: 5px;
+            color: black;
+        }
+
+        .print-format {
+            margin-top: 5px;
+            margin-bottom: 5px;
+            margin-right: 3px;
+            margin-left: 3px;
+            position: relative;
+        }
+
+        /* Footer style */
+        .print-footer {
+            position: relative;
+            text-align: right;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="print-format">
+        <p id="header">{{ulb_name or ''}} {{ type }} {{_('Collection Report')}}</p>
+        <div class="clearfix" style="margin-bottom:20px;">
+            <div class="highlight" style="width:20%; float: left;">
+                <p><b>{{_('Cashier Name')}}</b></p>
+                <p><b>{{_('Collection Date')}}</b></p>
+            </div>
+            <div style="float: left; width:30%;">
+                <p style="min-height: 16px;">{{ frappe.get_fullname(user_id) if user_id else '' }}</p>
+                <p>{{ from_date }} {{_('to')}} {{ to_date }}</p>
+            </div>
+        </div>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>{{_('S.No')}}</th>
+                    <th>{{_('Transaction ID')}}</th>
+                    <th>{{_('Application No.')}}</th>
+                    <th>{{_('Transaction Date')}}</th>
+                    <th>{{_('Applicant Name')}}</th>
+                    <th>{{_('Mobile No.')}}</th>
+                    <th>{{_('Amount Collected')}}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% set ns = namespace(total_amount=0) %}
+                {% for transaction in transactions %}
+                    {% set ns.total_amount = ns.total_amount + (transaction.total_amount or 0) %}
+                {% endfor %}
+                {% for transaction in transactions %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ (transaction.name) or '' }}</td>
+                    <td>{{ (transaction.application_id) or '' }}</td>
+                    <td>{{ (transaction.transaction_date) or '' }}</td>
+                    <td>{{ (transaction.applicant_name) or '' }}</td>
+                    <td>{{ (transaction.mobile_number) or '' }}</td>
+                    <td>{{ "{:,.2f}".format(transaction.total_amount) if transaction.total_amount else "" }}</td>
+
+                </tr>
+                {% endfor %}
+                <tr>
+                    <td colspan="6"><strong>{{ _('Total') }}</strong></td>
+                    <td>
+                        <strong>{{ "{:,.2f}".format(ns.total_amount) }}</strong>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="print-footer">
+        {{ _('Printed by') }} {{ frappe.get_fullname(frappe.session.user) }}
+    </div>
+</body>
+</html>

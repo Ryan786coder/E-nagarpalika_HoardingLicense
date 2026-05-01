@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "field:ulb_city_code",
+ "creation": "2025-08-15 23:52:16.518097",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb_city_code",
+  "column_break_wqmn",
+  "ulb_name",
+  "section_break_bduw",
+  "rate_configuration_table"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_wqmn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "ulb_city_code.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "ULB Name"
+  },
+  {
+   "fieldname": "section_break_bduw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "rate_configuration_table",
+   "fieldtype": "Table",
+   "label": "Rate Configuration Table",
+   "options": "Marriage Rate Mapping Table",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-11 11:11:41.515582",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage Amount Configuration",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Registrar",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

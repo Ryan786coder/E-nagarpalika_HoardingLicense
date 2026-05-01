@@ -1,0 +1,147 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"wFC1gyVCIg\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Debris Collection</span>\",\"col\":12}},{\"id\":\"ZYjXTdS-lU\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Debris Collection Status Count Block\",\"col\":12}},{\"id\":\"JUyXg3e-ER\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Debris Collection Pending Application\",\"col\":12}},{\"id\":\"BXh0nE0DaF\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk\",\"col\":4}},{\"id\":\"vb7H5Szc6Y\",\"type\":\"card\",\"data\":{\"card_name\":\"Registration & Work\",\"col\":4}},{\"id\":\"KbidsvVpDy\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Report Collection\",\"col\":4}}]",
+ "creation": "2025-09-25 17:23:58.457993",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Debris Collection Status Count Block",
+   "label": "Debris Collection Status Count Block"
+  },
+  {
+   "custom_block_name": "Debris Collection Pending Application",
+   "label": "Debris Collection Pending Application"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Debris Collection",
+ "links": [
+  {
+   "card_icon": "add_notes",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#169439",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 0,
+   "link_to": "sor-cash-desk",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duplicate Receipt",
+   "link_count": 0,
+   "link_to": "services-duplicate-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "recommend",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Report Collection",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#2F9BB2",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection Report ",
+   "link_count": 0,
+   "link_to": "service-collection-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "select_check_box",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registration & Work",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#ABA632",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "New",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Request",
+   "link_count": 0,
+   "link_to": "Request for Debris Collection",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Item",
+   "link_count": 0,
+   "link_to": "debris-collection-ac",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-11-04 16:46:36.493995",
+ "modified_by": "Administrator",
+ "module": "Debris Collection",
+ "name": "Debris Collection",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Debris Collection Clerk"
+  },
+  {
+   "role": "Debris Collection HOD"
+  }
+ ],
+ "sequence_id": 71.0,
+ "shortcuts": [],
+ "title": "Debris Collection"
+}

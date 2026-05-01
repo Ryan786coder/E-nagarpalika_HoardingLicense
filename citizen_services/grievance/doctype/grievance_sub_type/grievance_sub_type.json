@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:sub_type_code",
+ "creation": "2025-12-07 13:12:03.011991",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "complaint_type",
+  "column_break_kqss",
+  "sub_type_code",
+  "column_break_pwdg",
+  "sub_type_description",
+  "section_break_rjgz",
+  "is_disable",
+  "column_break_zace",
+  "is_hindi"
+ ],
+ "fields": [
+  {
+   "fieldname": "complaint_type",
+   "fieldtype": "Link",
+   "label": "Complaint Type",
+   "options": "Grievance Complaint Type"
+  },
+  {
+   "fieldname": "column_break_kqss",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sub_type_code",
+   "fieldtype": "Data",
+   "label": "Sub-Type Code",
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_pwdg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sub_type_description",
+   "fieldtype": "Data",
+   "label": "Sub-Type Description"
+  },
+  {
+   "fieldname": "section_break_rjgz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_disable",
+   "fieldtype": "Check",
+   "label": "Is Disable"
+  },
+  {
+   "fieldname": "column_break_zace",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_hindi",
+   "fieldtype": "Check",
+   "label": "Is Hindi"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-07 22:10:29.627858",
+ "modified_by": "Administrator",
+ "module": "Grievance",
+ "name": "Grievance Sub Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grievance Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grievance CMO",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "sub_type_description"
+}

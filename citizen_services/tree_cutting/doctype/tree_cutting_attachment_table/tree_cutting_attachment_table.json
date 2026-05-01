@@ -1,0 +1,69 @@
+{
+ "actions": [],
+ "creation": "2025-10-09 15:53:06.432008",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "attachment",
+  "mandatory",
+  "column_break_bxun",
+  "attachment_in_hindi",
+  "active",
+  "upload"
+ ],
+ "fields": [
+  {
+   "columns": 8,
+   "fieldname": "attachment",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Attachment (English)",
+   "options": "Tree Cutting Document Lists"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "mandatory",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Mandatory"
+  },
+  {
+   "fieldname": "column_break_bxun",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "attachment.attachment_name_in_hindi",
+   "fieldname": "attachment_in_hindi",
+   "fieldtype": "Data",
+   "label": "Attachment (Hindi)"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Active"
+  },
+  {
+   "fieldname": "upload",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Upload "
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-10 18:22:39.362091",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting Attachment Table",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

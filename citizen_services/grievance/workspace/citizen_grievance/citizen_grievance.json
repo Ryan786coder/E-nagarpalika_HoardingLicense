@@ -1,0 +1,40 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"Hl1uPwkzl0\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Citizen Grievance</span>\",\"col\":12}},{\"id\":\"UzKDsv3-7S\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Citizen Grievance Status Count Block\",\"col\":12}},{\"id\":\"0f9_UsbMfX\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Grievance Application Report\",\"col\":12}}]",
+ "creation": "2025-10-09 16:23:17.919852",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Grievance Application Report",
+   "label": "Grievance Application Report"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Citizen Grievance",
+ "links": [],
+ "modified": "2025-10-30 20:15:15.456433",
+ "modified_by": "Administrator",
+ "module": "Grievance",
+ "name": "Citizen Grievance",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Grievance Clerk"
+  },
+  {
+   "role": "Grievance CMO"
+  }
+ ],
+ "sequence_id": 73.0,
+ "shortcuts": [],
+ "title": "Citizen Grievance"
+}

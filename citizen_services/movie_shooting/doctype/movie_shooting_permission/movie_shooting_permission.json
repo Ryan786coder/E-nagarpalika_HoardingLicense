@@ -1,0 +1,851 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-18 15:34:23.324377",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "appicant_details_tab",
+  "section_break_sjmu",
+  "ulb_city_code",
+  "column_break_ioml",
+  "column_break_dslw",
+  "column_break_fyhy",
+  "applicant_details_section",
+  "applicant_first_name",
+  "column_break_mlhi",
+  "applicant_middle_name",
+  "column_break_hoyz",
+  "applicant_last_name",
+  "column_break_wpvm",
+  "contact_details_section",
+  "applicant_mobile_number",
+  "column_break_gtjn",
+  "applicant_alternative_mobile_no",
+  "column_break_bowg",
+  "applicant_email_address",
+  "column_break_wvll",
+  "address_section",
+  "applicant_address",
+  "column_break_ihbm",
+  "applicant_ward",
+  "column_break_tffo",
+  "applicant_landmark",
+  "column_break_djsr",
+  "applicant_pincode",
+  "attachments_section",
+  "applicant_doc_attachment",
+  "project_production_and_shooting_details_tab",
+  "service_detials_section",
+  "service",
+  "column_break_mequ",
+  "sub_service",
+  "column_break_gmqm",
+  "column_break_jbjn",
+  "project_details_hr_section",
+  "project_name",
+  "lead_artist_one",
+  "project_budgetinr_column",
+  "project_budget",
+  "lead_artist_two",
+  "column_break_nbaa",
+  "director_name",
+  "crew_members",
+  "column_break_zrjc",
+  "project_type",
+  "shooting_schedule_details_hr_section",
+  "schedule_details_table",
+  "any_traffic_diversion_required_section",
+  "divert_traffic_yes",
+  "column_break_cqea",
+  "divert_traffic_no",
+  "column_break_xfng",
+  "column_break_hjxd",
+  "column_break_ttuh",
+  "column_break_cmkx",
+  "column_break_cngj",
+  "column_break_jcsx",
+  "column_break_ghnd",
+  "if_yes_route_plan_required_section",
+  "route_doc_attachment",
+  "production_house_details_hr_section",
+  "production_house_name",
+  "company_type",
+  "column_break_txei",
+  "production_registration_no",
+  "column_break_kloh",
+  "office_address",
+  "column_break_ojhi",
+  "office_contact_no",
+  "poc_details_section",
+  "poc_contact_name",
+  "column_break_mkco",
+  "poc_mobile_no",
+  "column_break_wizz",
+  "column_break_imjt",
+  "equipments_hazardous_and_noise_details_tab",
+  "equipments_details_section",
+  "equipment_table",
+  "drone_usage_section",
+  "drone_table",
+  "explosive_details_section",
+  "explosive_yes",
+  "column_break_tyxg",
+  "explosive_no",
+  "column_break_jcop",
+  "column_break_diwi",
+  "column_break_adhr",
+  "column_break_fpui",
+  "column_break_oyan",
+  "section_break_iyzx",
+  "reason",
+  "safety_precautions",
+  "column_break_wxdu",
+  "type_of_hazard",
+  "column_break_oxnq",
+  "authorization_license_number",
+  "column_break_wtfu",
+  "issuing_authority",
+  "explosive_attachment_section",
+  "explosive_doc_attachment",
+  "noise_details_section",
+  "expected_noise_level",
+  "column_break_wack",
+  "column_break_oyqz",
+  "column_break_vonz",
+  "noise_section_details",
+  "noise_doc_attachment",
+  "attachment_tab",
+  "movie_doc_attachment",
+  "app_doc_attachment",
+  "section_break_etiz",
+  "terms_conditions",
+  "review__submit_tab",
+  "preview_section",
+  "review_html",
+  "workflow_tab",
+  "approval_attachment",
+  "section_break_abom",
+  "permission_charges",
+  "column_break_mcqw",
+  "other_charges",
+  "column_break_oivh",
+  "total_amount",
+  "e_signed_section",
+  "e_signed",
+  "file"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB/City",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_ioml",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_dslw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fyhy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_sjmu",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "applicant_details_section",
+   "fieldtype": "Section Break",
+   "label": "<b>Applicant Details</b> <i> (The Individual who is filling the form on behalf of production)</i>"
+  },
+  {
+   "fieldname": "applicant_first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_mlhi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_hoyz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wpvm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "applicant_mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gtjn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_alternative_mobile_no",
+   "fieldtype": "Data",
+   "label": "Alternative Number"
+  },
+  {
+   "fieldname": "column_break_bowg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_email_address",
+   "fieldtype": "Data",
+   "label": "Email Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wvll",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address_section",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "applicant_address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ihbm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "column_break_tffo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "column_break_djsr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant_pincode",
+   "fieldtype": "Data",
+   "label": "Postal Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "appicant_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "project_production_and_shooting_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Project, Production and Shooting Details"
+  },
+  {
+   "fieldname": "service_detials_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Service Detials <hr>"
+  },
+  {
+   "default": "Permission For Movie Shooting",
+   "fieldname": "service",
+   "fieldtype": "Data",
+   "label": "Service",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mequ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sub_service",
+   "fieldtype": "Link",
+   "label": "Sub Service",
+   "options": "Movie Sub Service List",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gmqm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jbjn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project_details_hr_section",
+   "fieldtype": "Section Break",
+   "label": "Project Details <hr>"
+  },
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "project_budgetinr_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_nbaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_zrjc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "director_name",
+   "fieldtype": "Data",
+   "label": "Director Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "project_type",
+   "fieldtype": "Link",
+   "label": "Project Type",
+   "options": "Movie Project Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lead_artist_one",
+   "fieldtype": "Data",
+   "label": "Lead Artist 1",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lead_artist_two",
+   "fieldtype": "Data",
+   "label": "Lead Artist 2"
+  },
+  {
+   "fieldname": "crew_members",
+   "fieldtype": "Int",
+   "label": "Crew Members No.",
+   "reqd": 1
+  },
+  {
+   "fieldname": "shooting_schedule_details_hr_section",
+   "fieldtype": "Section Break",
+   "label": "Shooting Schedule Details <hr>"
+  },
+  {
+   "fieldname": "schedule_details_table",
+   "fieldtype": "Table",
+   "options": "Shooting Schedule Details Child"
+  },
+  {
+   "fieldname": "applicant_doc_attachment",
+   "fieldtype": "Table",
+   "options": "Movie Shooting Document Template"
+  },
+  {
+   "fieldname": "any_traffic_diversion_required_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Any Traffic Diversion Required?"
+  },
+  {
+   "fieldname": "column_break_cqea",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_xfng",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hjxd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ttuh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cmkx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cngj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Upload a clear copy of your route plan Document's PDF(file size: 10MB)",
+   "fieldname": "if_yes_route_plan_required_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "If yes, Route plan required"
+  },
+  {
+   "fieldname": "route_doc_attachment",
+   "fieldtype": "Table",
+   "options": "Movie Shooting Document Template"
+  },
+  {
+   "fieldname": "production_house_details_hr_section",
+   "fieldtype": "Section Break",
+   "label": "Production House Details <hr>"
+  },
+  {
+   "fieldname": "production_house_name",
+   "fieldtype": "Data",
+   "label": "Production House Name",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "company_type",
+   "fieldtype": "Link",
+   "label": "Company Type",
+   "options": "Movie Company Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_txei",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "production_registration_no",
+   "fieldtype": "Data",
+   "label": "Production Registration No.",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_kloh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "office_address",
+   "fieldtype": "Data",
+   "label": "Office Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ojhi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "office_contact_no",
+   "fieldtype": "Data",
+   "label": "Office Contact No.",
+   "reqd": 1
+  },
+  {
+   "fieldname": "poc_details_section",
+   "fieldtype": "Section Break",
+   "label": "POC Details"
+  },
+  {
+   "fieldname": "poc_contact_name",
+   "fieldtype": "Data",
+   "label": "Point of Contact Name",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_mkco",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "poc_mobile_no",
+   "fieldtype": "Data",
+   "label": "Point of Contact Mobile No.",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wizz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_imjt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jcsx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ghnd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "<b>Are you using any hazardous equipment or explosives during the Shoot&gt;</b>",
+   "fieldname": "equipments_hazardous_and_noise_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Equipments, Hazardous and Noise Details"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "equipments_details_section",
+   "fieldtype": "Section Break",
+   "label": "Equipment's Details"
+  },
+  {
+   "fieldname": "equipment_table",
+   "fieldtype": "Table",
+   "options": "Equipment Details Child"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "drone_usage_section",
+   "fieldtype": "Section Break",
+   "label": "Drone Usage"
+  },
+  {
+   "fieldname": "drone_table",
+   "fieldtype": "Table",
+   "options": "Movie Drone Usage Child"
+  },
+  {
+   "default": "0",
+   "fieldname": "divert_traffic_yes",
+   "fieldtype": "Check",
+   "label": "Yes"
+  },
+  {
+   "default": "0",
+   "fieldname": "divert_traffic_no",
+   "fieldtype": "Check",
+   "label": "No"
+  },
+  {
+   "description": "<b>Are you using any hazardous equipment or explosives during the shoot ?</b><hr>",
+   "fieldname": "explosive_details_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Explosive Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "explosive_yes",
+   "fieldtype": "Check",
+   "label": "Yes"
+  },
+  {
+   "fieldname": "column_break_tyxg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "explosive_no",
+   "fieldtype": "Check",
+   "label": "No"
+  },
+  {
+   "fieldname": "column_break_jcop",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_diwi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Reason for using Explosives or Hazardous Equipment<hr>",
+   "fieldname": "section_break_iyzx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "label": "Reason"
+  },
+  {
+   "fieldname": "safety_precautions",
+   "fieldtype": "Data",
+   "label": "Safety Precautions/ Plans"
+  },
+  {
+   "fieldname": "column_break_wxdu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type_of_hazard",
+   "fieldtype": "Link",
+   "label": "Type of Hazardous Equipment's",
+   "options": "Movie Type of Hazards"
+  },
+  {
+   "fieldname": "column_break_oxnq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "authorization_license_number",
+   "fieldtype": "Data",
+   "label": "Authorization License Number"
+  },
+  {
+   "fieldname": "column_break_wtfu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "issuing_authority",
+   "fieldtype": "Data",
+   "label": "Issuing Authority"
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "explosive_attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "explosive_doc_attachment",
+   "fieldtype": "Table",
+   "options": "Movie Shooting Document Template"
+  },
+  {
+   "fieldname": "column_break_adhr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fpui",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oyan",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "noise_details_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Noise Details"
+  },
+  {
+   "fieldname": "expected_noise_level",
+   "fieldtype": "Data",
+   "label": "Expected Noise Level"
+  },
+  {
+   "fieldname": "column_break_wack",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oyqz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_vonz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "noise_section_details",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "noise_doc_attachment",
+   "fieldtype": "Table",
+   "options": "Movie Shooting Document Template"
+  },
+  {
+   "fieldname": "attachment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "movie_doc_attachment",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "section_break_etiz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "terms_conditions",
+   "fieldtype": "Check",
+   "label": " I have read and agree to the Terms & Conditions."
+  },
+  {
+   "fieldname": "review__submit_tab",
+   "fieldtype": "Tab Break",
+   "label": "Review  & Submit"
+  },
+  {
+   "fieldname": "preview_section",
+   "fieldtype": "Section Break",
+   "label": "Preview"
+  },
+  {
+   "fieldname": "review_html",
+   "fieldtype": "HTML",
+   "label": "Review HTML"
+  },
+  {
+   "fieldname": "app_doc_attachment",
+   "fieldtype": "Table",
+   "options": "Movie Shooting Document Template"
+  },
+  {
+   "fieldname": "project_budget",
+   "fieldtype": "Currency",
+   "label": "Project Budget(INR)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "workflow_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "approval_attachment",
+   "fieldtype": "Table",
+   "options": "Movie Workflow Approval Attachment"
+  },
+  {
+   "fieldname": "e_signed_section",
+   "fieldtype": "Section Break",
+   "label": "E Signed"
+  },
+  {
+   "default": "0",
+   "description": "Set the default value to 0 temporarily; it will be removed once the e-Mudra integration is working properly.",
+   "fieldname": "e_signed",
+   "fieldtype": "Check",
+   "label": "E Signed"
+  },
+  {
+   "fieldname": "file",
+   "fieldtype": "Data",
+   "label": "File"
+  },
+  {
+   "fieldname": "section_break_abom",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "permission_charges",
+   "fieldtype": "Currency",
+   "label": "Permission Charges"
+  },
+  {
+   "fieldname": "column_break_mcqw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Currency",
+   "label": "Other Charges"
+  },
+  {
+   "fieldname": "column_break_oivh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Charges"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-16 15:57:22.036605",
+ "modified_by": "Administrator",
+ "module": "Movie Shooting",
+ "name": "Movie Shooting Permission",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Movie Shooting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Movie Shooting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

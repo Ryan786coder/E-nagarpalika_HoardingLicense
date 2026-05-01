@@ -1,0 +1,390 @@
+{
+ "actions": [],
+ "autoname": "TCC-.YY.-.##########.",
+ "creation": "2025-10-12 17:32:04.482174",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9fba",
+  "column_break_lgyf",
+  "ulb_city_code",
+  "applicant_name",
+  "type_of_service",
+  "column_break_biiz",
+  "user_id",
+  "address",
+  "doctype_name",
+  "column_break_pzib",
+  "application_id",
+  "application_datetime",
+  "ulb_name",
+  "column_break_ljfh",
+  "mobile_number",
+  "service_name",
+  "cash_desk_id",
+  "section_break_otaf",
+  "remarks",
+  "payment_details_section",
+  "total_amount",
+  "column_break_czdo",
+  "payment_mode",
+  "column_break_qjst",
+  "duplicate_collection",
+  "column_break_htki",
+  "section_break_tflm",
+  "cheque_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "enp_payment_gateway",
+  "column_break_zmgo",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "epay_mobile_number",
+  "column_break_qdzk",
+  "cheque_drawer_name",
+  "bank_card_name",
+  "epay_bank_date",
+  "column_break_qxaa",
+  "cheque_bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "payment_transaction_details_section",
+  "payment_status",
+  "column_break_dvty",
+  "mode_of_collection"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9fba",
+   "fieldtype": "Section Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "column_break_lgyf",
+   "fieldtype": "Column Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "ULB/City",
+   "options": "ULB",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "applicant_name",
+   "fieldtype": "Data",
+   "label": "Applicant Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_biiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Data",
+   "label": "User ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_pzib",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Data",
+   "label": "Application ID",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "application_datetime",
+   "fieldtype": "Data",
+   "label": "Date of Application",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ljfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Applicant Mobile No.",
+   "length": 10,
+   "read_only": 1
+  },
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "label": "Service Name"
+  },
+  {
+   "fieldname": "section_break_otaf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Details"
+  },
+  {
+   "fieldname": "column_break_czdo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payment Mode",
+   "options": "Cash\nCheque\nPOS\nUPI",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qjst",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_htki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_tflm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cheque_date",
+   "fieldtype": "Data",
+   "label": "Cheque Date"
+  },
+  {
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number"
+  },
+  {
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number"
+  },
+  {
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Data",
+   "label": "ENP Payment Gateway"
+  },
+  {
+   "fieldname": "column_break_zmgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name"
+  },
+  {
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name"
+  },
+  {
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number"
+  },
+  {
+   "fieldname": "column_break_qdzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_drawer_name",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer Name"
+  },
+  {
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name"
+  },
+  {
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date"
+  },
+  {
+   "fieldname": "column_break_qxaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name"
+  },
+  {
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits"
+  },
+  {
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name"
+  },
+  {
+   "fieldname": "payment_transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Transaction Details"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "\nPending\nCompleted\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dvty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Data",
+   "label": "Type of Service",
+   "search_index": 1
+  },
+  {
+   "fieldname": "doctype_name",
+   "fieldtype": "Data",
+   "label": "Doctype Name",
+   "search_index": 1
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "ulb_city_code.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "ULB Name"
+  },
+  {
+   "fieldname": "cash_desk_id",
+   "fieldtype": "Data",
+   "label": "Cash Desk ID",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "duplicate_collection",
+   "fieldtype": "Check",
+   "label": "Duplicate Collection",
+   "read_only": 1
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-20 13:37:35.970188",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting Collection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Inspector",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting ER",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

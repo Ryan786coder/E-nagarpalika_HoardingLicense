@@ -1,0 +1,32 @@
+{
+ "content": null,
+ "creation": "2025-09-05 12:47:24.025914",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-09-05 12:47:56.148117",
+ "modified_by": "Administrator",
+ "module": "Services On Request",
+ "name": "services-duplicate-r",
+ "owner": "Administrator",
+ "page_name": "services-duplicate-r",
+ "roles": [
+  {
+   "role": "Septic Sewerage Clerk"
+  },
+  {
+   "role": "Septic Sewerage HOD"
+  },
+  {
+   "role": "Mobile Toilet Clerk"
+  },
+  {
+   "role": "Mobile Toilet HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": ""
+}

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>आवेदन पत्र</title>
+<style>
+  body {
+    margin: 0;
+    padding: 10px;
+    background: white;
+    
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .header img {
+    width: 100px;
+  }
+
+  .title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+
+   .titleh3 {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 5px;
+  }
+
+  .details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+
+  .subject {
+    margin-top: 20px;
+    font-weight: bold;
+  }
+
+  /* ✅ Responsive table wrapper */
+  .table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 10px;
+  }
+
+  /* ✅ Table layout for responsive + print */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px; /* Prevent narrow columns on screen */
+    table-layout: auto;
+  }
+
+  th, td {
+    border: 1px solid #000;
+    padding: 4px 6px;
+    white-space: nowrap;
+    vertical-align: middle;
+  }
+
+  th {
+    background-color: #f2f2f2;
+    text-align: center; /* ✅ Center align headers */
+  }
+
+  /* ✅ Align numeric columns right */
+  td:nth-child(5),
+  td:nth-child(6),
+  td:nth-child(7),
+  td:nth-child(8),
+  td:nth-child(9),
+  td:nth-child(10),
+  td:nth-child(11),
+  td:nth-child(12) {
+    text-align: right;
+  }
+
+  .signature {
+    text-align: right;
+    margin-top: 40px;
+    font-weight: bold;
+  }
+
+  .sign-box {
+    text-align: right; 
+    font-size: 15px; 
+    margin-right: 150px; 
+    margin-top: 200px;
+  }
+
+  /* ✅ Print optimization for A4 page */
+  @media print {
+    @page {
+      size: A4;
+      margin: 15mm;
+    }
+
+    body {
+      padding: 0;
+      margin: 0;
+      font-size: 11px;
+      line-height: 1.4;
+    }
+
+    .table-container {
+      overflow: visible;
+    }
+
+    table {
+      width: 100%;
+      min-width: auto;
+      table-layout: fixed; /* keeps columns aligned neatly */
+      font-size: 10px;
+      word-wrap: break-word;
+    }
+
+    th, td {
+      white-space: normal; /* allow wrapping in print */
+      padding: 3px;
+    }
+
+    .header img {
+      width: 80px;
+    }
+
+    .sign-box {
+      margin-right: 80px;
+      margin-top: 150px;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="header">
+  <img src="{{ logo_photo }}" alt="Logo">
+  <div class="title">Government of Madhya Pradesh, म.प्र. शासन, भारत</div>
+  <div class="titleh3">Certificate of Hoarding License/ होर्डिंग लाइसेंस प्रमाणपत्र</div>
+  <div class="titleh3">{{ ulb_name }}</div>
+   <div class="titleh3"></div>{{  year }}</div>
+</div>
+
+<div style="width: 100%; font-size: 11px; margin-top: 20px;">
+    <span style="float: left;">
+        क्रमांक : <strong>{{ doc.name }}</strong>
+    </span>
+
+    <span style="float: right;">
+        लाइसेंस जारी तिथि : <strong>{{ frappe.utils.formatdate(frappe.utils.nowdate(), "dd-MM-yyyy") }}</strong>
+    </span>
+</div>
+
+<div style="clear: both;"></div>
+
+
+<p>प्रति,<br>
+<strong>{{ doc.applicant_name }}</strong><br>
+संदर्भ :- आउटडोर विज्ञापन के प्रदर्शन के लिए आउटडोर मीडिया डिवाइस के अनुज्ञप्ति शुल्क का प्रस्तुतीकरण
+</p>
+
+<p>महोदय,</p>
+
+<p>
+आउटडोर विज्ञापन प्रदेशन के लिए आउटडोर मीडिया डिवाइस के संस्थापन के लिए सक्षम प्राधिकारी से पंजीकरण के आवेदन के संदर्भ में |
+सूचित किया जाता है कि आपके आवेदन के विचारण में निम्नलिखित विनिश्चय लिया गया है ।
+</p>
+
+<p>
+1. पंजीकरण के लिए आपका आवेदन अनुमोदित किया गया है तथा आपका यूनिक आईडी <strong>{{ doc.name }}</strong> आवंटित किया गया है । कृपया नगरपालिका प्राधिकरी से सम्बन्धित स्थान पर प्रचार के लिए तथा उक्त आदेश को सक्रिय करने के लिए उसका उपयोग करें ।
+</p>
+
+<p>
+आउटडोर विज्ञापन के प्रदर्शन के लिए आउटडोर मीडिया डिवाइस के अनुज्ञप्ति शुल्क कंपनी आईडी के अनुसार <strong>{{ doc.name }}</strong> ।
+</p>
+
+<!-- ✅ Wrapped table in scrollable container -->
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>Typology</th>
+        <th>Type</th>
+        <th>Sub Type</th>
+        <th>Height (M)</th>
+        <th>Width (M)</th>
+        <th>Area (Sq. M)</th>
+        <th>No of OMDs</th>
+        <th>Amount per OMD</th>
+        <th>Processing Fees</th>
+        <th>License Fees</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for transaction in transactions %}
+            <tr>
+              <td style="text-align: center;">{{ loop.index }}</td>
+              <td>{{ transaction.typology_name or "" }}</td>
+              <td>{{ transaction.type_name or "" }}</td>
+              <td>{{ transaction.sub_type_name or "" }}</td>
+              <td>{{ transaction.height or "" }}</td>
+              <td>{{ transaction.width or "" }}</td>
+              <td>{{ transaction.area or "" }}</td>
+              <td>{{ transaction.number_of_omds or 0 }}</td>
+              <td>{{ transaction.amount_per_omd or 0.00 }}</td>
+              <td>{{ transaction.processing_fees or 0.00 }}</td>
+              <td>{{ transaction.license_fee or 0.00 }}</td>
+              <td>{{ transaction.total_amount or 0.00 }}</td>
+            </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div style="
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 120px;
+">
+
+  <!-- QR Code (Left Side) -->
+  <div style="width: 100px; height: 100px;">
+      <img src="{{ qr_code }}" 
+           alt="QR Code" 
+           style="width: 100%; height: 100%; object-fit: contain;">
+  </div>
+
+  <!-- Signature Block (Right Side) -->
+  <div style="text-align: right;">
+
+      <div style="font-weight: bold; margin-bottom: 5px;">
+        {{ doc.owner }}<br>
+        अधिकृत हस्ताक्षरकर्ता
+      </div>
+
+      <!-- E-Sign Box -->
+      <div style="font-size: 15px; margin-top: 40px; margin-right: 80px;">
+        E-sign
+      </div>
+  </div>
+
+</div>
+
+</body>
+</html>

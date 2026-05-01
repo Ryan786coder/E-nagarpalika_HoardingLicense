@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "creation": "2025-07-22 16:59:00.371123",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "attachment_type",
+  "action_by",
+  "verification_type",
+  "column_break_ylwk",
+  "submitted_or_comment_datetime",
+  "action_taken",
+  "status",
+  "mandatory",
+  "section_break_zwad",
+  "attachment",
+  "remark"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "attachment_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Attachment Type"
+  },
+  {
+   "columns": 1,
+   "fieldname": "action_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Action By"
+  },
+  {
+   "columns": 2,
+   "fieldname": "verification_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Verification Type"
+  },
+  {
+   "fieldname": "column_break_ylwk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 2,
+   "fieldname": "submitted_or_comment_datetime",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Submitted/Comment Datetime"
+  },
+  {
+   "columns": 1,
+   "default": "Pending",
+   "fieldname": "action_taken",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Action Taken"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Status"
+  },
+  {
+   "default": "0",
+   "fieldname": "mandatory",
+   "fieldtype": "Check",
+   "label": "Mandatory"
+  },
+  {
+   "fieldname": "section_break_zwad",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "Approver Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-22 16:59:00.371123",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage Track Document",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

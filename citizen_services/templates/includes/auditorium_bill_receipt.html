@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Receipt</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff; 
+      padding: 20px;
+      margin: 0;
+    }
+
+    .customer-copy {
+      text-align: right;
+      font-size: 12px;
+      color: #000000; 
+      margin-bottom: 0px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-table {
+      width: 100%;
+      border: none;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    .header-table td {
+      border: none;
+      vertical-align: middle;
+      padding: 5px;
+    }
+
+    .header-left {
+        position: absolute;
+        left: 0;
+        transform: none;
+        top: -8px;
+        width: 80px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .header-left img {
+        display: block;
+        width: 80px;
+        height: auto;
+        max-height: 80px;
+        margin: 0 auto;
+    }
+
+    .header-text {
+      width: 70%;
+      text-align: center;
+      left: -2%;
+    }
+
+    .header-right {
+      width: 15%;
+      text-align: right;
+    }
+
+    .info-full {
+      margin: 10px 0;
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .info-table, .payment-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    .info-table td,
+    .payment-table td {
+      padding: 6px 10px;
+      vertical-align: top;
+    }
+
+    .info-table td:nth-child(1),
+    .info-table td:nth-child(3) {
+      width: 25%;
+      font-weight: bold;
+    }
+
+    .info-table td:nth-child(2),
+    .info-table td:nth-child(4) {
+      width: 25%;
+    }
+
+    .payment-table {
+      margin-top: 25px;
+      border: 1px solid #ddd;
+      background: #f9f9f9;
+    }
+
+    .payment-table td {
+      border: none;
+      padding: 10px;
+    }
+
+    .footer {
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer p {
+      margin: 5px 0;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #000000; 
+      margin-top: 10px;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .info-table td {
+      padding: 6px 10px;
+      vertical-align: top;
+    }
+
+    .info-table tr td:nth-child(odd) { 
+      width: 25%;
+    }
+
+    .info-table tr td:nth-child(even) {
+      width: 30%;
+    }
+
+    .info-table .full-address {
+      padding-top: 10px;
+      font-weight: 600;
+    }
+
+    .info-table .full-address + td {
+      font-weight: normal;
+    }
+
+    .watermark-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    .watermark-wrapper::before {
+      content: "";
+      background-image: url('/files/Logo.png');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: 300px auto; 
+      opacity: 0.07; 
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+    <div class="customer-copy">Customer Copy</div>
+    
+    <div class="watermark-wrapper">
+      <table class="header-table">
+        <tr>
+          <!-- Left: Logo -->
+          <td class="header-left">
+            <img src="{{ logo_photo }}" alt="Logo" />
+          </td>
+          <!-- Middle: Title text -->
+          <td class="header-text">
+            <h4 style="font-size:16px; margin:2px 0; text-align:center; font-weight:bold;">
+                {% set ulb_name = "" %}
+                {% if doc.ulb_city_code %}
+                    {% set ulb_doc = frappe.get_doc("ULB", doc.ulb_city_code) %}
+                    {{ ulb_doc.ulb_name or "" }}
+                {% endif %}
+            </h4>
+            <h4 style="font-size:14px; margin:2px 0; text-align:center;">
+              AUDITORIUM / PUBLIC AMUSEMENT / PUBLIC GARDEN RECEIPT
+            </h4>
+          </td>
+        </tr>
+      </table>
+      <hr>
+      <table class="info-table">
+        <tr>
+          <td><strong>Receipt Number:</strong></td>
+          <td>{{ doc.name }}</td>
+          <td><strong>Receipt Date:</strong></td>
+          <td>{{ frappe.utils.formatdate(doc.creation, "dd.MM.yyyy") }}</td>
+        </tr>
+        <tr>
+          <td><strong>Application Number:</strong></td>
+          <td>{{ doc.application_id }}</td>
+          <td><strong>Application Date:</strong></td>
+          <td>{{ frappe.utils.formatdate(doc.application_datetime, "dd.MM.yyyy") }}
+        </tr>
+        <tr>
+          <td><strong>Applicant Name:</strong></td>
+          <td>{{ doc.applicant_name }}</td>
+          <td><strong>Mobile Number:</strong></td>
+          <td>{{ doc.mobile_number or '-' }}</td>
+        </tr>
+        {% if doc.upi|int %}
+        <tr>          
+          <td><strong>Transaction Id:</strong></td>
+          <td>{{ doc.epay_transaction_number }}</td>
+          <td><strong>Applicant Address:</strong></td>
+          <td>{{ doc.address or '-' }}</td>
+        </tr>
+        {% else %}
+        <tr>
+          <td><strong>Applicant Address:</strong></td>
+          <td>{{ doc.address or '-' }}</td>
+          <td></td>
+          <td></td>
+        </tr>
+        {% endif %}
+
+        <tr>
+          <td><strong>Booking Date</strong></td>
+          <td>{{ service_date }}</td>
+        </tr> 
+      </table>
+
+      <table class="payment-table">
+        <tr>
+          <td>
+            <strong>Amount Paid:</strong><br>
+            ₹ {{ doc.total_amount or '0.00' }}
+          </td>
+          <td><strong>Payment Mode:</strong><br>
+            {% if doc.upi|int %} UPI
+            {% elif doc.pos|int %} POS
+            {% elif doc.cash|int %} Cash
+            {% elif doc.cheque|int %} Cheque
+            {% else %} {{ doc.payment_mode or "-" }}
+            {% endif %}
+        </td>
+        </tr>
+      </table>
+
+      <div class="footer">
+        <p><strong>Total in Words:</strong> {{ frappe.utils.money_in_words(doc.total_amount) }}</p>
+        <p><strong>Received By:</strong> {{ frappe.session.user }}</p>
+        <p class="note"><b>Note:</b>  This is computer generated receipt</p>
+      </div>  
+    </div>
+
+</body>
+</html>
+<br>
+
+<hr style="border: none; border-top: 1px dashed #524f4f; margin: 10px 0;">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Receipt</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff; 
+      padding: 20px;
+      margin: 0;
+    }
+
+    .customer-copy {
+      text-align: right;
+      font-size: 12px;
+      color: #000000; 
+      margin-bottom: 0px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-table {
+      width: 100%;
+      border: none;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    .header-table td {
+      border: none;
+      vertical-align: middle;
+      padding: 5px;
+    }
+
+    .header-left {
+        position: absolute;
+        left: 0;
+        transform: none;
+        top: -8px;
+        width: 80px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .header-left img {
+        display: block;
+        width: 80px;
+        height: auto;
+        max-height: 80px;
+        margin: 0 auto;
+    }
+
+    .header-text {
+      width: 70%;
+      text-align: center;
+      left: -2%;
+    }
+
+    .header-right {
+      width: 15%;
+      text-align: right;
+    }
+
+    .info-full {
+      margin: 10px 0;
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .info-table, .payment-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    .info-table td,
+    .payment-table td {
+      padding: 6px 10px;
+      vertical-align: top;
+    }
+
+    .info-table td:nth-child(1),
+    .info-table td:nth-child(3) {
+      width: 25%;
+      font-weight: bold;
+    }
+
+    .info-table td:nth-child(2),
+    .info-table td:nth-child(4) {
+      width: 25%;
+    }
+
+    .payment-table {
+      margin-top: 25px;
+      border: 1px solid #ddd;
+      background: #f9f9f9;
+    }
+
+    .payment-table td {
+      border: none;
+      padding: 10px;
+    }
+
+    .footer {
+      font-size: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer p {
+      margin: 5px 0;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #000000; 
+      margin-top: 10px;
+    }
+
+    .info-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .info-table td {
+      padding: 6px 10px;
+      vertical-align: top;
+    }
+
+    .info-table tr td:nth-child(odd) { 
+      width: 25%;
+    }
+
+    .info-table tr td:nth-child(even) {
+      width: 30%;
+    }
+
+    .info-table .full-address {
+      padding-top: 10px;
+      font-weight: 600;
+    }
+
+    .info-table .full-address + td {
+      font-weight: normal;
+    }
+
+    .watermark-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    .watermark-wrapper::before {
+      content: "";
+      background-image: url('/files/Logo.png');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: 300px auto; 
+      opacity: 0.07; 
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+    <div class="customer-copy">Office Copy</div>
+    
+    <div class="watermark-wrapper">
+
+      <table class="header-table">
+        <tr>
+          <!-- Left: Logo -->
+          <td class="header-left">
+            <img src="{{ logo_photo }}" alt="Logo" />
+          </td>
+
+          <!-- Middle: Title text -->
+          <td class="header-text">
+            <h4 style="font-size:16px; margin:2px 0; text-align:center; font-weight:bold;">
+                {% set ulb_name = "" %}
+                {% if doc.ulb_city_code %}
+                    {% set ulb_doc = frappe.get_doc("ULB", doc.ulb_city_code) %}
+                    {{ ulb_doc.ulb_name or "" }}
+                {% endif %}
+            </h4>
+            <h4 style="font-size:14px; margin:2px 0; text-align:center;">
+              AUDITORIUM / PUBLIC AMUSEMENT / PUBLIC GARDEN RECEIPT
+            </h4>
+          </td>
+        </tr>
+      </table>
+      <hr>
+      <table class="info-table">
+        <tr>
+          <td><strong>Receipt Number:</strong></td>
+          <td>{{ doc.name }}</td>
+          <td><strong>Receipt Date:</strong></td>
+          <td>{{ frappe.utils.formatdate(doc.creation, "dd.MM.yyyy") }}</td>
+        </tr>
+        <tr>
+          <td><strong>Application Number:</strong></td>
+          <td>{{ doc.application_id }}</td>
+          <td><strong>Application Date:</strong></td>
+          <td>{{ frappe.utils.formatdate(doc.application_datetime, "dd.MM.yyyy") }}
+        </tr>
+        <tr>
+          <td><strong>Applicant Name:</strong></td>
+          <td>{{ doc.applicant_name }}</td>
+          <td><strong>Mobile Number:</strong></td>
+          <td>{{ doc.mobile_number or '-' }}</td>
+        </tr>
+        {% if doc.upi|int %}
+        <tr>          
+          <td><strong>Transaction Id:</strong></td>
+          <td>{{ doc.epay_transaction_number }}</td>
+          <td><strong>Applicant Address:</strong></td>
+          <td>{{ doc.address or '-' }}</td>
+        </tr>
+        {% else %}
+        <tr>
+          <td><strong>Applicant Address:</strong></td>
+          <td>{{ doc.address or '-' }}</td>
+          <td></td>
+          <td></td>
+        </tr>
+        {% endif %}
+
+        <tr>
+          <td><strong>Booking Date</strong></td>
+          <td>{{ service_date }}</td>
+        </tr> 
+
+      </table>
+
+      <table class="payment-table">
+        <tr>
+          <td>
+            <strong>Amount Paid:</strong><br>
+            ₹ {{ doc.total_amount or '0.00' }}
+          </td>
+          <td><strong>Payment Mode:</strong><br>
+            {% if doc.upi|int %} UPI
+            {% elif doc.pos|int %} POS
+            {% elif doc.cash|int %} Cash
+            {% elif doc.cheque|int %} Cheque
+            {% else %} {{ doc.payment_mode or "-" }}
+            {% endif %}
+          </td>
+        </tr>
+        
+      </table>
+      <div class="footer">
+        <p><strong>Total in Words:</strong> {{ frappe.utils.money_in_words(doc.total_amount) }}</p>
+        <p><strong>Received By:</strong> {{ frappe.session.user }}</p>
+        <p class="note"><b>Note:</b>  This is computer generated receipt</p>
+      </div>
+  
+    </div>
+
+</body>
+</html>

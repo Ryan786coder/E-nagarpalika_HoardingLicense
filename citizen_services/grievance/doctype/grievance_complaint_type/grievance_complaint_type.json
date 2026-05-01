@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:complaint_code",
+ "creation": "2025-10-09 12:19:05.288836",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "complaint_type_description",
+  "column_break_fhmh",
+  "complaint_code",
+  "section_break_arfd",
+  "is_disable",
+  "column_break_xnba",
+  "is_hindi"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_fhmh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "complaint_type_description",
+   "fieldtype": "Data",
+   "label": "Complaint Type Description",
+   "unique": 1
+  },
+  {
+   "fieldname": "complaint_code",
+   "fieldtype": "Data",
+   "label": "Complaint Type Code",
+   "unique": 1
+  },
+  {
+   "fieldname": "section_break_arfd",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_disable",
+   "fieldtype": "Check",
+   "label": "Is disable"
+  },
+  {
+   "fieldname": "column_break_xnba",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_hindi",
+   "fieldtype": "Check",
+   "label": "is Hindi"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-07 13:24:31.592256",
+ "modified_by": "Administrator",
+ "module": "Grievance",
+ "name": "Grievance Complaint Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grievance Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grievance CMO",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "complaint_type_description"
+}

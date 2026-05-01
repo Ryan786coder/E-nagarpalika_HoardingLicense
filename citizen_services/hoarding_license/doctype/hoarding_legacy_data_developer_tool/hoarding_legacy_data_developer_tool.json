@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "DT-.YY.-.##########.",
+ "creation": "2025-11-21 11:42:28.191333",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "category",
+  "column_break_fmzh",
+  "section_break_wfwq",
+  "column_break_xqlm",
+  "column_break_bmyi",
+  "column_break_trbq",
+  "column_break_rahp",
+  "generate"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_fmzh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "Hoarding Company\nHoarding License Registration",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "generate",
+   "fieldtype": "Button",
+   "label": "Generate"
+  },
+  {
+   "fieldname": "section_break_wfwq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_xqlm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bmyi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_trbq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_rahp",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-11 16:32:16.917423",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding Legacy Data Developer Tool",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

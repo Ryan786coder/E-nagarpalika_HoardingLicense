@@ -1,0 +1,51 @@
+{
+ "actions": [],
+ "creation": "2025-10-11 16:40:05.925995",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "species",
+  "type_of_produce_timber",
+  "length",
+  "girth"
+ ],
+ "fields": [
+  {
+   "fieldname": "species",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Species"
+  },
+  {
+   "fieldname": "type_of_produce_timber",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Type of Produce Timber"
+  },
+  {
+   "fieldname": "length",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Length(m)"
+  },
+  {
+   "fieldname": "girth",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Girth(1.37m above the ground)"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-11 16:45:22.192660",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting Timber Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

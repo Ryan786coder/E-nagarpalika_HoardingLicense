@@ -1,0 +1,32 @@
+{
+ "content": null,
+ "creation": "2025-10-13 16:36:07.332275",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-01-20 15:51:37.451125",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "tree-cutting-duplica",
+ "owner": "Administrator",
+ "page_name": "tree-cutting-duplica",
+ "roles": [
+  {
+   "role": "Tree Cutting Clerk"
+  },
+  {
+   "role": "Tree Cutting HOD"
+  },
+  {
+   "role": "Tree Cutting Inspector"
+  },
+  {
+   "role": "Tree Cutting ER"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Tree Cutting Duplicate Receipt"
+}

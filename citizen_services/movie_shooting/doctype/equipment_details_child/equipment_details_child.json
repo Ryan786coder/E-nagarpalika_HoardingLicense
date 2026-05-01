@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-22 15:10:19.091739",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "equipment_name",
+  "column_break_sfny",
+  "equipment_description",
+  "column_break_bdfh",
+  "location_of_shoot"
+ ],
+ "fields": [
+  {
+   "fieldname": "equipment_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Equipment Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_sfny",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "equipment_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Equipment Description"
+  },
+  {
+   "fieldname": "column_break_bdfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "location_of_shoot",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Location of Shoot",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-22 15:13:00.825029",
+ "modified_by": "Administrator",
+ "module": "Movie Shooting",
+ "name": "Equipment Details Child",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

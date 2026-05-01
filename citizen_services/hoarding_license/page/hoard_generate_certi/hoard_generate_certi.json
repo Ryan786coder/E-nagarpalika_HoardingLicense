@@ -1,0 +1,29 @@
+{
+ "content": null,
+ "creation": "2026-02-26 14:44:49.283732",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-02-26 14:44:49.283732",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "hoard-generate-certi",
+ "owner": "Administrator",
+ "page_name": "hoard-generate-certi",
+ "roles": [
+  {
+   "role": "Hoarding License Clerk"
+  },
+  {
+   "role": "Hoarding License HOD"
+  },
+  {
+   "role": "Hoarding License Inspector"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Generate Certificate"
+}

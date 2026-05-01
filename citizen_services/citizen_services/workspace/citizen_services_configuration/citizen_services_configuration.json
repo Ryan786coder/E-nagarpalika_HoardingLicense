@@ -1,0 +1,167 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"39rCDnDLx7\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Citizen Services Configuration</span>\",\"col\":12}},{\"id\":\"RN6SCFWxVU\",\"type\":\"card\",\"data\":{\"card_name\":\"Marriage Certificate Configuration\",\"col\":12}}]",
+ "creation": "2025-07-18 10:37:40.609597",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Citizen Services Configuration",
+ "links": [
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Marriage Certificate Configuration",
+   "link_count": 11,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Tradition Config",
+   "link_count": 0,
+   "link_to": "Marriage Tradition Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Venue Config",
+   "link_count": 0,
+   "link_to": "Marriage Venue Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Conducted by Config",
+   "link_count": 0,
+   "link_to": "Marriage Conducted By Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Marital Status Config",
+   "link_count": 0,
+   "link_to": "Marital Status Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Nationality Config",
+   "link_count": 0,
+   "link_to": "Marriage Nationality Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Document Config",
+   "link_count": 0,
+   "link_to": "Marriage Documents Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Salutation Config",
+   "link_count": 0,
+   "link_to": "Marriage Salutation Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Statue Config",
+   "link_count": 0,
+   "link_to": "Marriage State Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "All documents Config",
+   "link_count": 0,
+   "link_to": "Marriage Certificate Document List",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Attachment Templates",
+   "link_count": 0,
+   "link_to": "Marriage Certificate Attachment Template",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-08-21 13:05:15.408269",
+ "modified_by": "Administrator",
+ "module": "Citizen Services",
+ "name": "Citizen Services Configuration",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Marriage Clerk"
+  },
+  {
+   "role": "Marriage Registrar"
+  }
+ ],
+ "sequence_id": 45.0,
+ "shortcuts": [],
+ "title": "Citizen Services Configuration"
+}

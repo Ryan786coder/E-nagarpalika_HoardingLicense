@@ -1,0 +1,589 @@
+{
+ "actions": [],
+ "autoname": "TCCD-.{select_ulbcity}.-.YY.-.######",
+ "creation": "2025-10-12 17:06:57.387049",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_uzts",
+  "select_ulbcity",
+  "ulb_name",
+  "application_id",
+  "column_break_jdwl",
+  "requesting_authority",
+  "type_of_service",
+  "posting_date",
+  "section_break_jpfd",
+  "applicant_name",
+  "column_break_eiyy",
+  "address",
+  "column_break_caki",
+  "user_id",
+  "contact_details_section",
+  "mobile_number",
+  "column_break_yyvv",
+  "alternate_mobile_no",
+  "column_break_dpvf",
+  "email_address",
+  "charges_section",
+  "tree_cutting_charges",
+  "tree_transplant_charges",
+  "tree_transplant",
+  "other_charges",
+  "column_break_qbfp",
+  "tree_trimming_charges",
+  "compensatory_afforestation_charges",
+  "total_amount",
+  "section_break_lwyv",
+  "remarks",
+  "payment_mode_section",
+  "cash",
+  "column_break_iquq",
+  "cheque",
+  "column_break_pqmt",
+  "upi",
+  "pos",
+  "column_break_xrft",
+  "amended_from",
+  "section_break_tflm",
+  "cheque_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "enp_payment_gateway",
+  "column_break_zmgo",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "epay_mobile_number",
+  "column_break_qdzk",
+  "cheque_drawer_name",
+  "bank_card_name",
+  "epay_bank_date",
+  "column_break_qxaa",
+  "cheque_bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "section_break_wcve",
+  "column_break_mujq",
+  "column_break_mnxr",
+  "column_break_qyrv",
+  "confirm",
+  "column_break_ybtq",
+  "column_break_fccu",
+  "payment_transaction_details_section",
+  "payment_status",
+  "column_break_dvty",
+  "mode_of_collection",
+  "cheque_approval_tab",
+  "is_cheque_approved",
+  "column_break_xiec",
+  "approval_date",
+  "column_break_byxt",
+  "remarks_for_approvalrejection"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_uzts",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "select_ulbcity",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB/City",
+   "options": "ULB",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fetch_from": "select_ulbcity.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "ULB Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jdwl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "requesting_authority",
+   "fieldtype": "Select",
+   "label": "Requesting Authority",
+   "options": "Citizen\nPublic Sector\nPrivate Sector",
+   "read_only": 1,
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Link",
+   "label": "Application ID",
+   "options": "Tree Cutting Application",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_jpfd",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fetch_from": "application_id.concatenation_name",
+   "fieldname": "applicant_name",
+   "fieldtype": "Data",
+   "label": "Applicant Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_eiyy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_caki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Data",
+   "label": "User ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_yyvv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alternate_mobile_no",
+   "fieldtype": "Data",
+   "label": "Alternate Mobile No.",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dpvf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "charges_section",
+   "fieldtype": "Section Break",
+   "label": "Charges"
+  },
+  {
+   "fieldname": "column_break_qbfp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_lwyv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_mode_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Mode"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_iquq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "upi",
+   "fieldtype": "Check",
+   "label": "UPI"
+  },
+  {
+   "fieldname": "column_break_pqmt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "POS"
+  },
+  {
+   "fieldname": "column_break_xrft",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Road Cutting Cash Desk",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_tflm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_date",
+   "fieldtype": "Date",
+   "label": "Cheque Date"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number",
+   "translatable": 1
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Link",
+   "label": "ENP Payment Gateway",
+   "mandatory_depends_on": "upi",
+   "options": "ENP Payment Gateway",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zmgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number",
+   "mandatory_depends_on": "upi",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qdzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_drawer_name",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer Name"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date"
+  },
+  {
+   "fieldname": "column_break_qxaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name"
+  },
+  {
+   "fieldname": "section_break_wcve",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_mujq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mnxr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qyrv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:(doc.__islocal)",
+   "fieldname": "confirm",
+   "fieldtype": "Button",
+   "label": "Confirm"
+  },
+  {
+   "fieldname": "column_break_ybtq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fccu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:!(doc.__islocal)",
+   "fieldname": "payment_transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Transaction Details"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "Pending\nCompleted\nFailed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dvty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xiec",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_byxt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks_for_approvalrejection",
+   "fieldtype": "Data",
+   "label": "Remarks for approval and Rejection",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "fieldname": "tree_cutting_charges",
+   "fieldtype": "Currency",
+   "label": "Tree Cutting Charges",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Transit\";",
+   "fieldname": "tree_transplant_charges",
+   "fieldtype": "Currency",
+   "label": "Tree Transit Charges",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "fieldname": "tree_trimming_charges",
+   "fieldtype": "Currency",
+   "label": "Tree Trimming Charges",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "description": "(Pay to ULB)",
+   "fieldname": "compensatory_afforestation_charges",
+   "fieldtype": "Currency",
+   "label": "Compensatory Afforestation Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Data",
+   "label": "Type of Service",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cheque_approval_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Cheque Approval"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cheque_approved",
+   "fieldtype": "Check",
+   "label": "Is Cheque Approved",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Currency",
+   "label": "Other Charges",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.type_of_service == \"Tree Cutting/Tree Trimming/Tree Transplant\";",
+   "fieldname": "tree_transplant",
+   "fieldtype": "Currency",
+   "label": "Tree Transplant Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Posting Date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-06 15:29:27.131333",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting Cash Desk",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Inspector",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting ER",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,53 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-20 16:41:27.168304",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "level",
+  "status",
+  "approve_id",
+  "datetime"
+ ],
+ "fields": [
+  {
+   "fieldname": "level",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Level"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Status"
+  },
+  {
+   "fieldname": "approve_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Approve ID"
+  },
+  {
+   "fieldname": "datetime",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "DateTime"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-20 16:46:38.812672",
+ "modified_by": "Administrator",
+ "module": "Grievance",
+ "name": "Grievance logs Table",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

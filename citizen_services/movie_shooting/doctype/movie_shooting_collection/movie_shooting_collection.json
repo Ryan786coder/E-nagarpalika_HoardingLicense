@@ -1,0 +1,347 @@
+{
+ "actions": [],
+ "autoname": "MVC.##########",
+ "creation": "2025-10-01 15:23:02.347866",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9fba",
+  "application_id",
+  "column_break_biiz",
+  "user_id",
+  "column_break_pzib",
+  "column_break_ljfh",
+  "section_break_czcf",
+  "ulb_city_code",
+  "project_name",
+  "production_house_name",
+  "poc_mobile_no",
+  "column_break_lkzd",
+  "application_date",
+  "director_name",
+  "production_registration_no",
+  "column_break_myed",
+  "sub_service",
+  "project_type",
+  "office_address",
+  "section_break_otaf",
+  "remarks",
+  "payment_details_section",
+  "total_amount",
+  "column_break_czdo",
+  "payment_mode",
+  "column_break_qjst",
+  "column_break_htki",
+  "section_break_tflm",
+  "cheque_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "enp_payment_gateway",
+  "column_break_zmgo",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "epay_mobile_number",
+  "column_break_qdzk",
+  "cheque_drawer_name",
+  "bank_card_name",
+  "epay_bank_date",
+  "column_break_qxaa",
+  "cheque_bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "payment_transaction_details_section",
+  "payment_status",
+  "column_break_dvty",
+  "mode_of_collection"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9fba",
+   "fieldtype": "Section Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "column_break_biiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Data",
+   "label": "User ID"
+  },
+  {
+   "fieldname": "column_break_pzib",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ljfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_czcf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_lkzd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_myed",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_otaf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Details"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_czdo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payment Mode",
+   "options": "Cash\nCheque\nPOS\nUPI",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qjst",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_htki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_tflm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cheque_date",
+   "fieldtype": "Data",
+   "label": "Cheque Date"
+  },
+  {
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number"
+  },
+  {
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number",
+   "search_index": 1
+  },
+  {
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Data",
+   "label": "ENP Payment Gateway"
+  },
+  {
+   "fieldname": "column_break_zmgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name"
+  },
+  {
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name"
+  },
+  {
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number"
+  },
+  {
+   "fieldname": "column_break_qdzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_drawer_name",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer Name"
+  },
+  {
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name"
+  },
+  {
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date"
+  },
+  {
+   "fieldname": "column_break_qxaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name"
+  },
+  {
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits"
+  },
+  {
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name"
+  },
+  {
+   "fieldname": "payment_transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Transaction Details"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "\nPending\nCompleted\nFailed"
+  },
+  {
+   "fieldname": "column_break_dvty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Movie Shooting ID",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Data",
+   "label": "ULB/City",
+   "search_index": 1
+  },
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name"
+  },
+  {
+   "fieldname": "production_house_name",
+   "fieldtype": "Data",
+   "label": "Production House"
+  },
+  {
+   "fieldname": "poc_mobile_no",
+   "fieldtype": "Data",
+   "label": "Point of Contact No."
+  },
+  {
+   "fieldname": "application_date",
+   "fieldtype": "Date",
+   "label": "Application Date",
+   "search_index": 1
+  },
+  {
+   "fieldname": "director_name",
+   "fieldtype": "Data",
+   "label": "Director Name",
+   "search_index": 1
+  },
+  {
+   "fieldname": "production_registration_no",
+   "fieldtype": "Data",
+   "label": "Production Registration No."
+  },
+  {
+   "fieldname": "sub_service",
+   "fieldtype": "Data",
+   "label": "Service"
+  },
+  {
+   "fieldname": "project_type",
+   "fieldtype": "Data",
+   "label": "Project Type"
+  },
+  {
+   "fieldname": "office_address",
+   "fieldtype": "Data",
+   "label": "Office Address"
+  }
+ ],
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-16 15:59:17.388155",
+ "modified_by": "Administrator",
+ "module": "Movie Shooting",
+ "name": "Movie Shooting Collection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Movie Shooting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Movie Shooting HOD",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1
+}

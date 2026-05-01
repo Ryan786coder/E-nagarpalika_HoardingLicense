@@ -1,0 +1,222 @@
+<div style="font-family: Inter, sans-serif; padding: 20px; color: #222;">
+  <!-- Header -->
+  <h3 style="text-align:center; margin-bottom: 20px;">
+    <a href="#" style="text-decoration: underline; color: #1a73e8;">Preview</a>
+  </h3>
+
+   <!-- Applicant Details -->
+  <h4 style="border-bottom: 1px solid #ccc; padding-bottom: 6px;">Applicant Details</h4>
+  <div style="margin-bottom: 15px;">
+    <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+      <div style="flex: 1 1 45%;">
+        <p style="margin: 4px 0;">
+          <b>Name of Property Owner :</b>
+          <span style="margin-left: 10px;">{{ data.applicant_name }}</span>
+        </p>
+      </div>
+      <div style="flex: 1 1 45%;">
+        <p style="margin: 4px 0;">
+          <b>Mobile Number :</b>
+          <span style="margin-left: 10px;">{{ data.mobile_number }}</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Processing Fees Details -->
+  <h4 style="border-bottom: 1px solid #ccc; padding-bottom: 6px;">Processing Fees Details</h4>
+  <table style="width:100%; border-collapse: collapse; margin-bottom: 15px;">
+    <thead style="background:#f8f9fa;">
+      <tr>
+        <th style="border:1px solid #ddd; padding:6px;">Typology</th>
+        <th style="border:1px solid #ddd; padding:6px;">Type</th>
+        <th style="border:1px solid #ddd; padding:6px;">Sub Type</th>
+        <th style="border:1px solid #ddd; padding:6px;">Height</th>
+        <th style="border:1px solid #ddd; padding:6px;">Width</th>
+        <th style="border:1px solid #ddd; padding:6px;">Area(Sq. M)</th>
+        <th style="border:1px solid #ddd; padding:6px;">No. of OMDs</th>
+        <th style="border:1px solid #ddd; padding:6px;">Amt. of OMDs</th>
+        <th style="border:1px solid #ddd; padding:6px;">Total Amount</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for item in data.table_vnyc%}
+    <tr>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.typology_name}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.type_name}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.sub_type_name}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.height}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.width}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.area}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.number_of_omds}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.amount_per_omd}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.processing_fees}}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+
+  <!-- Determination of License Fees -->
+  <h4 style="border-bottom: 1px solid #ccc; padding-bottom: 6px;">Determination of License Fees</h4>
+  <table style="width:100%; border-collapse: collapse; margin-bottom: 15px;">
+    <thead style="background:#f8f9fa;">
+      <tr>
+        <th style="border:1px solid #ddd; padding:6px;">Typology</th>
+        <th style="border:1px solid #ddd; padding:6px;">Type of OMD</th>
+        <th style="border:1px solid #ddd; padding:6px;">Location</th>
+        <th style="border:1px solid #ddd; padding:6px;">Size</th>
+        <th style="border:1px solid #ddd; padding:6px;">License Fee</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for item in data.table_pgea %}  
+      <tr>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.typology_name}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.type_name}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.location}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.size}}</td>
+        <td style="border:1px solid #ddd; padding:6px;">{{item.license_fee}}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+
+  <!-- Illumination & Position Details -->
+  <h4 style="border-bottom: 1px solid #ccc; padding-bottom: 6px;">Illumination & Position Details</h4>
+  <table style="width:100%; margin-bottom:10px;">
+    <tr>
+      <td><b>Is the single or double sided :</b></td>
+      <td>{{data.is_the_sign_single_or_double_sided}}</td>
+      <td><b>Type of Illumination :</b></td>
+      <td>{{data.type_of_illumination}}</td>
+    </tr>
+    <tr>
+      <td><b>Illumination applied for :</b></td>
+      <td>{{data.illumination_applied_for}}</td>
+      <td><b>Position/Location OMD :</b></td>
+      <td>{{data.position__location_omd}}</td>
+    </tr>
+    <tr>
+      <td><b>Street Address :</b></td>
+      <td>{{data.street_address}}</td>
+      <td><b>Position of Site :</b></td>
+      <td>{{data.describe_position_on_the_site__property}}</td>
+    </tr>
+    <tr>
+      <td><b>Application Processing Fees :</b></td>
+      <td>{{data.application_processing_fee}}</td>
+    </tr>
+  </table>
+
+  <!-- Application Processing Fee Demand Draft / Cheque Details -->
+
+    <h4 style="border-bottom: 1px solid #ccc; padding-bottom: 6px;">Application Processing Fee Demand Draft / Cheque Details</h4>
+
+    <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; margin-bottom: 15px;">
+    <!-- Left side: Options -->
+    <div style="flex: 1 1 60%; display: flex; align-items: center; gap: 40px;">
+        <label style="display: flex; align-items: center; gap: 5px; cursor: default;">
+        <input type="checkbox" {% if data.demand_draft %}checked{% endif %} disabled>
+        <span>Demand Draft</span>
+        </label>
+
+        <label style="display: flex; align-items: center; gap: 5px; cursor: default;">
+        <input type="checkbox" {% if data.cheque %}checked{% endif %} disabled>
+        <span>Cheque</span>
+        </label>
+    </div>
+
+    <!-- Right side: Upload -->
+    <div style="flex: 1 1 35%; text-align: right;">
+        <b style="display:block; margin-bottom: 4px;">Upload Document</b>
+        {% if data.upload_document %}
+        <a href="{{ data.upload_document }}" target="_blank"
+            style="display:inline-block; background:#f5f5f5; border:1px solid #ccc; border-radius:6px; padding:5px 10px; text-decoration:none; color:#1a73e8;">
+            {{ 'View File' }}
+        </a>
+        {% endif %}
+    </div>
+    </div>
+
+<!-- Attachments -->
+  <h4 style="border-bottom: 1px solid #ccc; padding-bottom: 6px;">Attachments</h4>
+  <p style="font-size: 12px; color: #888;">(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)</p>
+  <table style="width:100%; border-collapse: collapse; margin-bottom: 20px;">
+    <tbody>
+
+      <tr>
+        <td style="padding:6px; border-bottom:1px solid #eee;">A drawing showing the locatlity plan, marginal open spaces (MOS)</td>
+        <td style="padding:6px; border-bottom:1px solid #eee;">
+          {% if data.attach_one %}
+          <a href="{{ data.attach_one }}" target="_blank" style="color:#1a73e8; text-decoration:none;">{{ 'View File' }}</a>
+          {% else %}
+          <span style="color:#888;">Not uploaded</span>
+          {% endif %}
+        </td>
+      </tr>
+
+       <tr>
+        <td style="padding:6px; border-bottom:1px solid #eee;">Complete specification and drawing showing dimension of outdoor media device, if applicable</td>
+        <td style="padding:6px; border-bottom:1px solid #eee;">
+          {% if data.attach_two %}
+          <a href="{{ data.attach_two }}" target="_blank" style="color:#1a73e8; text-decoration:none;">{{ 'View File' }}</a>
+          {% else %}
+          <span style="color:#888;">Not uploaded</span>
+          {% endif %}
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:6px; border-bottom:1px solid #eee;">Design and structure certified by a structural engineer, if applicable</td>
+        <td style="padding:6px; border-bottom:1px solid #eee;">
+          {% if data.attach_three %}
+          <a href="{{ data.attach_three }}" target="_blank" style="color:#1a73e8; text-decoration:none;">{{ 'View File' }}</a>
+          {% else %}
+          <span style="color:#888;">Not uploaded</span>
+          {% endif %}
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:6px; border-bottom:1px solid #eee;">Approved building plan approved by competent authority, if applicable</td>
+        <td style="padding:6px; border-bottom:1px solid #eee;">
+          {% if data.attach_four %}
+          <a href="{{ data.attach_four }}" target="_blank" style="color:#1a73e8; text-decoration:none;">{{ 'View File' }}</a>
+          {% else %}
+          <span style="color:#888;">Not uploaded</span>
+          {% endif %}
+        </td>
+      </tr>
+
+       <tr>
+        <td style="padding:6px; border-bottom:1px solid #eee;">Any other updated information in the application form (Form-III) as required by the competent authority</td>
+        <td style="padding:6px; border-bottom:1px solid #eee;">
+          {% if data.attach_five %}
+          <a href="{{ data.attach_five }}" target="_blank" style="color:#1a73e8; text-decoration:none;">{{ 'View File' }}</a>
+          {% else %}
+          <span style="color:#888;">Not uploaded</span>
+          {% endif %}
+        </td>
+      </tr>
+
+      <tr>
+        <td style="padding:6px; border-bottom:1px solid #eee;">Self-certification confirming the property is not in any prohibited zone for the purpose of advertisement</td>
+        <td style="padding:6px; border-bottom:1px solid #eee;">
+          {% if data.attach_six %}
+          <a href="{{ data.attach_six }}" target="_blank" style="color:#1a73e8; text-decoration:none;">{{ 'View File' }}</a>
+          {% else %}
+          <span style="color:#888;">Not uploaded</span>
+          {% endif %}
+        </td>
+      </tr>
+      
+    </tbody>
+  </table>
+
+  <!-- Footer Buttons -->
+  <div style="display:flex; justify-content:space-between; margin-top:20px;">
+    <a href="#" style="color:#1a73e8; text-decoration:none; font-weight:500;">Back</a>
+    <button id="submit_button" style="background:#0056d2; color:white; border:none; border-radius:6px; padding:8px 20px; cursor:pointer;">Submit</button>
+  </div>
+
+</div>

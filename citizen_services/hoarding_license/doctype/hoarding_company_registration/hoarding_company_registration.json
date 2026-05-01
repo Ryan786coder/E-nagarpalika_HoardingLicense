@@ -1,0 +1,369 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HCA-.YY.-.##########.",
+ "creation": "2025-10-15 13:27:48.904499",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "personal_action_section",
+  "select_ulb",
+  "column_break_ojxc",
+  "type_of_registration",
+  "column_break_gecu",
+  "property_agency_owner_name",
+  "hoarding_registration_id",
+  "from_legacy",
+  "registration_address_section",
+  "street_address_line",
+  "city__town",
+  "column_break_kmwe",
+  "area__locality",
+  "pin_code",
+  "column_break_kfux",
+  "select_ward",
+  "landmark",
+  "company_details_section",
+  "company_name",
+  "column_break_sbtz",
+  "gst_number",
+  "column_break_hggt",
+  "pan_number",
+  "details_of_the_owners__directors__properietor__partners_section",
+  "owners_details",
+  "registration_amount_section",
+  "registration_charges",
+  "column_break_uwxw",
+  "gst",
+  "column_break_shoz",
+  "total",
+  "section_break_isza",
+  "upload_documents",
+  "declaration_section",
+  "html_term",
+  "i_confirm_that_i_have_cleared_all_dues",
+  "section_break_rpkc",
+  "column_break_agdm",
+  "column_break_ywtu",
+  "preview",
+  "column_break_xdxt",
+  "hoarding_license_master",
+  "column_break_zmse",
+  "section_break_gmhe",
+  "table_kkmy"
+ ],
+ "fields": [
+  {
+   "fieldname": "personal_action_section",
+   "fieldtype": "Section Break",
+   "label": "Personal Action"
+  },
+  {
+   "fieldname": "select_ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_ojxc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type_of_registration",
+   "fieldtype": "Select",
+   "label": "Type of Registration",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "options": "\nAgency\nProperty Owner\nSelf-Advertiser\nIndividual",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_gecu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "property_agency_owner_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property/ Agency/ Owner Name",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "registration_address_section",
+   "fieldtype": "Section Break",
+   "label": "Registration Address"
+  },
+  {
+   "fieldname": "street_address_line",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Street Address Line",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "column_break_kmwe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "area__locality",
+   "fieldtype": "Data",
+   "label": "Area / Locality",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "city__town",
+   "fieldtype": "Data",
+   "label": "City / Town",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Data",
+   "label": "Pin code",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "column_break_kfux",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "select_ward",
+   "fieldtype": "Link",
+   "label": "Select Ward",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "company_details_section",
+   "fieldtype": "Section Break",
+   "label": "Company Details"
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "label": "Company Name",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "column_break_sbtz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gst_number",
+   "fieldtype": "Data",
+   "label": "GST Number",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "column_break_hggt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pan_number",
+   "fieldtype": "Data",
+   "label": "PAN Number",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "details_of_the_owners__directors__properietor__partners_section",
+   "fieldtype": "Section Break",
+   "label": "Details of The Owners / Directors / Properietor / Partners"
+  },
+  {
+   "fieldname": "registration_amount_section",
+   "fieldtype": "Section Break",
+   "label": "Registration Amount"
+  },
+  {
+   "fieldname": "registration_charges",
+   "fieldtype": "Currency",
+   "label": "Registration Charges",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_uwxw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gst",
+   "fieldtype": "Currency",
+   "label": "GST",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_shoz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total",
+   "fieldtype": "Currency",
+   "label": "Total",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "read_only": 1
+  },
+  {
+   "description": "(Supported formats .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "section_break_isza",
+   "fieldtype": "Section Break",
+   "label": "Document Upload"
+  },
+  {
+   "fieldname": "declaration_section",
+   "fieldtype": "Section Break",
+   "label": "Declaration"
+  },
+  {
+   "default": "0",
+   "fieldname": "i_confirm_that_i_have_cleared_all_dues",
+   "fieldtype": "Check",
+   "label": "I confirm that I have cleared all dues."
+  },
+  {
+   "fieldname": "upload_documents",
+   "fieldtype": "Table",
+   "label": "Upload Documents",
+   "options": "Hoarding License Document Templates"
+  },
+  {
+   "default": "0",
+   "fieldname": "html_term",
+   "fieldtype": "HTML",
+   "label": "HTML Term"
+  },
+  {
+   "fieldname": "owners_details",
+   "fieldtype": "Table",
+   "label": "Owners Details",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "options": "Hoarding Owners Details"
+  },
+  {
+   "fieldname": "preview",
+   "fieldtype": "Button",
+   "label": "Preview"
+  },
+  {
+   "fieldname": "section_break_rpkc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_agdm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ywtu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_xdxt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_zmse",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_gmhe",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_kkmy",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "options": "Hoarding Workflow Status"
+  },
+  {
+   "fieldname": "hoarding_license_master",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Hoarding License Master",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hoarding_registration_id",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Hoarding License ID",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "from_legacy",
+   "fieldtype": "Check",
+   "label": "From Legacy",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-07 11:59:27.600244",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding Company Registration",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Inspector",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

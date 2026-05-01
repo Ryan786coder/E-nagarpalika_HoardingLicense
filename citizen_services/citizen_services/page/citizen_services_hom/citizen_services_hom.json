@@ -1,0 +1,107 @@
+{
+ "content": null,
+ "creation": "2025-10-13 13:40:26.850669",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-12-30 15:38:57.565406",
+ "modified_by": "Administrator",
+ "module": "Citizen Services",
+ "name": "citizen-services-hom",
+ "owner": "Administrator",
+ "page_name": "citizen-services-hom",
+ "roles": [
+  {
+   "role": "Marriage Clerk"
+  },
+  {
+   "role": "Marriage Registrar"
+  },
+  {
+   "role": "Movie Shooting Clerk"
+  },
+  {
+   "role": "Movie Shooting HOD"
+  },
+  {
+   "role": "Water Tanker Clerk"
+  },
+  {
+   "role": "Water Tanker HOD"
+  },
+  {
+   "role": "Septic Sewerage Clerk"
+  },
+  {
+   "role": "Septic Sewerage HOD"
+  },
+  {
+   "role": "Mobile Toilet Clerk"
+  },
+  {
+   "role": "Mobile Toilet HOD"
+  },
+  {
+   "role": "Funeral Clerk"
+  },
+  {
+   "role": "Funeral HOD"
+  },
+  {
+   "role": "Auditorium Clerk"
+  },
+  {
+   "role": "Auditorium HOD"
+  },
+  {
+   "role": "Litter Collection Clerk"
+  },
+  {
+   "role": "Litter Collection HOD"
+  },
+  {
+   "role": "Debris Collection Clerk"
+  },
+  {
+   "role": "Debris Collection HOD"
+  },
+  {
+   "role": "Grievance Clerk"
+  },
+  {
+   "role": "Grievance CMO"
+  },
+  {
+   "role": "Tree Cutting Clerk"
+  },
+  {
+   "role": "Tree Cutting HOD"
+  },
+  {
+   "role": "Tree Cutting Inspector"
+  },
+  {
+   "role": "Road Cutting Clerk"
+  },
+  {
+   "role": "Road Cutting HOD"
+  },
+  {
+   "role": "Road Cutting Inspector"
+  },
+  {
+   "role": "Hoarding License Clerk"
+  },
+  {
+   "role": "Hoarding License HOD"
+  },
+  {
+   "role": "Hoarding License Inspector"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Home Page"
+}

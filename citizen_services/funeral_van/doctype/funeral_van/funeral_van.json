@@ -1,0 +1,288 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "FV-.##########",
+ "creation": "2025-08-19 13:33:49.397903",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "request_for_funeral_van_hearse_section",
+  "amended_from",
+  "application_date_and_time",
+  "ulb_city_code",
+  "details_of_services_required_section",
+  "service",
+  "column_break_mnkt",
+  "service_required_date",
+  "applicant_details_section",
+  "first_name",
+  "column_break_6xsq",
+  "middle_name",
+  "column_break_mbn0",
+  "last_name",
+  "column_break_wqe4",
+  "relation_with_deceased",
+  "contact_details_section",
+  "mobile_number",
+  "column_break_a8y2",
+  "alternate_number",
+  "column_break_swq8",
+  "email",
+  "address_where_service_is_required_section",
+  "address",
+  "column_break_wkuv",
+  "ward",
+  "column_break_kmgh",
+  "city",
+  "column_break_qrnw",
+  "pin_code",
+  "section_break_i87a",
+  "landmark",
+  "total_service_charge",
+  "remarks",
+  "type_of_service"
+ ],
+ "fields": [
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Funeral Van",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "application_date_and_time",
+   "fieldtype": "Datetime",
+   "label": "Application Date & Time",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "details_of_services_required_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Services Required"
+  },
+  {
+   "default": "Request for Funeral Van",
+   "fieldname": "service",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_mnkt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_required_date",
+   "fieldtype": "Date",
+   "label": "Service Required Date",
+   "reqd": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "applicant_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_6xsq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mbn0",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number",
+   "placeholder": "Enter Mobile Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_a8y2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alternate_number",
+   "fieldtype": "Data",
+   "label": "Alternate Number",
+   "placeholder": "Enter Alternate Number"
+  },
+  {
+   "fieldname": "column_break_swq8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "bold": 1,
+   "fieldname": "address_where_service_is_required_section",
+   "fieldtype": "Section Break",
+   "label": "Address "
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address",
+   "reqd": 1,
+   "width": "25"
+  },
+  {
+   "fieldname": "column_break_wkuv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_kmgh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qrnw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Int",
+   "label": "Pin Code",
+   "placeholder": "Enter Pin Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_i87a",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "request_for_funeral_van_hearse_section",
+   "fieldtype": "Section Break",
+   "label": "Request for Funeral Van (Hearse)"
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select City/ULB",
+   "options": "ULB",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_service_charge",
+   "fieldtype": "Currency",
+   "label": "Total Service Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "relation_with_deceased",
+   "fieldtype": "Data",
+   "label": "Relation with deceased",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_wqe4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Link",
+   "label": " Sub Service Category ",
+   "options": "Types of Services",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "label": "Remarks",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-02-05 18:12:08.044367",
+ "modified_by": "Administrator",
+ "module": "Funeral van",
+ "name": "Funeral Van",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Funeral Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Funeral HOD",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

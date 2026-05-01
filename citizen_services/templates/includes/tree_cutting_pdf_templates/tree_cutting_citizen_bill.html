@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<title> Tree Cutting Receipt</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<style>
+		@page {
+			margin: 10mm;
+		}
+
+		html,
+		body {
+			font-family: Arial, sans-serif;
+			font-size: 12px;
+			color: #000;
+			margin: 0;
+			padding: 0;
+			-webkit-print-color-adjust: exact;
+			print-color-adjust: exact;
+		}
+
+		.page {
+			padding: 10px 20px;
+		}
+
+		.receipt {
+			position: relative;
+			padding: 10px 0;
+			margin-bottom: 2px;
+		}
+
+		/* .header {
+			position: relative;
+			min-height: 90px;
+			padding: 8px 0;
+			margin-bottom: 12px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		} */
+
+		.header {
+			position: relative;
+			padding: 8px 0;
+			margin-bottom: 5px; /* reduce from 12px to 5px */
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+
+
+		/* .header-left {
+			position: absolute;
+			left: 0;
+			margin-bottom: 25px;
+			width: 80px;
+			text-align: center;
+		} */
+
+		.header-left {
+			position: absolute;
+			left: 0;
+			transform: none;
+			top: -8px;
+			width: 80px;
+			text-align: center;
+			margin-bottom: 30px;
+		}
+
+		.header-left img {
+			display: block;
+			width: 80px;
+			height: auto;
+			max-height: 80px;
+			margin: 0 auto;
+		}
+
+		.header-text {
+			text-align: center;
+			margin-top: 5px; /* instead of 20px */
+		}
+
+
+		.header-text h1,
+		.header-text h2 {
+			margin: 0;
+		}
+
+		.header-text h1 {
+			font-size: 20px;
+			font-weight: bold;
+		}
+
+		.header-text h2 {
+			font-size: 14px;
+			font-weight: normal;
+		}
+
+		.header-copy {
+			position: absolute;
+			top: 12px;
+			right: 0;
+			width: 110px;
+			text-align: center;
+		}
+
+
+		.title {
+			text-align: center;
+			font-weight: bold;
+			font-size: 14px;
+			text-decoration: underline;
+			margin-top: 8px;
+		}
+
+		table {
+			width: 100%;
+			border-collapse: collapse;
+		}
+
+		.details {
+			margin-top: 12px;
+		}
+
+		.details td {
+			padding: 4px;
+			vertical-align: top;
+		}
+
+		.bold {
+			font-weight: bold;
+		}
+
+		.payment-table {
+			width: 100%;
+			border-collapse: collapse;
+			margin-top: 15px;
+			font-size: 12px;
+		}
+
+		.payment-table th,
+		.payment-table td {
+			padding: 6px 10px;
+			text-align: left;
+		}
+
+		.payment-table tr {
+			background-color: #f6f7f9;
+		}
+
+		.payment-table th {
+			font-weight: bold;
+		}
+
+		.footer {
+			margin-top: 15px;
+			font-size: 11px;
+		}
+
+		.footer-pair {
+			display: flex;
+			gap: 5px;
+			margin-bottom: 4px;
+		}
+
+		.footer-pair .bold {
+			min-width: 100px;
+		}
+
+		.details {
+			margin-top: 12px;
+			width: 100%;
+			border-collapse: collapse;
+			table-layout: fixed;
+		}
+
+		.details td {
+			padding: 6px 8px;
+			vertical-align: top;
+			word-wrap: break-word;
+		}
+
+		.details td.label {
+			font-weight: bold;
+			width: 25%;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="page">
+		<div class="receipt">
+			<div class="content">
+				<div class="header">
+					<div class="header-left">
+						<img src="{{ logo_photo }}" alt="Logo" />
+					</div>
+					<div class="header-text">
+						<h1>
+							{% set ulb_name = "" %}
+							{% if doc.select_ulbcity %}
+								{% set ulb_doc = frappe.get_doc("ULB", doc.select_ulbcity) %}
+								{{ ulb_doc.ulb_name or "" }}
+							{% endif %}
+						</h1>
+						Public Works and Park Department
+					</div>
+					<div class="header-copy">
+					</div>
+				</div>
+
+				<div class="title">TREE CUTTING RECEIPT</div>
+
+				<table class="details">
+					<tr>
+						<td class="label">Receipt Number:</td>
+						<td>{{ doc.name }}</td>
+						<td class="label">Date:</td>
+						<td>{{ frappe.utils.today() }}</td>
+					</tr>
+					<tr>
+						<td class="label">Application Number:</td>
+						<td>{{ doc.application_id }}</td>
+						<td class="label">Application Date:</td>
+						<td>{{ application_date}}</td>
+					</tr>
+					<tr>
+						<td class="label">Applicant Name:</td>
+						<td>{{ doc.applicant_name}}</td>
+						<td class="label">Mobile Number:</td>
+						<td>{{ doc.mobile_number }}</td>
+					</tr>
+					<tr>
+						<td class="label">Transaction ID</td>
+						<td>{{ doc.epay_transaction_number}}</td>
+					</tr>
+				</table>
+
+				<table class="payment-table">
+					<tr>
+						<th>Type Of Application</th>
+						<th>Amount Paid</th>
+						<th>Payment Mode</th>
+						<th>Bank Name</th>
+					</tr>
+					<tr>
+						<td>Tree Cutting</td>
+						<td>₹ {{ collection.total_amount }}</td>
+						<td>
+							{% if doc.upi|int %} UPI
+							{% elif doc.pos|int %} POS
+							{% elif doc.cash|int %} Cash
+							{% elif doc.cheque|int %} Cheque
+							{% else %} {{ doc.payment_mode or "-" }}
+							{% endif %}
+						</td>
+						<td>{{ doc.bank_name or "-" }}</td>
+					</tr>
+				</table>
+
+				<div class="footer">
+					<div class="footer-pair">
+						<span class="bold">Total in Words:</span> {{ frappe.utils.money_in_words(collection.total_amount) }}
+					</div>
+					<div class="footer-pair">
+						{% if doc.select_ulbcity == "0152"%}
+							<span class="bold">Received By:</span> Commissioner, Indore Municipal Corporation
+						{% else %}
+							<span class="bold">Received By:</span> {{ user_fullname }}
+						{% endif %}
+					</div>
+					<p><b>Note:</b> This is computer generated receipt</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+
+</html>

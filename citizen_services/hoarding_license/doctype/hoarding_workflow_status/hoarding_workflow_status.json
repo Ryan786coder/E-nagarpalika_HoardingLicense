@@ -1,0 +1,97 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-22 13:46:35.793453",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "user_id",
+  "action_by",
+  "remark",
+  "updated_date",
+  "status",
+  "attachment",
+  "attachment_2",
+  "attachment_3",
+  "attachment_4",
+  "attachment_5",
+  "file_description"
+ ],
+ "fields": [
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "User",
+   "search_index": 1
+  },
+  {
+   "fieldname": "action_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Action By",
+   "search_index": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Remark"
+  },
+  {
+   "fieldname": "updated_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Updated Date"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Status"
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "file_description",
+   "fieldtype": "Data",
+   "label": "File Description"
+  },
+  {
+   "fieldname": "attachment_2",
+   "fieldtype": "Attach",
+   "label": "Attachment 2"
+  },
+  {
+   "fieldname": "attachment_3",
+   "fieldtype": "Attach",
+   "label": "Attachment 3"
+  },
+  {
+   "fieldname": "attachment_4",
+   "fieldtype": "Attach",
+   "label": "Attachment 4"
+  },
+  {
+   "fieldname": "attachment_5",
+   "fieldtype": "Attach",
+   "label": "Attachment 5"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-12-09 17:43:11.743128",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding Workflow Status",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

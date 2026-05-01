@@ -1,0 +1,230 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-20 17:57:46.132575",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mandt",
+  "appl_lline",
+  "zservice_taxno",
+  "product_id",
+  "check1",
+  "incorrect",
+  "zzone",
+  "deputycommremarks",
+  "column_break_jxhj",
+  "partner",
+  "zfax",
+  "blacklist_reason",
+  "zz_doapplication",
+  "reason",
+  "pending",
+  "inspector",
+  "deputycommaprove",
+  "column_break_mvro",
+  "ulbobj",
+  "zzemail",
+  "adtype",
+  "validity_date",
+  "drop_down",
+  "blacklisted",
+  "asscommremarks",
+  "column_break_ybdw",
+  "appl_mob",
+  "zentity_type",
+  "black_type",
+  "govtentity",
+  "incomplete",
+  "others",
+  "ass_comm_aprove"
+ ],
+ "fields": [
+  {
+   "fieldname": "mandt",
+   "fieldtype": "Data",
+   "label": "MANDT"
+  },
+  {
+   "fieldname": "column_break_jxhj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mvro",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ybdw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "appl_lline",
+   "fieldtype": "Data",
+   "label": "APPL_LLINE"
+  },
+  {
+   "fieldname": "partner",
+   "fieldtype": "Data",
+   "label": "PARTNER"
+  },
+  {
+   "fieldname": "zfax",
+   "fieldtype": "Data",
+   "label": "ZFAX"
+  },
+  {
+   "fieldname": "ulbobj",
+   "fieldtype": "Data",
+   "label": "ULBOBJ"
+  },
+  {
+   "fieldname": "zzemail",
+   "fieldtype": "Data",
+   "label": "ZZEMAIL"
+  },
+  {
+   "fieldname": "appl_mob",
+   "fieldtype": "Data",
+   "label": "APPL_MOB"
+  },
+  {
+   "fieldname": "zservice_taxno",
+   "fieldtype": "Data",
+   "label": "ZSERVICE_TAXNO"
+  },
+  {
+   "fieldname": "product_id",
+   "fieldtype": "Data",
+   "label": "PRODUCT_ID"
+  },
+  {
+   "fieldname": "blacklist_reason",
+   "fieldtype": "Data",
+   "label": "BLACKLIST_REASON"
+  },
+  {
+   "fieldname": "zz_doapplication",
+   "fieldtype": "Data",
+   "label": "ZZ_DOAPPLICATION"
+  },
+  {
+   "fieldname": "adtype",
+   "fieldtype": "Data",
+   "label": "ADTYPE"
+  },
+  {
+   "fieldname": "validity_date",
+   "fieldtype": "Data",
+   "label": "VALIDITY_DATE"
+  },
+  {
+   "fieldname": "zentity_type",
+   "fieldtype": "Data",
+   "label": "ZENTITY_TYPE"
+  },
+  {
+   "fieldname": "black_type",
+   "fieldtype": "Data",
+   "label": "BLACK_TYPE"
+  },
+  {
+   "fieldname": "govtentity",
+   "fieldtype": "Data",
+   "label": "GOVTENTITY"
+  },
+  {
+   "fieldname": "check1",
+   "fieldtype": "Data",
+   "label": "CHECK1"
+  },
+  {
+   "fieldname": "incorrect",
+   "fieldtype": "Data",
+   "label": "INCORRECT"
+  },
+  {
+   "fieldname": "zzone",
+   "fieldtype": "Data",
+   "label": "ZZONE"
+  },
+  {
+   "fieldname": "deputycommremarks",
+   "fieldtype": "Data",
+   "label": "DEPUTYCOMMREMARKS"
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Data",
+   "label": "REASON"
+  },
+  {
+   "fieldname": "pending",
+   "fieldtype": "Data",
+   "label": "PENDING"
+  },
+  {
+   "fieldname": "inspector",
+   "fieldtype": "Data",
+   "label": "INSPECTOR"
+  },
+  {
+   "fieldname": "deputycommaprove",
+   "fieldtype": "Data",
+   "label": "DEPUTYCOMMAPROVE"
+  },
+  {
+   "fieldname": "drop_down",
+   "fieldtype": "Data",
+   "label": "DROP_DOWN"
+  },
+  {
+   "fieldname": "blacklisted",
+   "fieldtype": "Data",
+   "label": "BLACKLISTED"
+  },
+  {
+   "fieldname": "asscommremarks",
+   "fieldtype": "Data",
+   "label": "ASSCOMMREMARKS"
+  },
+  {
+   "fieldname": "incomplete",
+   "fieldtype": "Data",
+   "label": "INCOMPLETE"
+  },
+  {
+   "fieldname": "others",
+   "fieldtype": "Data",
+   "label": "OTHERS"
+  },
+  {
+   "fieldname": "ass_comm_aprove",
+   "fieldtype": "Data",
+   "label": "ASS_COMM_APROVE"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-20 18:08:07.931523",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Company ENP1",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

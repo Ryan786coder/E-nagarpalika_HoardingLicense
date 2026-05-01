@@ -1,0 +1,570 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "NCHL-.YY.-.##########.",
+ "creation": "2025-10-22 11:50:11.828178",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ulb",
+  "column_break_ticv",
+  "registration_number",
+  "column_break_ajla",
+  "application_number",
+  "column_break_ipic",
+  "connection_date",
+  "is_approved",
+  "applicant__owner_details_section",
+  "applicant_name",
+  "column_break_xfbg",
+  "mobile_number",
+  "column_break_mfqs",
+  "email_id",
+  "processing_fee_section_section",
+  "table_vnyc",
+  "determination_of_license_fee_section",
+  "table_pgea",
+  "illumination_and_position_details_section",
+  "is_the_sign_single_or_double_sided",
+  "type_of_illumination",
+  "illumination_applied_for",
+  "position__location_omd",
+  "street_address",
+  "describe_position_on_the_site__property",
+  "application_processing_fee",
+  "application_processing_fee_demand_draft_cheque_details_section",
+  "demand_draft",
+  "column_break_iwrs",
+  "cheque",
+  "column_break_bmbr",
+  "upload_document",
+  "column_break_gzct",
+  "column_break_alhq",
+  "upload_required_documents_section",
+  "attach_one",
+  "attach_two",
+  "attach_three",
+  "attach_four",
+  "attach_five",
+  "attach_six",
+  "column_break_adzl",
+  "esigned_certificate_url",
+  "digital_signature",
+  "is_legacy",
+  "section_break_bjjh",
+  "table_wsxu",
+  "legacy_data_part_section",
+  "clerk_approve",
+  "inspection_approve",
+  "hod_approve",
+  "ass_comm_aprove",
+  "column_break_kpib",
+  "clerk_rejected",
+  "inspection_rejected",
+  "hod_rejected",
+  "ass_comm_reject",
+  "column_break_mcxg",
+  "clerk_remarks",
+  "inspection_remarks",
+  "hod_remarks",
+  "asscommremarks",
+  "column_break_kkja",
+  "clerk_date",
+  "inspection_date",
+  "hod_date",
+  "section_break_riet",
+  "processing_fee",
+  "mode_of_payment",
+  "column_break_lvlr",
+  "license_fee",
+  "column_break_eocj",
+  "total_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_ticv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "registration_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Company Registration Number",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_ajla",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Application Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ipic",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicant__owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant / Owner Details"
+  },
+  {
+   "fieldname": "applicant_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name of the owner of the property/Applicant Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_xfbg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mfqs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "processing_fee_section_section",
+   "fieldtype": "Section Break",
+   "label": "Processing Fee Section"
+  },
+  {
+   "fieldname": "determination_of_license_fee_section",
+   "fieldtype": "Section Break",
+   "label": "Determination of License Fee"
+  },
+  {
+   "fieldname": "illumination_and_position_details_section",
+   "fieldtype": "Section Break",
+   "label": "Illumination and Position Details"
+  },
+  {
+   "fieldname": "is_the_sign_single_or_double_sided",
+   "fieldtype": "Data",
+   "label": "Is the sign single or double sided",
+   "read_only": 1
+  },
+  {
+   "fieldname": "type_of_illumination",
+   "fieldtype": "Data",
+   "label": "Type of Illumination",
+   "read_only": 1
+  },
+  {
+   "fieldname": "illumination_applied_for",
+   "fieldtype": "Data",
+   "label": "Illumination applied for",
+   "read_only": 1
+  },
+  {
+   "fieldname": "position__location_omd",
+   "fieldtype": "Data",
+   "label": "Position / Location OMD",
+   "read_only": 1
+  },
+  {
+   "fieldname": "street_address",
+   "fieldtype": "Small Text",
+   "label": "Street Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "describe_position_on_the_site__property",
+   "fieldtype": "Data",
+   "label": "Describe position on the site / Property",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_processing_fee",
+   "fieldtype": "Currency",
+   "label": "Application Processing Fee",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_processing_fee_demand_draft_cheque_details_section",
+   "fieldtype": "Section Break",
+   "label": "Application Processing Fee Demand Draft/ Cheque Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "demand_draft",
+   "fieldtype": "Check",
+   "label": "Demand Draft",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_iwrs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_bmbr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "upload_document",
+   "fieldtype": "Attach",
+   "label": "Upload Document",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gzct",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_alhq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "upload_required_documents_section",
+   "fieldtype": "Section Break",
+   "label": "Upload Required Documents"
+  },
+  {
+   "fieldname": "attach_one",
+   "fieldtype": "Attach",
+   "label": "A drawing showing the locatlity plan, marginal open spaces (MOS)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attach_two",
+   "fieldtype": "Attach",
+   "label": "Complete specification and drawing showing dimension of outdoor media device, if applicable",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attach_three",
+   "fieldtype": "Attach",
+   "label": "Design and structure certified by a structural engineer, if applicable",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attach_four",
+   "fieldtype": "Attach",
+   "label": "Approved building plan approved by competent authority, if applicable",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attach_five",
+   "fieldtype": "Attach",
+   "label": "Any other updated information in the application form (Form-III) as required by the competent authority",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attach_six",
+   "fieldtype": "Attach",
+   "label": "Self-certification confirming the property is not in any prohibited zone for the purpose of advertisement",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_adzl",
+   "fieldtype": "Column Break",
+   "read_only": 1
+  },
+  {
+   "fieldname": "table_vnyc",
+   "fieldtype": "Table",
+   "options": "Processing Fee Section Details",
+   "read_only": 1
+  },
+  {
+   "fieldname": "table_pgea",
+   "fieldtype": "Table",
+   "options": "Determination of License Fee",
+   "read_only": 1
+  },
+  {
+   "fieldname": "connection_date",
+   "fieldtype": "Date",
+   "label": "Connection Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "esigned_certificate_url",
+   "fieldtype": "Attach",
+   "label": "Esigned Certificate Url",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_approved",
+   "fieldtype": "Check",
+   "label": "Is Approved",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "digital_signature",
+   "fieldtype": "Check",
+   "label": "Digital Signature",
+   "read_only": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_legacy",
+   "fieldname": "legacy_data_part_section",
+   "fieldtype": "Section Break",
+   "label": "Legacy Data Part"
+  },
+  {
+   "default": "0",
+   "fieldname": "clerk_approve",
+   "fieldtype": "Check",
+   "label": "Clerk Approve",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "inspection_approve",
+   "fieldtype": "Check",
+   "label": "Inspection Approve",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "hod_approve",
+   "fieldtype": "Check",
+   "label": "HOD Approve",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_kpib",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "clerk_rejected",
+   "fieldtype": "Check",
+   "label": "Clerk Rejected",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "inspection_rejected",
+   "fieldtype": "Check",
+   "label": "Inspection Rejected",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "hod_rejected",
+   "fieldtype": "Check",
+   "label": "HOD Rejected",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_mcxg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clerk_remarks",
+   "fieldtype": "Data",
+   "label": "Clerk Remarks",
+   "length": 1000,
+   "read_only": 1
+  },
+  {
+   "fieldname": "inspection_remarks",
+   "fieldtype": "Data",
+   "label": "Inspection Remarks",
+   "length": 1000,
+   "read_only": 1
+  },
+  {
+   "fieldname": "hod_remarks",
+   "fieldtype": "Data",
+   "label": "HOD Remarks",
+   "length": 1000,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_kkja",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clerk_date",
+   "fieldtype": "Date",
+   "label": "Clerk Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "label": "Inspection Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hod_date",
+   "fieldtype": "Date",
+   "label": "HOD Date",
+   "read_only": 1
+  },
+  {
+   "depends_on": "is_legacy",
+   "fieldname": "section_break_riet",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "processing_fee",
+   "fieldtype": "Currency",
+   "label": "Processing Fee",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lvlr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "license_fee",
+   "fieldtype": "Currency",
+   "label": "License Fee",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_eocj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_legacy",
+   "fieldtype": "Check",
+   "label": "Is Legacy",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Data",
+   "label": "Mode Of Payment",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "ass_comm_aprove",
+   "fieldtype": "Check",
+   "label": "ASS_COMM_APROVE",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "ass_comm_reject",
+   "fieldtype": "Check",
+   "label": "ASS_COMM_REJECT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "asscommremarks",
+   "fieldtype": "Data",
+   "label": "ASSCOMMREMARKS",
+   "length": 1000,
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_bjjh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "table_wsxu",
+   "fieldtype": "Table",
+   "options": "License Certificate Details"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-24 13:20:17.935895",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding Non Company License Master",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Inspector",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

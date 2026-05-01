@@ -1,0 +1,81 @@
+{
+ "actions": [],
+ "creation": "2025-10-09 15:27:02.144477",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "column_break_uylu",
+  "type_of_service",
+  "noof_tree",
+  "species",
+  "reason_of_tree_cutting",
+  "girth",
+  "condition_of_tree",
+  "attachment_action"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_uylu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type of Service",
+   "options": "Tree Cutting\nTree Trimming\nTree Transplant"
+  },
+  {
+   "fieldname": "noof_tree",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "No.of Tree",
+   "reqd": 1
+  },
+  {
+   "fieldname": "species",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Species",
+   "reqd": 1
+  },
+  {
+   "fieldname": "condition_of_tree",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Condition of Tree"
+  },
+  {
+   "fieldname": "reason_of_tree_cutting",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reason of Tree Cutting"
+  },
+  {
+   "fieldname": "girth",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Girth(1.37m above the ground)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment_action",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attachment"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-02-04 13:13:52.754041",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Items",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

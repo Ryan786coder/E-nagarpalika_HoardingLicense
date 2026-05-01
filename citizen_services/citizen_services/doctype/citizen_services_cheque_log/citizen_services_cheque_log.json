@@ -1,0 +1,174 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-14 14:56:01.620285",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "general_details_section",
+  "ulb_city_code",
+  "status",
+  "posting_date",
+  "column_break_skuo",
+  "reference_doctype",
+  "reference_document",
+  "additional_details_section",
+  "application_id",
+  "service_name",
+  "column_break_zkax",
+  "requested_date_of_service",
+  "cheque_details_section",
+  "total_amount",
+  "cheque_date",
+  "cheque_drawer",
+  "column_break_cnbp",
+  "cheque_number",
+  "cheque_bank_name",
+  "section_break_hsmw",
+  "rejection_clearance_date",
+  "column_break_aona",
+  "token_no_remark"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_details_section",
+   "fieldtype": "Section Break",
+   "label": "General Details"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nApproved\nRejected"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "column_break_skuo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "label": "Reference Doctype",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "reference_document",
+   "fieldtype": "Dynamic Link",
+   "label": "Reference Document ",
+   "options": "reference_doctype"
+  },
+  {
+   "fieldname": "additional_details_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Details"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Data",
+   "label": "Application Id"
+  },
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "label": "Service Name"
+  },
+  {
+   "fieldname": "column_break_zkax",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "requested_date_of_service",
+   "fieldtype": "Date",
+   "label": "Requested Date Of Service"
+  },
+  {
+   "fieldname": "cheque_details_section",
+   "fieldtype": "Section Break",
+   "label": "Cheque Details"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount"
+  },
+  {
+   "fieldname": "cheque_date",
+   "fieldtype": "Date",
+   "label": "Cheque Date"
+  },
+  {
+   "fieldname": "cheque_drawer",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer"
+  },
+  {
+   "fieldname": "column_break_cnbp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "label": "ULB",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "section_break_hsmw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_aona",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rejection_clearance_date",
+   "fieldtype": "Date",
+   "label": "Rejection/Clearance Date"
+  },
+  {
+   "fieldname": "token_no_remark",
+   "fieldtype": "Small Text",
+   "label": "Token No/Remark "
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-17 15:47:30.793351",
+ "modified_by": "Administrator",
+ "module": "Citizen Services",
+ "name": "Citizen services Cheque Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

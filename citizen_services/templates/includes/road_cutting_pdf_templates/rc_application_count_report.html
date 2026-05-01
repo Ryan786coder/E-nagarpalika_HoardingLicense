@@ -1,0 +1,171 @@
+{% set ns = namespace(
+    pending=0, payment_success=0, approved_by_clerk=0,
+    returned_by_clerk=0, site_inspected=0, reinspected=0,
+    resubmitted=0, final_inspected=0,
+    approved_by_hod=0, rejected_by_hod=0,
+    payment_pending=0, payment_received=0,
+    completed=0, total=0
+) %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 9px;
+        }
+
+        .header {
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .sub-header {
+            text-align: center;
+            font-size: 11px;
+            margin-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #000;
+        }
+
+        th, td {
+            padding: 4px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        .grand-total {
+            font-weight: bold;
+            background-color: #e6e6e6;
+        }
+
+        .footer {
+            margin-top: 10px;
+            text-align: right;
+            font-size: 9px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    {{ _("Road Application Count Report") }}
+</div>
+
+<div class="sub-header">
+    {{ _("ULB Type") }}: {{ ulb_type or "-" }} |
+    {{ _("ULB") }}: {{ ulb or "-" }} |
+    {{ _("Fiscal Year") }}: {{ fiscal_year or "-" }}
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>S.No</th>
+            <th>ULB</th>
+            <th>ULB Name</th>
+            <th>ULB Type</th>
+            <th>Division</th>
+            <th>District</th>
+            <th>Pending</th>
+            <th>Payment Success</th>
+            <th>Approved by Clerk</th>
+            <th>Returned by Clerk</th>
+            <th>Site Inspected</th>
+            <th>Reinspected</th>
+            <th>Resubmitted</th>
+            <th>Approved by HOD</th>
+            <th>Rejected by HOD</th>
+            <th>Payment Pending</th>
+            <th>Payment Received</th>
+            <th>Completed</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        {% for row in results %}
+            {% set ns.pending = ns.pending + (row.pending or 0) %}
+            {% set ns.payment_success = ns.payment_success + (row.payment_success or 0) %}
+            {% set ns.approved_by_clerk = ns.approved_by_clerk + (row.approved_by_clerk or 0) %}
+            {% set ns.returned_by_clerk = ns.returned_by_clerk + (row.returned_by_clerk or 0) %}
+            {% set ns.site_inspected = ns.site_inspected + (row.site_inspected or 0) %}
+            {% set ns.reinspected = ns.reinspected + (row.reinspected or 0) %}
+            {% set ns.resubmitted = ns.resubmitted + (row.resubmitted or 0) %}
+            {% set ns.approved_by_hod = ns.approved_by_hod + (row.approved_by_hod or 0) %}
+            {% set ns.rejected_by_hod = ns.rejected_by_hod + (row.rejected_by_hod or 0) %}
+            {% set ns.payment_pending = ns.payment_pending + (row.payment_pending or 0) %}
+            {% set ns.payment_received = ns.payment_received + (row.payment_received or 0) %}
+            {% set ns.final_inspected = ns.final_inspected + (row.final_inspected or 0) %}
+            {% set ns.completed = ns.completed + (row.completed or 0) %}
+            {% set ns.total = ns.total + (row.total or 0) %}
+        {% endfor %}
+
+        {% for row in results %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ row.ulb or '' }}</td>
+            <td>{{ row.ulb_name or '' }}</td>
+            <td>{{ row.ulb_type or '' }}</td>
+            <td>{{ row.division or '' }}</td>
+            <td>{{ row.district or '' }}</td>
+            <td>{{ row.pending or 0 }}</td>
+            <td>{{ row.payment_success or 0 }}</td>
+            <td>{{ row.approved_by_clerk or 0 }}</td>
+            <td>{{ row.returned_by_clerk or 0 }}</td>
+            <td>{{ row.site_inspected or 0 }}</td>
+            <td>{{ row.reinspected or 0 }}</td>
+            <td>{{ row.resubmitted or 0 }}</td>
+            <td>{{ row.approved_by_hod or 0 }}</td>
+            <td>{{ row.rejected_by_hod or 0 }}</td>
+            <td>{{ row.payment_pending or 0 }}</td>
+            <td>{{ row.payment_received or 0 }}</td>
+            <td>{{ row.final_inspected or 0 }}</td>
+            <td>{{ row.completed or 0 }}</td>
+            <td><b>{{ row.total or 0 }}</b></td>
+        </tr>
+        {% endfor %}
+
+        <tr class="grand-total">
+            <td colspan="6">Grand Total</td>
+            <td>{{ ns.pending }}</td>
+            <td>{{ ns.payment_success }}</td>
+            <td>{{ ns.approved_by_clerk }}</td>
+            <td>{{ ns.returned_by_clerk }}</td>
+            <td>{{ ns.site_inspected }}</td>
+            <td>{{ ns.reinspected }}</td>
+            <td>{{ ns.resubmitted }}</td>
+            <td>{{ ns.approved_by_hod }}</td>
+            <td>{{ ns.rejected_by_hod }}</td>
+            <td>{{ ns.payment_pending }}</td>
+            <td>{{ ns.payment_received }}</td>
+            <td>{{ ns.final_inspected }}</td>
+            <td>{{ ns.completed }}</td>
+            <td>{{ ns.total }}</td>
+        </tr>
+
+    </tbody>
+</table>
+
+<div class="footer">
+    {{ _("Printed by") }} {{ frappe.get_fullname(frappe.session.user) }}
+</div>
+
+</body>
+</html>

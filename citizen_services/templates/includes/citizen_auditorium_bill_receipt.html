@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Receipt</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff; 
+      padding: 20px;
+      margin: 0;
+    }
+
+    .customer-copy {
+      text-align: right;
+      font-size: 12px;
+      color: #000000; 
+      margin-bottom: 0px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-table {
+      width: 100%;
+      border: none;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    .header-table td {
+      border: none;
+      vertical-align: middle;
+      padding: 5px;
+    }
+
+    .header-left {
+        position: absolute;
+        left: 0;
+        transform: none;
+        top: -8px;
+        width: 80px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .header-left img {
+        display: block;
+        width: 80px;
+        height: auto;
+        max-height: 80px;
+        margin: 0 auto;
+    }
+
+    .header-text {
+      width: 70%;
+      text-align: center;
+      left: -2%;
+    }
+
+    .info-table, .payment-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    .info-table td {
+      padding: 6px 10px;
+      vertical-align: top;
+    }
+
+    .payment-table {
+      margin-top: 25px;
+      border: 1px solid #ddd;
+      background: #f9f9f9;
+    }
+
+    .payment-table td {
+      border: none;
+      padding: 10px;
+    }
+
+    .footer {
+      font-size: 14px;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #000000; 
+      margin-top: 10px;
+    }
+
+    .watermark-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    .watermark-wrapper::before {
+      content: "";
+      background-image: url('/files/Logo.png');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: 300px auto; 
+      opacity: 0.07; 
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="customer-copy">Customer Copy</div>
+
+<div class="watermark-wrapper">
+
+  <table class="header-table">
+    <tr>
+      <td class="header-left">
+        <img src="{{ logo_photo }}" alt="Logo" />
+      </td>
+      <td class="header-text">
+        <h4 style="font-size:16px; margin:2px 0; font-weight:bold;">
+          {% if doc.ulb_city_code %}
+          {{ frappe.get_doc("ULB", doc.ulb_city_code).ulb_name }}
+          {% endif %}
+        </h4>
+        <h4 style="font-size:14px; margin:2px 0;">
+          AUDITORIUM / PUBLIC AMUSEMENT / PUBLIC GARDEN RECEIPT
+        </h4>
+      </td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <table class="info-table">
+    <tr>
+      <td><strong>Receipt Number:</strong></td>
+      <td>{{ doc.name }}</td>
+      <td><strong>Receipt Date:</strong></td>
+      <td>{{ frappe.utils.formatdate(doc.creation, "dd.MM.yyyy") }}</td>
+    </tr>
+
+    <tr>
+      <td><strong>Application Number:</strong></td>
+      <td>{{ doc.application_id }}</td>
+      <td><strong>Application Date:</strong></td>
+      <td>{{ frappe.utils.formatdate(doc.application_datetime, "dd.MM.yyyy") }}</td>
+    </tr>
+
+    {% if doc.upi|int %}
+    <tr>
+      <td><strong>Transaction Id:</strong></td>
+      <td>{{ doc.epay_transaction_number }}</td>
+      <td><strong>Mobile Number:</strong></td>
+      <td>{{ doc.mobile_number or '-' }}</td>
+    </tr>
+    {% else %}
+    <tr>
+      <td><strong>Mobile Number:</strong></td>
+      <td>{{ doc.mobile_number or '-' }}</td>
+      <td></td>
+      <td></td>
+    </tr>
+    {% endif %}
+
+    <tr>
+      <td><strong>Applicant Address:</strong></td>
+      <td colspan="3">{{ doc.address or '-' }}</td>
+    </tr>
+
+    <tr>
+      <td><strong>Booking Date:</strong></td>
+      <td>{{ service_date }}</td>
+    </tr> 
+
+  </table>
+
+  <table class="payment-table">
+    <tr>
+      <td>
+        <strong>Amount Paid:</strong><br>
+        ₹ {{ doc.total_amount or '0.00' }}
+      </td>
+      <td>
+        <strong>Payment Mode:</strong><br>
+        {% if doc.upi|int %} UPI
+        {% elif doc.pos|int %} POS
+        {% elif doc.cash|int %} Cash
+        {% elif doc.cheque|int %} Cheque
+        {% else %} {{ doc.payment_mode or "-" }}
+        {% endif %}
+      </td>
+    </tr>
+  </table>
+
+  <div class="footer">
+    <p><strong>Total in Words:</strong> {{ frappe.utils.money_in_words(doc.total_amount) }}</p>
+    <p><strong>Received By:</strong> {{ frappe.session.user }}</p>
+    <p class="note"><b>Note:</b> This is computer generated receipt</p>
+  </div>
+
+</div>
+
+</body>
+</html>

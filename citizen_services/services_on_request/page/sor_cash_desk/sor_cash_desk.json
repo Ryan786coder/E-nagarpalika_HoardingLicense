@@ -1,0 +1,38 @@
+{
+ "content": null,
+ "creation": "2025-09-25 17:16:11.564262",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 2,
+ "modified": "2025-11-13 15:21:48.089615",
+ "modified_by": "Administrator",
+ "module": "Services On Request",
+ "name": "sor-cash-desk",
+ "owner": "Administrator",
+ "page_name": "sor-cash-desk",
+ "roles": [
+  {
+   "role": "Septic Sewerage Clerk"
+  },
+  {
+   "role": "Mobile Toilet Clerk"
+  },
+  {
+   "role": "Funeral Clerk"
+  },
+  {
+   "role": "Litter Collection Clerk"
+  },
+  {
+   "role": "Debris Collection Clerk"
+  },
+  {
+   "role": "Water Tanker Clerk"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "SOR Cash Desk"
+}

@@ -1,0 +1,415 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-01 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "marriage_registration_id",
+  "section_groom",
+  "old_groom_first_name",
+  "old_groom_middle_name",
+  "old_groom_last_name",
+  "column_groom",
+  "new_groom_first_name",
+  "new_groom_middle_name",
+  "new_groom_last_name",
+  "section_groom_father",
+  "old_groom_father_first_name",
+  "old_groom_father_middle_name",
+  "old_groom_father_last_name",
+  "column_groom_father",
+  "new_groom_father_first_name",
+  "new_groom_father_middle_name",
+  "new_groom_father_last_name",
+  "section_groom_mother",
+  "old_groom_mother_first_name",
+  "old_groom_mother_middle_name",
+  "old_groom_mother_last_name",
+  "column_groom_mother",
+  "new_groom_mother_first_name",
+  "new_groom_mother_middle_name",
+  "new_groom_mother_last_name",
+  "section_bride",
+  "old_bride_first_name",
+  "old_bride_middle_name",
+  "old_bride_last_name",
+  "column_bride",
+  "new_bride_first_name",
+  "new_bride_middle_name",
+  "new_bride_last_name",
+  "section_bride_father",
+  "old_bride_father_first_name",
+  "old_bride_father_middle_name",
+  "old_bride_father_last_name",
+  "column_bride_father",
+  "new_bride_father_first_name",
+  "new_bride_father_middle_name",
+  "new_bride_father_last_name",
+  "section_bride_mother",
+  "old_bride_mother_first_name",
+  "old_bride_mother_middle_name",
+  "old_bride_mother_last_name",
+  "column_bride_mother",
+  "new_bride_mother_first_name",
+  "new_bride_mother_middle_name",
+  "new_bride_mother_last_name",
+  "section_break_zjpe",
+  "old_bride_address",
+  "old_groom_address",
+  "column_break_jvrb",
+  "new_bride_address",
+  "new_groom_address",
+  "section_break_hxbp",
+  "bride_photo",
+  "column_break_iznx",
+  "groom_photo"
+ ],
+ "fields": [
+  {
+   "fieldname": "marriage_registration_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Marriage Registration ID",
+   "options": "Marriage Certificate Registration",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_groom",
+   "fieldtype": "Section Break",
+   "label": "Groom Details"
+  },
+  {
+   "fieldname": "old_groom_first_name",
+   "fieldtype": "Data",
+   "label": "Old Groom First Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_groom_middle_name",
+   "fieldtype": "Data",
+   "label": "Old Groom Middle Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_groom_last_name",
+   "fieldtype": "Data",
+   "label": "Old Groom Last Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_groom",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_groom_first_name",
+   "fieldtype": "Data",
+   "label": "New Groom First Name"
+  },
+  {
+   "fieldname": "new_groom_middle_name",
+   "fieldtype": "Data",
+   "label": "New Groom Middle Name"
+  },
+  {
+   "fieldname": "new_groom_last_name",
+   "fieldtype": "Data",
+   "label": "New Groom Last Name"
+  },
+  {
+   "fieldname": "section_groom_father",
+   "fieldtype": "Section Break",
+   "label": "Groom's Father"
+  },
+  {
+   "fieldname": "old_groom_father_first_name",
+   "fieldtype": "Data",
+   "label": "Old Groom Father First Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_groom_father_middle_name",
+   "fieldtype": "Data",
+   "label": "Old Groom Father Middle Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_groom_father_last_name",
+   "fieldtype": "Data",
+   "label": "Old Groom Father Last Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_groom_father",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_groom_father_first_name",
+   "fieldtype": "Data",
+   "label": "New Groom Father First Name"
+  },
+  {
+   "fieldname": "new_groom_father_middle_name",
+   "fieldtype": "Data",
+   "label": "New Groom Father Middle Name"
+  },
+  {
+   "fieldname": "new_groom_father_last_name",
+   "fieldtype": "Data",
+   "label": "New Groom Father Last Name"
+  },
+  {
+   "fieldname": "section_groom_mother",
+   "fieldtype": "Section Break",
+   "label": "Groom's Mother"
+  },
+  {
+   "fieldname": "old_groom_mother_first_name",
+   "fieldtype": "Data",
+   "label": "Old Groom Mother First Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_groom_mother_middle_name",
+   "fieldtype": "Data",
+   "label": "Old Groom Mother Middle Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_groom_mother_last_name",
+   "fieldtype": "Data",
+   "label": "Old Groom Mother Last Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_groom_mother",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_groom_mother_first_name",
+   "fieldtype": "Data",
+   "label": "New Groom Mother First Name"
+  },
+  {
+   "fieldname": "new_groom_mother_middle_name",
+   "fieldtype": "Data",
+   "label": "New Groom Mother Middle Name"
+  },
+  {
+   "fieldname": "new_groom_mother_last_name",
+   "fieldtype": "Data",
+   "label": "New Groom Mother Last Name"
+  },
+  {
+   "fieldname": "section_bride",
+   "fieldtype": "Section Break",
+   "label": "Bride Details"
+  },
+  {
+   "fieldname": "old_bride_first_name",
+   "fieldtype": "Data",
+   "label": "Old Bride First Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_bride_middle_name",
+   "fieldtype": "Data",
+   "label": "Old Bride Middle Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_bride_last_name",
+   "fieldtype": "Data",
+   "label": "Old Bride Last Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_bride",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_bride_first_name",
+   "fieldtype": "Data",
+   "label": "New Bride First Name"
+  },
+  {
+   "fieldname": "new_bride_middle_name",
+   "fieldtype": "Data",
+   "label": "New Bride Middle Name"
+  },
+  {
+   "fieldname": "new_bride_last_name",
+   "fieldtype": "Data",
+   "label": "New Bride Last Name"
+  },
+  {
+   "fieldname": "section_bride_father",
+   "fieldtype": "Section Break",
+   "label": "Bride's Father"
+  },
+  {
+   "fieldname": "old_bride_father_first_name",
+   "fieldtype": "Data",
+   "label": "Old Bride Father First Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_bride_father_middle_name",
+   "fieldtype": "Data",
+   "label": "Old Bride Father Middle Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_bride_father_last_name",
+   "fieldtype": "Data",
+   "label": "Old Bride Father Last Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_bride_father",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_bride_father_first_name",
+   "fieldtype": "Data",
+   "label": "New Bride Father First Name"
+  },
+  {
+   "fieldname": "new_bride_father_middle_name",
+   "fieldtype": "Data",
+   "label": "New Bride Father Middle Name"
+  },
+  {
+   "fieldname": "new_bride_father_last_name",
+   "fieldtype": "Data",
+   "label": "New Bride Father Last Name"
+  },
+  {
+   "fieldname": "section_bride_mother",
+   "fieldtype": "Section Break",
+   "label": "Bride's Mother"
+  },
+  {
+   "fieldname": "old_bride_mother_first_name",
+   "fieldtype": "Data",
+   "label": "Old Bride Mother First Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_bride_mother_middle_name",
+   "fieldtype": "Data",
+   "label": "Old Bride Mother Middle Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_bride_mother_last_name",
+   "fieldtype": "Data",
+   "label": "Old Bride Mother Last Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_bride_mother",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_bride_mother_first_name",
+   "fieldtype": "Data",
+   "label": "New Bride Mother First Name"
+  },
+  {
+   "fieldname": "new_bride_mother_middle_name",
+   "fieldtype": "Data",
+   "label": "New Bride Mother Middle Name"
+  },
+  {
+   "fieldname": "new_bride_mother_last_name",
+   "fieldtype": "Data",
+   "label": "New Bride Mother Last Name"
+  },
+  {
+   "fieldname": "section_break_hxbp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "bride_photo",
+   "fieldtype": "Attach",
+   "label": "Bride Photo"
+  },
+  {
+   "fieldname": "column_break_iznx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_photo",
+   "fieldtype": "Attach",
+   "label": "Groom Photo"
+  },
+  {
+   "fieldname": "section_break_zjpe",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "old_bride_address",
+   "fieldtype": "Small Text",
+   "label": "Old Bride Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_groom_address",
+   "fieldtype": "Small Text",
+   "label": "Old Groom Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jvrb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_bride_address",
+   "fieldtype": "Small Text",
+   "label": "New Bride Address"
+  },
+  {
+   "fieldname": "new_groom_address",
+   "fieldtype": "Small Text",
+   "label": "New Groom Address"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_virtual": 1,
+ "links": [],
+ "modified": "2026-01-19 16:39:40.000540",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage Certificate Update",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Registrar",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

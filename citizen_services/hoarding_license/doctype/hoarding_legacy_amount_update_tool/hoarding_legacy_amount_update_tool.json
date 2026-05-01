@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HA-.YY.-.######.",
+ "creation": "2025-12-06 21:33:16.041606",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "category",
+  "column_break_qogt",
+  "section_break_nltl",
+  "column_break_pynn",
+  "column_break_mzll",
+  "column_break_zdym",
+  "column_break_iggr",
+  "generate"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_qogt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "Hoarding Company\nHoarding License Registration",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_nltl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_pynn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mzll",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_zdym",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_iggr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "generate",
+   "fieldtype": "Button",
+   "label": "Generate"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-11 16:32:32.209516",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding Legacy Amount Update Tool",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

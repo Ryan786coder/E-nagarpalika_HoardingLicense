@@ -1,0 +1,243 @@
+{% set ulb_name = frappe.db.get_value('ULB', transactions[0].ulb_city_code, 'ulb_name') %}
+<html>
+<head>
+    <style>
+        body {
+            font-family: 
+            "Noto Sans Devanagari",
+            "Mangal",
+            "Kalimati",
+            "Lohit-Devanagari",
+            Arial,
+            sans-serif;
+            font-size: 13px;
+        }
+
+
+        #header {
+            background: #D8BFD8;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .table th, .table td {
+            border: 1px solid #000;
+            text-align: center;
+            padding: 6px;
+            font-size: 12px;
+        }
+
+        .table th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+
+        .highlight {
+            background-color: #FFB400;
+            padding: 5px;
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 12px;
+        }
+
+        .summary-table th, 
+        .summary-table td {
+            border: 1px solid #ddd;
+            padding: 5px;
+            text-align: right;
+        }
+
+        .summary-table th {
+            background-color: #e8d7f3;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        .print-footer {
+            text-align: right;
+            font-size: 11px;
+            margin-top: 10px;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 16px;
+            background-color: #FFB400;
+        }
+    </style>
+</head>
+<body>
+    {% for mode, txns in transactions_by_mode.items() %}
+    <div class="print-format">
+        <p id="header">{{ ulb_name or '' }} {{ mode }} {{ _('Collection Report') }}</p>
+        
+        <div style="margin-bottom:15px;">
+            <div class=" " style="display:inline-block; min-width:150px;">
+                <p><b>{{_('Collection Date :- ')}}</b></p>
+            </div>
+            <div style="display:inline-block; margin-left:10px;">
+                <p>{{ frappe.utils.formatdate(from_date, "dd-MM-yyyy") }} {{ _('to') }} {{ frappe.utils.formatdate(to_date, "dd-MM-yyyy") }}</p>
+            </div>
+        </div>
+
+        <!-- Cash mode table -->
+        {% if mode == 'Cash' %}
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>{{_('S.No')}}</th>
+                    <th>{{_('Applicant Name')}}</th>
+                    <th>{{_('Transaction ID')}}</th>
+                    <th>{{_('Transaction Datetime')}}</th>
+                    <th>{{_('Application No.')}}</th>
+                    <th>{{_('Mobile No.')}}</th>
+                    <th>{{_('Amount')}}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for txn in txns %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ txn.applicant_name or '' }}</td>
+                    <td>{{ txn.transaction_id or '' }}</td>
+                    <td>{{ txn.transaction_date or '' }}</td>
+                    <td>{{ txn.application_no or '' }}</td>
+                    <td>{{ txn.mobile or '' }}</td>
+                    <td>{{ "%.2f"|format(txn.amount) }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+
+        <!-- Cheque mode table -->
+        {% if mode == 'Cheque' %}
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>{{_('S.No')}}</th>
+                    <th>{{_('Application No.')}}</th>
+                    <th>{{_('Transaction Datetime')}}</th>
+                    <th>{{_('Cheque Number')}}</th>
+                    <th>{{_('Cheque Drawer Name')}}</th>
+                    <th>{{_('Cheque Bank Name')}}</th>
+                    <th>{{_('Mobile No.')}}</th>
+                    <th>{{_('Amount')}}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for txn in txns %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ txn.application_no or '' }}</td>
+                    <td>{{ txn.transaction_date or '' }}</td>
+                    <td>{{ txn.cheque_number or '' }}</td>
+                    <td>{{ txn.cheque_drawer_name or '' }}</td>
+                    <td>{{ txn.cheque_bank_name or '' }}</td>
+                    <td>{{ txn.mobile or '' }}</td>
+                    <td>{{ "%.2f"|format(txn.amount) }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+
+        <!-- POS mode table -->
+        {% if mode == 'POS' %}
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>{{_('S.No')}}</th>
+                    <th>{{_('Application No.')}}</th>
+                    <th>{{_('Transaction Datetime')}}</th>
+                    <th>{{_('POS Reference Number')}}</th>
+                    <th>{{_('EDC Bank Name')}}</th>
+                    <th>{{_('Card Last Four Digits')}}</th>
+                    <th>{{_('Applicant Name')}}</th>
+                    <th>{{_('Mobile No.')}}</th>
+                    <th>{{_('Amount')}}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for txn in txns %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ txn.application_no or '' }}</td>
+                    <td>{{ txn.transaction_date or '' }}</td>
+                    <td>{{ txn.pos_reference_number or '' }}</td>
+                    <td>{{ txn.edc_bank_name or '' }}</td>
+                    <td>{{ txn.card_last_four_digits or '' }}</td>
+                    <td>{{ txn.applicant_name or '' }}</td>
+                    <td>{{ txn.mobile or '' }}</td>
+                    <td>{{ "%.2f"|format(txn.amount) }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+
+        <!-- UPI mode table -->
+        {% if mode == 'UPI' %}
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>{{ _('S.No.') }}</th>
+                    <th>{{ _('Application No.') }}</th>
+                    <th>{{ _('Transaction Date') }}</th>
+                    <th>{{ _('Epay Transaction Number') }}</th>
+                    <th>{{ _('Epay Bank Name') }}</th>
+                    <th>{{ _('ENP Payment Gateway') }}</th>
+                    <th>{{ _('Epay Mobile Number') }}</th>
+                    <th>{{ _('Amount') }}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for txn in txns %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ txn.application_no or '' }}</td>
+                    <td>{{ txn.transaction_date or '' }}</td>
+                    <td>{{ txn.epay_transaction_number or '' }}</td>
+                    <td>{{ txn.epay_bank_name or '' }}</td>
+                    <td>{{ txn.enp_payment_gateway or '' }}</td>
+                    <td>{{ txn.epay_mobile_number or '' }}</td>
+                    <td>{{ "%.2f"|format(txn.amount) }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% endif %}
+
+
+        <!-- Total -->
+        <p class="section-title">
+            {{ _('Total Collection:') }} 
+            <b>₹{{ "{:0.2f}".format(txns | sum(attribute="amount")) }}</b>
+        </p>
+
+        <div class="print-footer">
+            {{ _('Printed by') }} {{ frappe.get_fullname(frappe.session.user) }}
+        </div>
+    </div>
+
+    {% if not loop.last %}
+        <div style="page-break-after: always;"></div>
+    {% endif %}
+{% endfor %}
+
+
+</body>
+</html>

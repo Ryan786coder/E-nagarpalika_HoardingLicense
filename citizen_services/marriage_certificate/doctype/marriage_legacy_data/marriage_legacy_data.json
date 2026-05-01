@@ -1,0 +1,622 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-24 17:56:47.589308",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mandt",
+  "zzlanguage",
+  "reg_guid",
+  "appdate",
+  "date_marrige",
+  "ulb_city_code",
+  "column_break_1",
+  "typemarriage",
+  "gender",
+  "wardinfo",
+  "groomfullname",
+  "groomagemartm",
+  "column_break_2",
+  "gudid",
+  "groommotherfullname",
+  "groomfatherfullname",
+  "bridefullname",
+  "brideagemartm",
+  "column_break_3",
+  "budid",
+  "dateapp",
+  "dateregid",
+  "cert_publish",
+  "idproof",
+  "tab_break_1",
+  "idnum",
+  "regnovenu",
+  "citymar",
+  "zonename",
+  "city",
+  "column_break_4",
+  "municipal",
+  "appname1",
+  "relation_app",
+  "ageapp",
+  "emailapp",
+  "column_break_5",
+  "mobile_app",
+  "dri_lic_app",
+  "uid_app",
+  "pancard_app",
+  "pass_no_app",
+  "column_break_6",
+  "votid_app",
+  "bcbride",
+  "bcgroom",
+  "wcard",
+  "gpidp",
+  "tab_break_2",
+  "bpidp",
+  "olofbg",
+  "priest",
+  "oldregno",
+  "mailid",
+  "column_break_7",
+  "uname",
+  "sydate",
+  "uzeit",
+  "awtitle",
+  "awfullname",
+  "column_break_8",
+  "aw_addrnum",
+  "awoccupati",
+  "awo_addrnu",
+  "arelat",
+  "bwtitle",
+  "column_break_9",
+  "bwfullname",
+  "fees",
+  "groom_photo_id",
+  "bride_photo_id",
+  "marri_photo_id",
+  "tab_break_3",
+  "marri1_photo_id",
+  "marri2_photo_id",
+  "bwt_photo_id",
+  "cwt_photo_id",
+  "zz_groom_pan_no",
+  "column_break_10",
+  "zz_bride_pan_no",
+  "zz_groom_dl_no",
+  "zz_groom_passpor",
+  "zz_groom_mob",
+  "zz_groom_mail",
+  "column_break_11",
+  "zz_desc_person",
+  "zz_rel_document",
+  "zstatistical",
+  "zstadate",
+  "zgroombirthplace",
+  "column_break_12",
+  "zbridebirthplace",
+  "ulb_addr",
+  "groom_f_mob",
+  "groom_m_mob",
+  "bride_f_mob",
+  "bride_m_mob",
+  "column_break_13",
+  "groom_ward",
+  "bride_ward"
+ ],
+ "fields": [
+  {
+   "fieldname": "mandt",
+   "fieldtype": "Data",
+   "label": "mandt"
+  },
+  {
+   "fieldname": "zzlanguage",
+   "fieldtype": "Data",
+   "label": "zzlanguage"
+  },
+  {
+   "fieldname": "reg_guid",
+   "fieldtype": "Data",
+   "label": "reg_guid"
+  },
+  {
+   "fieldname": "appdate",
+   "fieldtype": "Date",
+   "label": "appdate"
+  },
+  {
+   "fieldname": "date_marrige",
+   "fieldtype": "Date",
+   "label": "date_marrige"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "typemarriage",
+   "fieldtype": "Data",
+   "label": "typemarriage"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Data",
+   "label": "gender"
+  },
+  {
+   "fieldname": "wardinfo",
+   "fieldtype": "Data",
+   "label": "wardinfo"
+  },
+  {
+   "fieldname": "groomfullname",
+   "fieldtype": "Data",
+   "label": "groomfullname"
+  },
+  {
+   "fieldname": "groomagemartm",
+   "fieldtype": "Data",
+   "label": "groomagemartm"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gudid",
+   "fieldtype": "Data",
+   "label": "gudid"
+  },
+  {
+   "fieldname": "groommotherfullname",
+   "fieldtype": "Data",
+   "label": "groommotherfullname"
+  },
+  {
+   "fieldname": "groomfatherfullname",
+   "fieldtype": "Data",
+   "label": "groomfatherfullname"
+  },
+  {
+   "fieldname": "bridefullname",
+   "fieldtype": "Data",
+   "label": "bridefullname"
+  },
+  {
+   "fieldname": "brideagemartm",
+   "fieldtype": "Data",
+   "label": "brideagemartm"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "budid",
+   "fieldtype": "Data",
+   "label": "budid"
+  },
+  {
+   "fieldname": "dateapp",
+   "fieldtype": "Date",
+   "label": "dateapp"
+  },
+  {
+   "fieldname": "dateregid",
+   "fieldtype": "Date",
+   "label": "dateregid"
+  },
+  {
+   "fieldname": "cert_publish",
+   "fieldtype": "Date",
+   "label": "cert_publish"
+  },
+  {
+   "fieldname": "idproof",
+   "fieldtype": "Data",
+   "label": "idproof"
+  },
+  {
+   "fieldname": "tab_break_1",
+   "fieldtype": "Tab Break",
+   "label": "Page 2"
+  },
+  {
+   "fieldname": "idnum",
+   "fieldtype": "Data",
+   "label": "idnum"
+  },
+  {
+   "fieldname": "regnovenu",
+   "fieldtype": "Data",
+   "label": "regnovenu"
+  },
+  {
+   "fieldname": "citymar",
+   "fieldtype": "Data",
+   "label": "citymar"
+  },
+  {
+   "fieldname": "zonename",
+   "fieldtype": "Data",
+   "label": "zonename"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "city"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "municipal",
+   "fieldtype": "Data",
+   "label": "municipal"
+  },
+  {
+   "fieldname": "appname1",
+   "fieldtype": "Data",
+   "label": "appname1"
+  },
+  {
+   "fieldname": "relation_app",
+   "fieldtype": "Data",
+   "label": "relation_app"
+  },
+  {
+   "fieldname": "ageapp",
+   "fieldtype": "Data",
+   "label": "ageapp"
+  },
+  {
+   "fieldname": "emailapp",
+   "fieldtype": "Data",
+   "label": "emailapp"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_app",
+   "fieldtype": "Data",
+   "label": "mobile_app"
+  },
+  {
+   "fieldname": "dri_lic_app",
+   "fieldtype": "Data",
+   "label": "dri_lic_app"
+  },
+  {
+   "fieldname": "uid_app",
+   "fieldtype": "Data",
+   "label": "uid_app"
+  },
+  {
+   "fieldname": "pancard_app",
+   "fieldtype": "Data",
+   "label": "pancard_app"
+  },
+  {
+   "fieldname": "pass_no_app",
+   "fieldtype": "Data",
+   "label": "pass_no_app"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "votid_app",
+   "fieldtype": "Data",
+   "label": "votid_app"
+  },
+  {
+   "fieldname": "bcbride",
+   "fieldtype": "Attach",
+   "label": "bcbride"
+  },
+  {
+   "fieldname": "bcgroom",
+   "fieldtype": "Attach",
+   "label": "bcgroom"
+  },
+  {
+   "fieldname": "wcard",
+   "fieldtype": "Attach",
+   "label": "wcard"
+  },
+  {
+   "fieldname": "gpidp",
+   "fieldtype": "Attach",
+   "label": "gpidp"
+  },
+  {
+   "fieldname": "tab_break_2",
+   "fieldtype": "Tab Break",
+   "label": "Page 3"
+  },
+  {
+   "fieldname": "bpidp",
+   "fieldtype": "Attach",
+   "label": "bpidp"
+  },
+  {
+   "fieldname": "olofbg",
+   "fieldtype": "Attach",
+   "label": "olofbg"
+  },
+  {
+   "fieldname": "priest",
+   "fieldtype": "Attach",
+   "label": "priest"
+  },
+  {
+   "fieldname": "oldregno",
+   "fieldtype": "Data",
+   "label": "oldregno"
+  },
+  {
+   "fieldname": "mailid",
+   "fieldtype": "Data",
+   "label": "mailid"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "uname",
+   "fieldtype": "Data",
+   "label": "uname"
+  },
+  {
+   "fieldname": "sydate",
+   "fieldtype": "Date",
+   "label": "sydate"
+  },
+  {
+   "fieldname": "uzeit",
+   "fieldtype": "Data",
+   "label": "uzeit"
+  },
+  {
+   "fieldname": "awtitle",
+   "fieldtype": "Data",
+   "label": "awtitle"
+  },
+  {
+   "fieldname": "awfullname",
+   "fieldtype": "Data",
+   "label": "awfullname"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "aw_addrnum",
+   "fieldtype": "Data",
+   "label": "aw_addrnum"
+  },
+  {
+   "fieldname": "awoccupati",
+   "fieldtype": "Data",
+   "label": "awoccupati"
+  },
+  {
+   "fieldname": "awo_addrnu",
+   "fieldtype": "Data",
+   "label": "awo_addrnu"
+  },
+  {
+   "fieldname": "arelat",
+   "fieldtype": "Data",
+   "label": "arelat"
+  },
+  {
+   "fieldname": "bwtitle",
+   "fieldtype": "Data",
+   "label": "bwtitle"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bwfullname",
+   "fieldtype": "Data",
+   "label": "bwfullname"
+  },
+  {
+   "fieldname": "fees",
+   "fieldtype": "Currency",
+   "label": "fees"
+  },
+  {
+   "fieldname": "groom_photo_id",
+   "fieldtype": "Data",
+   "label": "groom_photo_id"
+  },
+  {
+   "fieldname": "bride_photo_id",
+   "fieldtype": "Data",
+   "label": "bride_photo_id"
+  },
+  {
+   "fieldname": "marri_photo_id",
+   "fieldtype": "Data",
+   "label": "marri_photo_id"
+  },
+  {
+   "fieldname": "tab_break_3",
+   "fieldtype": "Tab Break",
+   "label": "Page 4"
+  },
+  {
+   "fieldname": "marri1_photo_id",
+   "fieldtype": "Data",
+   "label": "marri1_photo_id"
+  },
+  {
+   "fieldname": "marri2_photo_id",
+   "fieldtype": "Data",
+   "label": "marri2_photo_id"
+  },
+  {
+   "fieldname": "bwt_photo_id",
+   "fieldtype": "Data",
+   "label": "bwt_photo_id"
+  },
+  {
+   "fieldname": "cwt_photo_id",
+   "fieldtype": "Data",
+   "label": "cwt_photo_id"
+  },
+  {
+   "fieldname": "zz_groom_pan_no",
+   "fieldtype": "Data",
+   "label": "zz_groom_pan_no"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zz_bride_pan_no",
+   "fieldtype": "Data",
+   "label": "zz_bride_pan_no"
+  },
+  {
+   "fieldname": "zz_groom_dl_no",
+   "fieldtype": "Data",
+   "label": "zz_groom_dl_no"
+  },
+  {
+   "fieldname": "zz_groom_passpor",
+   "fieldtype": "Data",
+   "label": "zz_groom_passpor"
+  },
+  {
+   "fieldname": "zz_groom_mob",
+   "fieldtype": "Data",
+   "label": "zz_groom_mob"
+  },
+  {
+   "fieldname": "zz_groom_mail",
+   "fieldtype": "Data",
+   "label": "zz_groom_mail"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zz_desc_person",
+   "fieldtype": "Data",
+   "label": "zz_desc_person"
+  },
+  {
+   "fieldname": "zz_rel_document",
+   "fieldtype": "Data",
+   "label": "zz_rel_document"
+  },
+  {
+   "fieldname": "zstatistical",
+   "fieldtype": "Data",
+   "label": "zstatistical"
+  },
+  {
+   "fieldname": "zstadate",
+   "fieldtype": "Date",
+   "label": "zstadate"
+  },
+  {
+   "fieldname": "zgroombirthplace",
+   "fieldtype": "Data",
+   "label": "zgroombirthplace"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zbridebirthplace",
+   "fieldtype": "Data",
+   "label": "zbridebirthplace"
+  },
+  {
+   "fieldname": "ulb_addr",
+   "fieldtype": "Data",
+   "label": "ulb_addr"
+  },
+  {
+   "fieldname": "groom_f_mob",
+   "fieldtype": "Data",
+   "label": "groom_f_mob"
+  },
+  {
+   "fieldname": "groom_m_mob",
+   "fieldtype": "Data",
+   "label": "groom_m_mob"
+  },
+  {
+   "fieldname": "bride_f_mob",
+   "fieldtype": "Data",
+   "label": "bride_f_mob"
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_m_mob",
+   "fieldtype": "Data",
+   "label": "bride_m_mob"
+  },
+  {
+   "fieldname": "groom_ward",
+   "fieldtype": "Data",
+   "label": "groom_ward"
+  },
+  {
+   "fieldname": "bride_ward",
+   "fieldtype": "Data",
+   "label": "bride_ward"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Data",
+   "label": "ULB/City"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-25 14:36:49.053579",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage Legacy Data",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,516 @@
+{
+ "actions": [],
+ "autoname": "MCCR.##########",
+ "creation": "2025-09-30 18:37:36.885242",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_details_section",
+  "application_id",
+  "sub_service",
+  "production_house_name",
+  "applicant_first_name",
+  "column_break_imhd",
+  "ulb_city_code",
+  "project_name",
+  "production_registration_no",
+  "applicant_last_name",
+  "column_break_ebfy",
+  "application_date",
+  "director_name",
+  "office_address",
+  "applicant_email_address",
+  "column_break_avlp",
+  "user_id",
+  "project_type",
+  "poc_mobile_no",
+  "section_break_rwmh",
+  "column_break_pxpa",
+  "remarks",
+  "payment_details_section",
+  "permission_charges",
+  "column_break_czdo",
+  "other_charges",
+  "column_break_qjst",
+  "total_amount",
+  "column_break_htki",
+  "section_break_wwjl",
+  "cash",
+  "column_break_zhuz",
+  "cheque",
+  "column_break_eqjc",
+  "pos",
+  "column_break_jjki",
+  "upi",
+  "section_break_tflm",
+  "cheque_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "enp_payment_gateway",
+  "column_break_zmgo",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "epay_mobile_number",
+  "column_break_qdzk",
+  "cheque_drawer_name",
+  "bank_card_name",
+  "epay_bank_date",
+  "column_break_qxaa",
+  "cheque_bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "section_break_wcve",
+  "column_break_mujq",
+  "column_break_mnxr",
+  "column_break_qyrv",
+  "confirm",
+  "column_break_ybtq",
+  "column_break_fccu",
+  "payment_transaction_details_section",
+  "payment_status",
+  "column_break_dvty",
+  "mode_of_collection",
+  "check_approval_tab",
+  "is_check_approved",
+  "column_break_bccz",
+  "approval_date",
+  "column_break_jfah",
+  "remarks_for_approvalrejection"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_details_section",
+   "fieldtype": "Section Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "column_break_imhd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "label": "City",
+   "options": "ULB",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_ebfy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_avlp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Data",
+   "label": "User Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_rwmh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_pxpa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Details"
+  },
+  {
+   "fieldname": "column_break_czdo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qjst",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_htki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_wwjl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "column_break_zhuz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "fieldname": "column_break_eqjc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "label": "POS"
+  },
+  {
+   "fieldname": "column_break_jjki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "upi",
+   "fieldtype": "Check",
+   "label": "UPI"
+  },
+  {
+   "fieldname": "section_break_tflm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_date",
+   "fieldtype": "Date",
+   "label": "Cheque Date"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number",
+   "search_index": 1,
+   "translatable": 1
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Link",
+   "label": "ENP Payment Gateway",
+   "mandatory_depends_on": "upi",
+   "options": "ENP Payment Gateway"
+  },
+  {
+   "fieldname": "column_break_zmgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number",
+   "mandatory_depends_on": "upi"
+  },
+  {
+   "fieldname": "column_break_qdzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_drawer_name",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer Name"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date"
+  },
+  {
+   "fieldname": "column_break_qxaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "cheque",
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name"
+  },
+  {
+   "depends_on": "pos",
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits"
+  },
+  {
+   "depends_on": "upi",
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name"
+  },
+  {
+   "fieldname": "section_break_wcve",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_mujq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mnxr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qyrv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:(doc.__islocal)",
+   "fieldname": "confirm",
+   "fieldtype": "Button",
+   "label": "Confirm"
+  },
+  {
+   "fieldname": "column_break_ybtq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fccu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:!(doc.__islocal)",
+   "fieldname": "payment_transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Transaction Details"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "Pending\nCompleted\nFailed\nRejected"
+  },
+  {
+   "fieldname": "column_break_dvty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "set_only_once": 1
+  },
+  {
+   "depends_on": "eval:doc.cheque",
+   "fieldname": "check_approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Cheque Approval"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_check_approved",
+   "fieldtype": "Check",
+   "label": "Is Check Approved"
+  },
+  {
+   "fieldname": "column_break_bccz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jfah",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks_for_approvalrejection",
+   "fieldtype": "Data",
+   "label": "Remarks for Approval/Rejection",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_date",
+   "fieldtype": "Date",
+   "label": "Application Date",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "sub_service",
+   "fieldtype": "Data",
+   "label": "Service",
+   "read_only": 1
+  },
+  {
+   "fieldname": "production_house_name",
+   "fieldtype": "Data",
+   "label": "Production House",
+   "read_only": 1
+  },
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "production_registration_no",
+   "fieldtype": "Data",
+   "label": "Production Registration No.",
+   "read_only": 1
+  },
+  {
+   "fieldname": "director_name",
+   "fieldtype": "Data",
+   "label": "Director Name",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "office_address",
+   "fieldtype": "Data",
+   "label": "Office Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "project_type",
+   "fieldtype": "Data",
+   "label": "Project Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "poc_mobile_no",
+   "fieldtype": "Data",
+   "label": "Point of Contact No.",
+   "read_only": 1
+  },
+  {
+   "fieldname": "applicant_first_name",
+   "fieldtype": "Data",
+   "label": "Applicant First Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "applicant_last_name",
+   "fieldtype": "Data",
+   "label": "Applicant Last Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "applicant_email_address",
+   "fieldtype": "Data",
+   "label": "Applicant Email ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Movie ID",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "permission_charges",
+   "fieldtype": "Currency",
+   "label": "Permission Charges",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "other_charges",
+   "fieldtype": "Currency",
+   "label": "Other Charges",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Charges",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-16 15:58:13.327393",
+ "modified_by": "Administrator",
+ "module": "Movie Shooting",
+ "name": "Movie Shooting Cash Desk",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Movie Shooting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Movie Shooting Clerk",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

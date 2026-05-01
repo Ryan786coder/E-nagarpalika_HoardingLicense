@@ -1,0 +1,319 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "WTS.-.YY.-.##########",
+ "creation": "2025-09-09 15:53:18.048290",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_date_time",
+  "column_break_tuib",
+  "column_break_ldmu",
+  "column_break_uzlz",
+  "location_of_service_required_section",
+  "ulb_city_code",
+  "column_break_lkzq",
+  "column_break_ipij",
+  "service_details_section",
+  "service",
+  "total_service_charge",
+  "column_break_gufa",
+  "type_of_service",
+  "column_break_bwoq",
+  "service_required_date",
+  "column_break_csnw",
+  "service_reason",
+  "applicant_details_section",
+  "first_name",
+  "column_break_waze",
+  "middle_name",
+  "column_break_qine",
+  "last_name",
+  "contact_details_section",
+  "mobile_number",
+  "column_break_pzgz",
+  "alternate_number",
+  "column_break_avos",
+  "email_address",
+  "address_section",
+  "address",
+  "landmark",
+  "column_break_siwv",
+  "ward",
+  "remark",
+  "column_break_vvia",
+  "pin_code",
+  "complete_remark",
+  "column_break_gojy",
+  "zone"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_date_time",
+   "fieldtype": "Data",
+   "label": "Request Date & Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_tuib",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ldmu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_uzlz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "location_of_service_required_section",
+   "fieldtype": "Section Break",
+   "label": "Location of Service Required"
+  },
+  {
+   "fieldname": "column_break_lkzq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ipij",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB/City",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "service_details_section",
+   "fieldtype": "Section Break",
+   "label": "Service Details"
+  },
+  {
+   "default": "Request for Water Tanker",
+   "fieldname": "service",
+   "fieldtype": "Data",
+   "label": "Service",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gufa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bwoq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_required_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Service Required Date",
+   "reqd": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "column_break_csnw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_reason",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service Reason",
+   "reqd": 1
+  },
+  {
+   "fieldname": "applicant_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_waze",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_qine",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_pzgz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alternate_number",
+   "fieldtype": "Data",
+   "label": "Alternate Number ",
+   "length": 10
+  },
+  {
+   "fieldname": "column_break_avos",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "fieldname": "address_section",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Zone",
+   "options": "Zone",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_siwv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Data",
+   "label": "Pin Code ",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_vvia",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "column_break_gojy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "search_index": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_service_charge",
+   "fieldtype": "Currency",
+   "label": "Total Service Charges",
+   "read_only_depends_on": "eval:doc.total_service_charge"
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Sub Service",
+   "options": "Types of Services",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "complete_remark",
+   "fieldtype": "Data",
+   "label": "Completion Remark",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-30 16:04:18.415030",
+ "modified_by": "Administrator",
+ "module": "Water Tanker",
+ "name": "Request for Water Tanker Supply",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Tanker Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Water Tanker HOD",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,187 @@
+{
+ "actions": [],
+ "creation": "2025-10-12 17:26:16.946893",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9fba",
+  "ulb_city_code",
+  "application_id",
+  "approval_issue_date",
+  "column_break_biiz",
+  "tree_cutting_charges",
+  "tree_trimming_charges",
+  "tree_transplant_charges",
+  "tree_transplant",
+  "compensatory_afforestation_charges",
+  "other_charges",
+  "total_amount",
+  "attachments_section",
+  "demand_atachments",
+  "section_break_ojiw",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9fba",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB/City",
+   "options": "ULB"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Application ID",
+   "options": "Tree Cutting Application",
+   "set_only_once": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "approval_issue_date",
+   "fieldtype": "Date",
+   "label": "Approval Issue Date"
+  },
+  {
+   "fieldname": "column_break_biiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "tree_cutting_charges",
+   "fieldtype": "Currency",
+   "label": "Tree Cutting Charges"
+  },
+  {
+   "fieldname": "tree_trimming_charges",
+   "fieldtype": "Currency",
+   "label": "Tree Trimming Charges"
+  },
+  {
+   "fieldname": "tree_transplant_charges",
+   "fieldtype": "Currency",
+   "label": "Tree Transit Charges"
+  },
+  {
+   "fieldname": "compensatory_afforestation_charges",
+   "fieldtype": "Currency",
+   "label": "Compensatory Afforestation Charges"
+  },
+  {
+   "fieldname": "demand_atachments",
+   "fieldtype": "Table",
+   "label": "Demand Attachments",
+   "options": "Tree Cutting Document Template"
+  },
+  {
+   "fieldname": "section_break_ojiw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Charges"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Currency",
+   "label": "Other Charges"
+  },
+  {
+   "fieldname": "tree_transplant",
+   "fieldtype": "Currency",
+   "label": "Tree Transplant Charges"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-04 16:56:23.267065",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting Demand",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Inspector",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting ER",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "read_only": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

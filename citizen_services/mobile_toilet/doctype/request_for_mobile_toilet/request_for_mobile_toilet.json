@@ -1,0 +1,328 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "MT-.YY.-.##########.",
+ "creation": "2025-08-01 15:11:19.699499",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_datetime",
+  "column_break_vhov",
+  "column_break_lmwb",
+  "column_break_zpho",
+  "application_information_section",
+  "ulb_city_code",
+  "column_break_gmyd",
+  "column_break_pqbi",
+  "details_of_services_required_section",
+  "service",
+  "total_service_charge",
+  "column_break_chxk",
+  "type_of_service",
+  "day",
+  "column_break_maxi",
+  "service_required_date",
+  "service_required_to_date",
+  "column_break_gllu",
+  "no_of_mobile_toilet_required",
+  "mobile_toilet_required",
+  "applicant_details_section",
+  "first_name",
+  "column_break_upyt",
+  "middle_name",
+  "column_break_iuss",
+  "last_name",
+  "contact_details_section",
+  "mobile_number",
+  "column_break_rgcx",
+  "alternate_number",
+  "column_break_uyxa",
+  "email_address",
+  "address_where_service_is_required_section",
+  "address",
+  "landmark",
+  "column_break_lqlt",
+  "ward_no",
+  "remark",
+  "column_break_rvyk",
+  "pin_code",
+  "complete_remark"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_datetime",
+   "fieldtype": "Data",
+   "label": "Request Date & Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_information_section",
+   "fieldtype": "Section Break",
+   "label": "Application Information"
+  },
+  {
+   "fieldname": "column_break_gmyd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "details_of_services_required_section",
+   "fieldtype": "Section Break",
+   "label": "Details of Services Required"
+  },
+  {
+   "default": "Request for Mobile Toilet",
+   "fieldname": "service",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Service",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_chxk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gllu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "no_of_mobile_toilet_required",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "No. of Mobile Toilet Required",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\nN/A\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "applicant_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant Details"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_upyt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_iuss",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rgcx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alternate_number",
+   "fieldtype": "Data",
+   "label": "Alternate Number",
+   "length": 10
+  },
+  {
+   "fieldname": "column_break_uyxa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address",
+   "options": "Email"
+  },
+  {
+   "fieldname": "address_where_service_is_required_section",
+   "fieldtype": "Section Break",
+   "label": "Address where service is required"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "column_break_lqlt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward_no",
+   "fieldtype": "Link",
+   "label": "Ward No",
+   "options": "Ward",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_rvyk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pin_code",
+   "fieldtype": "Data",
+   "label": "PIN Code",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_maxi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_required_to_date",
+   "fieldtype": "Date",
+   "label": "Service Required To Date",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.no_of_mobile_toilet_required == \"Other\";",
+   "fieldname": "mobile_toilet_required",
+   "fieldtype": "Data",
+   "label": "Mobile Toilet Required"
+  },
+  {
+   "fieldname": "column_break_pqbi",
+   "fieldtype": "Column Break",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_vhov",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_lmwb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_zpho",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select City/ULB",
+   "options": "ULB",
+   "placeholder": "Select",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "complete_remark",
+   "fieldtype": "Data",
+   "label": "Completion Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_service_charge",
+   "fieldtype": "Currency",
+   "label": "Total Service Charges",
+   "read_only_depends_on": "eval:doc.total_service_charge"
+  },
+  {
+   "fieldname": "service_required_date",
+   "fieldtype": "Date",
+   "label": "Service Required From Date",
+   "placeholder": "Select",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "day",
+   "fieldtype": "Int",
+   "label": "Days"
+  },
+  {
+   "fieldname": "type_of_service",
+   "fieldtype": "Link",
+   "label": "Type of Service",
+   "options": "Types of Services"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-20 13:24:58.805189",
+ "modified_by": "Administrator",
+ "module": "Mobile Toilet",
+ "name": "Request For Mobile Toilet",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Mobile Toilet Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Mobile Toilet HOD",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

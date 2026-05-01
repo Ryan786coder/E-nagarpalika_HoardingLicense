@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-17 12:05:09.584540",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "category",
+  "column_break_qhcq",
+  "section_break_xefl",
+  "column_break_vilg",
+  "column_break_ufwr",
+  "column_break_bcbk",
+  "column_break_jayz",
+  "generate"
+ ],
+ "fields": [
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Category",
+   "options": "Hoarding Company\nHoarding License Registration",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qhcq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_xefl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_vilg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ufwr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bcbk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_jayz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "generate",
+   "fieldtype": "Button",
+   "label": "Generate"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-17 12:06:46.527549",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding Legacy Certificate Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

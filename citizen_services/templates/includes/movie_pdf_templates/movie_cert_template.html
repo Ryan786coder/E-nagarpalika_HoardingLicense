@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 13px;
+            margin: 20px;
+            background-color: white;
+            color: #333;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+
+        th {
+            background-color: #eee;
+        }
+
+        img {
+            max-width: 100px;
+            height: auto;
+            border-radius: 4px;
+        }
+
+        @media print {
+            img {
+                max-width: 100px;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h2>Movie Shooting Permission Report</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ULB</th>
+            <th>Application No.</th>
+            <th>Applicant Name</th>
+            <th>Application Date</th>
+            <th>Project Name</th>
+            <th>Production Name</th>
+            <th>Sub Service</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for app in applications %}
+        <tr>
+            <td>{{ app.ulb_city_code }}</td>
+            <td>{{ app.name }}</td>
+            <td>
+                {% if app.applicant_first_name or app.applicant_middle_name or app.applicant_last_name %}
+                    {{ app.applicant_first_name or '' }}
+                    {{ app.applicant_middle_name or '' }}
+                    {{ app.applicant_last_name or '' }}
+                {% endif %}
+            </td>
+            <td>
+                {{ frappe.format_date(app.creation, "MM-dd-yyyy") }}
+            </td>           
+            <td>{{ app.project_name or '' }}</td>
+            <td>{{ app.production_house_name or '' }}</td>
+            <td>{{ app.sub_service }}</td>
+            <td>{{ app.workflow_state }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+</body>
+</html>

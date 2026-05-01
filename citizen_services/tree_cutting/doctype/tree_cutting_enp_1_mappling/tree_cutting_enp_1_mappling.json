@@ -1,0 +1,644 @@
+{
+ "actions": [],
+ "creation": "2025-11-14 11:37:33.255717",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mandt",
+  "zzyear",
+  "zz_services",
+  "zz_service_on",
+  "zz_address2",
+  "zservice_req_date",
+  "zpayment",
+  "zage",
+  "zreceipt_bank",
+  "zz_plantation_ar",
+  "zdastavej3",
+  "zdastavej6",
+  "zhastakshar_name",
+  "zpayment_mode",
+  "depapp",
+  "addcommapp",
+  "commapp",
+  "dropdown",
+  "check1",
+  "check4",
+  "check7",
+  "gard_check2",
+  "drp_down1",
+  "clerk_return",
+  "dept_return",
+  "hod_fwd",
+  "hod_name",
+  "clerk_fwd",
+  "zztime",
+  "eodb_app_no",
+  "asst_supt_rej",
+  "column_break_nmyc",
+  "zz_sub_services",
+  "zz_l_address1",
+  "zz_l_address2",
+  "zz_type_of_land",
+  "zz_address3",
+  "ztree_area",
+  "zfather_name",
+  "zyear",
+  "zamount",
+  "zdastavej1",
+  "zdastavej4",
+  "zhastakshar",
+  "zhastakshar_pata",
+  "zupload",
+  "deprej",
+  "addrej",
+  "commrej",
+  "compensatory",
+  "check2",
+  "check5",
+  "check_citizen",
+  "dept_check1",
+  "drp_down3",
+  "insp_return",
+  "clerk_appr",
+  "dept_fwd",
+  "dep_name",
+  "zzuser",
+  "initial_payment",
+  "asst_supt_rmk",
+  "ulbobj",
+  "column_break_mfaa",
+  "zz_l_address3",
+  "zz_l_address4",
+  "zz_doapplication",
+  "zz_address1",
+  "zz_pin",
+  "ztree_plant",
+  "zward_number",
+  "zreceipt",
+  "zwife_son",
+  "zdastavej2",
+  "zdastavej5",
+  "zhastakshar_names",
+  "zplantation",
+  "deprmk",
+  "adcommrmk",
+  "commrmk",
+  "zage1",
+  "encloseland",
+  "check3",
+  "check6",
+  "gard_check1",
+  "dept_check2",
+  "drp_down2",
+  "hod_return",
+  "insp_fwd",
+  "insp_name",
+  "clerk_name",
+  "gen_certificate",
+  "eodb_suid",
+  "asst_supt_app"
+ ],
+ "fields": [
+  {
+   "fieldname": "mandt",
+   "fieldtype": "Data",
+   "label": "MANDT"
+  },
+  {
+   "fieldname": "zzyear",
+   "fieldtype": "Data",
+   "label": "ZZYEAR"
+  },
+  {
+   "fieldname": "zz_services",
+   "fieldtype": "Data",
+   "label": "ZZ_SERVICES"
+  },
+  {
+   "fieldname": "column_break_nmyc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mfaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zz_sub_services",
+   "fieldtype": "Data",
+   "label": "ZZ_SUB_SERVICES"
+  },
+  {
+   "fieldname": "zz_l_address1",
+   "fieldtype": "Data",
+   "label": "ZZ_L_ADDRESS1"
+  },
+  {
+   "fieldname": "zz_l_address2",
+   "fieldtype": "Data",
+   "label": "ZZ_L_ADDRESS2"
+  },
+  {
+   "fieldname": "zz_l_address3",
+   "fieldtype": "Data",
+   "label": "ZZ_L_ADDRESS3"
+  },
+  {
+   "fieldname": "zz_l_address4",
+   "fieldtype": "Data",
+   "label": "ZZ_L_ADDRESS4"
+  },
+  {
+   "fieldname": "zz_doapplication",
+   "fieldtype": "Data",
+   "label": "ZZ_DOAPPLICATION"
+  },
+  {
+   "fieldname": "zz_service_on",
+   "fieldtype": "Data",
+   "label": "ZZ_SERVICE_ON"
+  },
+  {
+   "fieldname": "zz_address2",
+   "fieldtype": "Data",
+   "label": "ZZ_ADDRESS2"
+  },
+  {
+   "fieldname": "zservice_req_date",
+   "fieldtype": "Data",
+   "label": "ZSERVICE_REQ_DATE"
+  },
+  {
+   "fieldname": "zz_type_of_land",
+   "fieldtype": "Data",
+   "label": "ZZ_TYPE_OF_LAND"
+  },
+  {
+   "fieldname": "zz_address3",
+   "fieldtype": "Data",
+   "label": "ZZ_ADDRESS3"
+  },
+  {
+   "fieldname": "ztree_area",
+   "fieldtype": "Data",
+   "label": "ZTREE_AREA"
+  },
+  {
+   "fieldname": "zz_address1",
+   "fieldtype": "Data",
+   "label": "ZZ_ADDRESS1"
+  },
+  {
+   "fieldname": "zz_pin",
+   "fieldtype": "Data",
+   "label": "ZZ_PIN"
+  },
+  {
+   "fieldname": "zpayment",
+   "fieldtype": "Data",
+   "label": "ZPAYMENT"
+  },
+  {
+   "fieldname": "zage",
+   "fieldtype": "Data",
+   "label": "ZAGE"
+  },
+  {
+   "fieldname": "zreceipt_bank",
+   "fieldtype": "Data",
+   "label": "ZRECEIPT_BANK"
+  },
+  {
+   "fieldname": "zfather_name",
+   "fieldtype": "Data",
+   "label": "ZFATHER_NAME"
+  },
+  {
+   "fieldname": "zyear",
+   "fieldtype": "Data",
+   "label": "ZYEAR"
+  },
+  {
+   "fieldname": "zamount",
+   "fieldtype": "Currency",
+   "label": "ZAMOUNT"
+  },
+  {
+   "fieldname": "ztree_plant",
+   "fieldtype": "Data",
+   "label": "ZTREE_PLANT"
+  },
+  {
+   "fieldname": "zward_number",
+   "fieldtype": "Data",
+   "label": "ZWARD_NUMBER"
+  },
+  {
+   "fieldname": "zreceipt",
+   "fieldtype": "Data",
+   "label": "ZRECEIPT"
+  },
+  {
+   "fieldname": "zwife_son",
+   "fieldtype": "Data",
+   "label": "ZWIFE_SON"
+  },
+  {
+   "fieldname": "zz_plantation_ar",
+   "fieldtype": "Data",
+   "label": "ZZ_PLANTATION_AR"
+  },
+  {
+   "fieldname": "zdastavej3",
+   "fieldtype": "Data",
+   "label": "ZDASTAVEJ3"
+  },
+  {
+   "fieldname": "zdastavej1",
+   "fieldtype": "Data",
+   "label": "ZDASTAVEJ1"
+  },
+  {
+   "fieldname": "zdastavej4",
+   "fieldtype": "Data",
+   "label": "ZDASTAVEJ4"
+  },
+  {
+   "fieldname": "zdastavej2",
+   "fieldtype": "Data",
+   "label": "ZDASTAVEJ2"
+  },
+  {
+   "fieldname": "zdastavej5",
+   "fieldtype": "Data",
+   "label": "ZDASTAVEJ5"
+  },
+  {
+   "fieldname": "zdastavej6",
+   "fieldtype": "Data",
+   "label": "ZDASTAVEJ6"
+  },
+  {
+   "fieldname": "zhastakshar_name",
+   "fieldtype": "Data",
+   "label": "ZHASTAKSHAR_NAME"
+  },
+  {
+   "fieldname": "zpayment_mode",
+   "fieldtype": "Data",
+   "label": "ZPAYMENT_MODE"
+  },
+  {
+   "fieldname": "zhastakshar",
+   "fieldtype": "Data",
+   "label": "ZHASTAKSHAR"
+  },
+  {
+   "fieldname": "zhastakshar_pata",
+   "fieldtype": "Data",
+   "label": "ZHASTAKSHAR_PATA"
+  },
+  {
+   "fieldname": "zupload",
+   "fieldtype": "Data",
+   "label": "ZUPLOAD"
+  },
+  {
+   "fieldname": "zhastakshar_names",
+   "fieldtype": "Data",
+   "label": "ZHASTAKSHAR_NAMES"
+  },
+  {
+   "fieldname": "zplantation",
+   "fieldtype": "Data",
+   "label": "ZPLANTATION"
+  },
+  {
+   "fieldname": "deprmk",
+   "fieldtype": "Data",
+   "label": "DEPRMK"
+  },
+  {
+   "fieldname": "depapp",
+   "fieldtype": "Data",
+   "label": "DEPAPP"
+  },
+  {
+   "fieldname": "addcommapp",
+   "fieldtype": "Data",
+   "label": "ADDCOMMAPP"
+  },
+  {
+   "fieldname": "deprej",
+   "fieldtype": "Data",
+   "label": "DEPREJ"
+  },
+  {
+   "fieldname": "adcommrmk",
+   "fieldtype": "Data",
+   "label": "ADCOMMRMK"
+  },
+  {
+   "fieldname": "commapp",
+   "fieldtype": "Data",
+   "label": "COMMAPP"
+  },
+  {
+   "fieldname": "addrej",
+   "fieldtype": "Data",
+   "label": "ADDREJ"
+  },
+  {
+   "fieldname": "commrmk",
+   "fieldtype": "Data",
+   "label": "COMMRMK"
+  },
+  {
+   "fieldname": "dropdown",
+   "fieldtype": "Data",
+   "label": "DROPDOWN"
+  },
+  {
+   "fieldname": "check1",
+   "fieldtype": "Data",
+   "label": "CHECK1"
+  },
+  {
+   "fieldname": "commrej",
+   "fieldtype": "Data",
+   "label": "COMMREJ"
+  },
+  {
+   "fieldname": "compensatory",
+   "fieldtype": "Data",
+   "label": "COMPENSATORY"
+  },
+  {
+   "fieldname": "check2",
+   "fieldtype": "Data",
+   "label": "CHECK2"
+  },
+  {
+   "fieldname": "zage1",
+   "fieldtype": "Data",
+   "label": "ZAGE1"
+  },
+  {
+   "fieldname": "encloseland",
+   "fieldtype": "Data",
+   "label": "ENCLOSELAND"
+  },
+  {
+   "fieldname": "check3",
+   "fieldtype": "Data",
+   "label": "CHECK3"
+  },
+  {
+   "fieldname": "check4",
+   "fieldtype": "Data",
+   "label": "CHECK4"
+  },
+  {
+   "fieldname": "check7",
+   "fieldtype": "Data",
+   "label": "CHECK7"
+  },
+  {
+   "fieldname": "check5",
+   "fieldtype": "Data",
+   "label": "CHECK5"
+  },
+  {
+   "fieldname": "check6",
+   "fieldtype": "Data",
+   "label": "CHECK6"
+  },
+  {
+   "fieldname": "gard_check2",
+   "fieldtype": "Data",
+   "label": "GARD_CHECK2"
+  },
+  {
+   "fieldname": "drp_down1",
+   "fieldtype": "Data",
+   "label": "DRP_DOWN1"
+  },
+  {
+   "fieldname": "clerk_return",
+   "fieldtype": "Data",
+   "label": "CLERK_RETURN"
+  },
+  {
+   "fieldname": "check_citizen",
+   "fieldtype": "Data",
+   "label": "CHECK_CITIZEN"
+  },
+  {
+   "fieldname": "dept_check1",
+   "fieldtype": "Data",
+   "label": "DEPT_CHECK1"
+  },
+  {
+   "fieldname": "drp_down3",
+   "fieldtype": "Data",
+   "label": "DRP_DOWN3"
+  },
+  {
+   "fieldname": "insp_return",
+   "fieldtype": "Data",
+   "label": "INSP_RETURN"
+  },
+  {
+   "fieldname": "gard_check1",
+   "fieldtype": "Data",
+   "label": "GARD_CHECK1"
+  },
+  {
+   "fieldname": "dept_check2",
+   "fieldtype": "Data",
+   "label": "DEPT_CHECK2"
+  },
+  {
+   "fieldname": "drp_down2",
+   "fieldtype": "Data",
+   "label": "DRP_DOWN2"
+  },
+  {
+   "fieldname": "hod_return",
+   "fieldtype": "Data",
+   "label": "HOD_RETURN"
+  },
+  {
+   "fieldname": "dept_return",
+   "fieldtype": "Data",
+   "label": "DEPT_RETURN"
+  },
+  {
+   "fieldname": "hod_fwd",
+   "fieldtype": "Data",
+   "label": "HOD_FWD"
+  },
+  {
+   "fieldname": "clerk_appr",
+   "fieldtype": "Data",
+   "label": "CLERK_APPR"
+  },
+  {
+   "fieldname": "dept_fwd",
+   "fieldtype": "Data",
+   "label": "DEPT_FWD"
+  },
+  {
+   "fieldname": "insp_fwd",
+   "fieldtype": "Data",
+   "label": "INSP_FWD"
+  },
+  {
+   "fieldname": "insp_name",
+   "fieldtype": "Data",
+   "label": "INSP_NAME"
+  },
+  {
+   "fieldname": "hod_name",
+   "fieldtype": "Data",
+   "label": "HOD_NAME"
+  },
+  {
+   "fieldname": "dep_name",
+   "fieldtype": "Data",
+   "label": "DEP_NAME"
+  },
+  {
+   "fieldname": "clerk_name",
+   "fieldtype": "Data",
+   "label": "CLERK_NAME"
+  },
+  {
+   "fieldname": "clerk_fwd",
+   "fieldtype": "Data",
+   "label": "CLERK_FWD"
+  },
+  {
+   "fieldname": "zzuser",
+   "fieldtype": "Data",
+   "label": "ZZUSER"
+  },
+  {
+   "fieldname": "gen_certificate",
+   "fieldtype": "Data",
+   "label": "GEN_CERTIFICATE"
+  },
+  {
+   "fieldname": "zztime",
+   "fieldtype": "Data",
+   "label": "ZZTIME"
+  },
+  {
+   "fieldname": "initial_payment",
+   "fieldtype": "Data",
+   "label": "INITIAL_PAYMENT"
+  },
+  {
+   "fieldname": "eodb_suid",
+   "fieldtype": "Data",
+   "label": "EODB_SUID"
+  },
+  {
+   "fieldname": "eodb_app_no",
+   "fieldtype": "Data",
+   "label": "EODB_APP_NO"
+  },
+  {
+   "fieldname": "asst_supt_rej",
+   "fieldtype": "Data",
+   "label": "ASST_SUPT_REJ"
+  },
+  {
+   "fieldname": "asst_supt_rmk",
+   "fieldtype": "Data",
+   "label": "ASST_SUPT_RMK"
+  },
+  {
+   "fieldname": "asst_supt_app",
+   "fieldtype": "Data",
+   "label": "ASST_SUPT_APP"
+  },
+  {
+   "fieldname": "ulbobj",
+   "fieldtype": "Data",
+   "label": "ULBOBJ"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-19 12:52:35.872959",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting ENP 1 Mappling",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Tree Cutting Inspector",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

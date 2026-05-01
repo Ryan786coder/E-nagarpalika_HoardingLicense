@@ -1,0 +1,177 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"L7DAd6F-hC\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Tree Cutting-Tree Transit</span>\",\"col\":12}},{\"id\":\"eJssj6k4UK\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Tree Cutting Number Card\",\"col\":12}},{\"id\":\"g6RckBPRl1\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Tree Cutting Pending Application\",\"col\":12}},{\"id\":\"uCfXvVnRsP\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Quick Services</b></span>\",\"col\":12}},{\"id\":\"yj7fCmwxHr\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk\",\"col\":4}},{\"id\":\"6LfrFfdN9F\",\"type\":\"card\",\"data\":{\"card_name\":\"Registration & Work\",\"col\":4}},{\"id\":\"9i284y1tl9\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Report\",\"col\":4}}]",
+ "creation": "2025-09-09 16:32:41.063037",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Tree Cutting Number Card",
+   "label": "Tree Cutting Number Card"
+  },
+  {
+   "custom_block_name": "Tree Cutting Pending Application",
+   "label": "Tree Cutting Pending Application"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Tree Cutting-Tree Transit",
+ "links": [
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registration & Work",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "New",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "New Application",
+   "link_count": 0,
+   "link_to": "Tree Cutting Application",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Item",
+   "link_count": 0,
+   "link_to": "tree-cutting-action",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cashdesk",
+   "link_count": 0,
+   "link_to": "tree-cutting-cash-de",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cheque Approval",
+   "link_count": 0,
+   "link_to": "tree-cutting-cheque",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duplicate Receipt",
+   "link_count": 0,
+   "link_to": "tree-cutting-duplica",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Download Certificate",
+   "link_count": 0,
+   "link_to": "tree-cutting-certificate",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Report",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection Report",
+   "link_count": 0,
+   "link_to": "tree-cutting-report",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Applications Count Report",
+   "link_count": 0,
+   "link_to": "application-report",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-02-24 16:48:57.256671",
+ "modified_by": "Administrator",
+ "module": "Tree Cutting",
+ "name": "Tree Cutting-Tree Transit",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Tree Cutting Clerk"
+  },
+  {
+   "role": "Tree Cutting HOD"
+  },
+  {
+   "role": "Tree Cutting Inspector"
+  }
+ ],
+ "sequence_id": 66.0,
+ "shortcuts": [],
+ "title": "Tree Cutting-Tree Transit"
+}

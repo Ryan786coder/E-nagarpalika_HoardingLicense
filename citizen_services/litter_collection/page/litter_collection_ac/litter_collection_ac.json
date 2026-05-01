@@ -1,0 +1,25 @@
+{
+ "content": null,
+ "creation": "2025-09-25 14:52:33.080749",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-09-27 14:59:46.392704",
+ "modified_by": "Administrator",
+ "module": "Litter Collection",
+ "name": "litter-collection-ac",
+ "owner": "Administrator",
+ "page_name": "litter-collection-ac",
+ "roles": [
+  {
+   "role": "Litter Collection Clerk"
+  },
+  {
+   "role": "Litter Collection HOD"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

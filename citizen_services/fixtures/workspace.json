@@ -1,0 +1,236 @@
+[
+ {
+  "charts": [],
+  "content": "[{\"id\":\"KmhrXqsFey\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Citizen Services Workspace</span>\",\"col\":12}},{\"id\":\"WtlO6Cjm-a\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Citizen Services Home Page\",\"col\":12}}]",
+  "custom_blocks": [
+   {
+    "custom_block_name": "Citizen Services Home Page",
+    "label": "Citizen Services Home Page",
+    "parent": "Citizen Services Workspace",
+    "parentfield": "custom_blocks",
+    "parenttype": "Workspace"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "color-rank",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Citizen Services Workspace",
+  "links": [],
+  "modified": "2026-01-08 14:48:11.360879",
+  "module": "",
+  "name": "Citizen Services Workspace",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Citizen Services Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Citizen Services HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Marriage Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Marriage Registrar"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Mobile Toilet Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Mobile Toilet HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Septic Sewerage Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Septic Sewerage HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Auditorium Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Auditorium HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Water Tanker Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Water Tanker HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Funeral Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Funeral HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Fire Extinguisher Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Fire Extinguisher HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Tree Cutting Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Tree Cutting HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Road Cutting Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Tree Cutting Inspector"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Road Cutting HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Road Cutting Inspector"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Litter Collection Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Litter Collection HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Debris Collection Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Debris Collection HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Hoarding License Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Hoarding License HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Hoarding License Inspector"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Movie Shooting Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Movie Shooting HOD"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Grievance Clerk"
+   },
+   {
+    "parent": "Citizen Services Workspace",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "Grievance CMO"
+   }
+  ],
+  "sequence_id": 72.0,
+  "shortcuts": [],
+  "title": "Citizen Services Workspace",
+  "workspace_icon": null
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-11-14 12:10:31.561714",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-11-14 12:10:31.561714",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "marriage-certificate-1",
+ "owner": "Administrator",
+ "page_name": "marriage-certificate-1",
+ "roles": [
+  {
+   "role": "Marriage Clerk"
+  },
+  {
+   "role": "Marriage Registrar"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Marriage Certificate Download"
+}

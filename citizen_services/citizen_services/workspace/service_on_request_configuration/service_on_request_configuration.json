@@ -1,0 +1,217 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"opGYrdIqX0\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Service On Request Configuration</span>\",\"col\":12}},{\"id\":\"h4JLzRZnuF\",\"type\":\"card\",\"data\":{\"card_name\":\"Rate  Configuration List\",\"col\":4}},{\"id\":\"dP3jjfEX7O\",\"type\":\"card\",\"data\":{\"card_name\":\"SOR \",\"col\":4}}]",
+ "creation": "2025-10-24 17:46:29.155595",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Service On Request Configuration",
+ "links": [
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "SOR ",
+   "link_count": 6,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Services On Request Demand",
+   "link_count": 0,
+   "link_to": "Services On Request Demand",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Services On Request Cash Desk",
+   "link_count": 0,
+   "link_to": "Services On Request Cash Desk",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Services On Request Collection",
+   "link_count": 0,
+   "link_to": "Services On Request Collection",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Auditorium Cash Desk",
+   "link_count": 0,
+   "link_to": "Auditorium Cash Desk",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Auditorium Demand",
+   "link_count": 0,
+   "link_to": "Auditorium Demand",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Auditorium Collection",
+   "link_count": 0,
+   "link_to": "Auditorium Collection",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Rate  Configuration List",
+   "link_count": 6,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Services On Request Rate List",
+   "link_count": 0,
+   "link_to": "Services On Request Rate List",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Types of Services",
+   "link_count": 0,
+   "link_to": "Types of Services",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Auditorium Rate List",
+   "link_count": 0,
+   "link_to": "Auditorium Rate List",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Type of Auditorium Services",
+   "link_count": 0,
+   "link_to": "Type of Auditorium Services",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Auditorium Collection",
+   "link_count": 0,
+   "link_to": "Auditorium Capacity",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Auditorium Service Time",
+   "link_count": 0,
+   "link_to": "Auditorium Service Time",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-11-10 22:00:06.226033",
+ "modified_by": "Administrator",
+ "module": "Citizen Services",
+ "name": "Service On Request Configuration",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Septic Sewerage Clerk"
+  },
+  {
+   "role": "Mobile Toilet Clerk"
+  },
+  {
+   "role": "Water Tanker Clerk"
+  },
+  {
+   "role": "Debris Collection Clerk"
+  },
+  {
+   "role": "Litter Collection Clerk"
+  },
+  {
+   "role": "Funeral Clerk"
+  },
+  {
+   "role": "Fire Extinguisher Clerk"
+  }
+ ],
+ "sequence_id": 77.0,
+ "shortcuts": [],
+ "title": "Service On Request Configuration"
+}

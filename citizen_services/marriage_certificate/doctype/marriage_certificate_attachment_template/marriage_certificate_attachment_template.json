@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:type_of_category",
+ "creation": "2025-07-18 12:49:15.194567",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "type_of_category",
+  "column_break_zzmd",
+  "section_break_ogzv",
+  "marriage_certificate_attachment"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_zzmd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ogzv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "marriage_certificate_attachment",
+   "fieldtype": "Table",
+   "label": "Marriage Certificate Attachment",
+   "options": "Marriage Certificate Attachment Table",
+   "reqd": 1
+  },
+  {
+   "fieldname": "type_of_category",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Category",
+   "reqd": 1,
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-05 15:46:37.115747",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage Certificate Attachment Template",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Clerk",
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Registrar",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

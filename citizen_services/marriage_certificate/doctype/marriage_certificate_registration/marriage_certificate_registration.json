@@ -1,0 +1,1681 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "creation": "2025-07-14 12:39:32.038150",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_break_azrw",
+  "section_break_dvdq",
+  "info_html",
+  "section_break_qwqp",
+  "i_consent",
+  "bride_information_tab",
+  "application_date_section",
+  "application_datetime",
+  "column_break_vlzk",
+  "column_break_ztjy",
+  "column_break_mbtx",
+  "date_of_marriage_section",
+  "date_of_marriage",
+  "column_break_euec",
+  "column_break_zycg",
+  "column_break_abio",
+  "government_issued_id_section",
+  "bride_samagra",
+  "column_break_rpbs",
+  "bride_verify_btn",
+  "column_break_uhsu",
+  "bride_is_verified",
+  "column_break_aejr",
+  "bride_information_section",
+  "bride_salutation",
+  "column_break_teil",
+  "bride_first_name",
+  "column_break_xjqs",
+  "bride_middle_name",
+  "column_break_kmdp",
+  "bride_last_name",
+  "section_break_ooch",
+  "column_break_1apj",
+  "bride_marital_status",
+  "column_break_igvb",
+  "bride_dob",
+  "column_break_thyn",
+  "bride_years",
+  "column_break_qscp",
+  "bride_months",
+  "column_break_uuch",
+  "bride_nationality",
+  "contact_details_and_id_proof_section",
+  "bride_mobile_no",
+  "column_break_k3sf",
+  "bride_email_id",
+  "column_break_ewwk",
+  "column_break_ciss",
+  "father_details_section",
+  "bride_father_salutation",
+  "column_break_grnp",
+  "bride_father_first_name",
+  "column_break_bqpt",
+  "bride_father_middle_name",
+  "column_break_w7wz",
+  "bride_father_last_name",
+  "mother_details_section",
+  "bride_mother_salutation",
+  "column_break_8rjs",
+  "bride_mother_first_name",
+  "column_break_qeyx",
+  "bride_mother_middle_name",
+  "column_break_blev",
+  "bride_mother_last_name",
+  "bride_address_section",
+  "bride_address",
+  "column_break_ouov",
+  "bride_landmark",
+  "section_break_ewzk",
+  "bride_city",
+  "column_break_blvk",
+  "bride_district",
+  "column_break_weso",
+  "bride_state",
+  "column_break_jhqt",
+  "bride_pincode",
+  "bride_attachment_section",
+  "bride_doc_attachment",
+  "birde_vkyc_section",
+  "bride_vkyc_details",
+  "column_break_dyfi",
+  "bride_vkyc_verified",
+  "groom_information_tab",
+  "groom_information_section",
+  "groom_samagra",
+  "column_break_gagjw",
+  "groom_verify_btn",
+  "column_break_cwkf",
+  "groom_is_verified",
+  "column_break_qxur",
+  "section_break_pupd",
+  "groom_salutation",
+  "column_break_gteil",
+  "groom_first_name",
+  "column_break_gxjqs",
+  "groom_middle_name",
+  "column_break_gkmdp",
+  "groom_last_name",
+  "section_break_hblm",
+  "groom_marital_status",
+  "column_break_g1apj",
+  "groom_dob",
+  "column_break_gthyn",
+  "groom_years",
+  "column_break_gqscp",
+  "groom_months",
+  "column_break_guuch",
+  "groom_nationality",
+  "groom_contact_details_and_id_proof_section",
+  "groom_mobile_no",
+  "column_break_gk3sf",
+  "groom_email_id",
+  "column_break_gewwk",
+  "column_break_gciss",
+  "groom_father_details_section",
+  "groom_father_salutation",
+  "column_break_ggrnp",
+  "groom_father_first_name",
+  "column_break_gbqpt",
+  "groom_father_middle_name",
+  "column_break_gw7wz",
+  "groom_father_last_name",
+  "groom_mother_details_section",
+  "groom_mother_salutation",
+  "column_break_g8rjs",
+  "groom_mother_first_name",
+  "column_break_gqeyx",
+  "groom_mother_middle_name",
+  "column_break_gblev",
+  "groom_mother_last_name",
+  "section_break_htzr",
+  "groom_address",
+  "column_break_khoo",
+  "groom_landmark",
+  "section_break_kvac",
+  "groom_city_col_break",
+  "groom_city",
+  "column_break_pwcl",
+  "groom_district",
+  "column_break_byhc",
+  "groom_state",
+  "column_break_qtrf",
+  "groom_pincode",
+  "groom_attachment_section",
+  "groom_doc_attachment",
+  "groom_vkyc_section",
+  "groom_vkyc_details",
+  "column_break_vuea",
+  "groom_vkyc_verified",
+  "venue_information_tab",
+  "city_of_marriage_section",
+  "ulb_city_code",
+  "column_break_ptvm",
+  "column_break_pyui",
+  "column_break_bzmm",
+  "marriage_information_section",
+  "marriage_tradition",
+  "column_break_fevg",
+  "tradition",
+  "column_break_fceb",
+  "column_break_urko",
+  "marriage_venue_address_section",
+  "venue_type",
+  "column_break_cuox",
+  "venue",
+  "column_break_suum",
+  "column_break_orsh",
+  "section_break_ntxs",
+  "venue_address",
+  "column_break_mqdb",
+  "venue_landmark",
+  "section_break_xyrp",
+  "venue_city",
+  "column_break_uqrq",
+  "venue_district",
+  "column_break_kvnf",
+  "state",
+  "column_break_qibx",
+  "venue_pincode",
+  "who_conducted_the_marriage_section",
+  "marriage_conducted_by",
+  "column_break_jfqu",
+  "marriage_conducted_by_name",
+  "column_break_1mmy",
+  "mcb_mobile_no",
+  "column_break_qrif",
+  "attachment_section",
+  "venue_doc_attachment",
+  "section_break_lxiz",
+  "amended_from",
+  "witness_information_tab",
+  "witness_1_section",
+  "column_break_jnul",
+  "witness_one_first_name",
+  "column_break_ozjx",
+  "wittness_one_middle_name",
+  "column_break_cfnc",
+  "witness_one_last_name",
+  "column_break_thbq",
+  "witness_one_mobile_number",
+  "section_break_eqwq",
+  "witness_one_address",
+  "column_break_dulr",
+  "witness_one_landmark",
+  "section_break_gjdy",
+  "witness_one_city",
+  "column_break_gjyi",
+  "witness_one_district",
+  "column_break_qlzf",
+  "witness_one_state",
+  "column_break_cxih",
+  "witness_one_pincode",
+  "witness_one_sec_attachment",
+  "witness_one_doc_attachment",
+  "witness_2_section",
+  "column_break_tztw",
+  "witness_two_first_name",
+  "column_break_ziej",
+  "witness_two_middle_name",
+  "column_break_ofqv",
+  "witness_two_last_name",
+  "column_break_hpkp",
+  "witness_two_mobile_number",
+  "section_break_rhly",
+  "witness_two_address",
+  "column_break_ewrn",
+  "witness_two_landmark",
+  "section_break_vuzp",
+  "witness_two_city",
+  "column_break_ewoc",
+  "witness_two_district",
+  "column_break_byht",
+  "witness_two_state",
+  "column_break_hsvl",
+  "witness_two_pincode",
+  "witness_two_sec_attachment",
+  "witness_two_doc_attachment",
+  "review__submit_tab",
+  "preview_section",
+  "review_html",
+  "section_break_nhrk",
+  "terms_conditions",
+  "workflow_tab",
+  "approval_attachment",
+  "total_amount",
+  "section_break_qmlc",
+  "is_old",
+  "track_documents_tab",
+  "documents_track_details",
+  "document_track_details",
+  "e_mudra_section",
+  "e_signed",
+  "file",
+  "updated_file",
+  "legacy_attachments_tab",
+  "legacy_attachments"
+ ],
+ "fields": [
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Marriage Certificate Registration",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "venue_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Venue Information"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "City where you got married",
+   "options": "ULB",
+   "placeholder": "Select the city where you got married",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "city_of_marriage_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "City of Marriage"
+  },
+  {
+   "fieldname": "marriage_information_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Marriage Information"
+  },
+  {
+   "fieldname": "marriage_tradition",
+   "fieldtype": "Link",
+   "label": "Marriage Tradition",
+   "options": "Marriage Tradition Config",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_fevg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "marriage_venue_address_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Marriage Venue Address"
+  },
+  {
+   "fieldname": "venue_type",
+   "fieldtype": "Link",
+   "label": "Venue Type",
+   "options": "Marriage Venue Config",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_cuox",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_orsh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "who_conducted_the_marriage_section",
+   "fieldtype": "Section Break",
+   "label": "Who Conducted the Marriage?"
+  },
+  {
+   "fieldname": "marriage_conducted_by",
+   "fieldtype": "Link",
+   "label": "Marriage Conducted By",
+   "options": "Marriage Conducted By Config",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_jfqu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_1mmy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mcb_mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "attachment_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "section_break_lxiz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ptvm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_information_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "column_break_teil",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_xjqs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_kmdp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "description": "Please enter your status before marriage",
+   "fieldname": "bride_marital_status",
+   "fieldtype": "Link",
+   "label": "Marital Status",
+   "options": "Marital Status Bride Config",
+   "placeholder": "Please enter your status before marriage",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1apj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_dob",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_thyn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_years",
+   "fieldtype": "Data",
+   "label": "Years",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qscp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_months",
+   "fieldtype": "Data",
+   "label": " Months",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_uuch",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_nationality",
+   "fieldtype": "Data",
+   "label": "Nationality",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_details_and_id_proof_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "bride_mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile Number ",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_k3sf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_email_id",
+   "fieldtype": "Data",
+   "label": "Email ID"
+  },
+  {
+   "fieldname": "column_break_ewwk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ciss",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "government_issued_id_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Bride Information"
+  },
+  {
+   "fieldname": "column_break_rpbs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_verify_btn",
+   "fieldtype": "Button",
+   "label": "Verify"
+  },
+  {
+   "fieldname": "bride_salutation",
+   "fieldtype": "Link",
+   "label": "Salutation",
+   "options": "Female Salutation Config",
+   "reqd": 1
+  },
+  {
+   "fieldname": "father_details_section",
+   "fieldtype": "Section Break",
+   "label": "Father Details"
+  },
+  {
+   "fieldname": "bride_father_salutation",
+   "fieldtype": "Link",
+   "label": "Salutation",
+   "options": "Male Salutation Config",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_grnp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_father_first_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_bqpt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_father_middle_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_w7wz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_father_last_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "mother_details_section",
+   "fieldtype": "Section Break",
+   "label": "Mother Details"
+  },
+  {
+   "fieldname": "bride_mother_salutation",
+   "fieldtype": "Link",
+   "label": "Salutation",
+   "options": "Female Salutation Config",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_8rjs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_mother_first_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qeyx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_mother_middle_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_blev",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_mother_last_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "section_break_ooch",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "column_break_igvb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Bride Information"
+  },
+  {
+   "fieldname": "groom_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Groom Information"
+  },
+  {
+   "fieldname": "groom_information_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Groom Information"
+  },
+  {
+   "fieldname": "groom_salutation",
+   "fieldtype": "Link",
+   "label": "Salutation",
+   "options": "Male Salutation Config",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gteil",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gxjqs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_gkmdp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "description": "Please enter your status before marriage",
+   "fieldname": "groom_marital_status",
+   "fieldtype": "Link",
+   "label": "Marital Status",
+   "options": "Marital Status Groom Config",
+   "placeholder": "Please enter your status before marriage",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_g1apj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_dob",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gthyn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_years",
+   "fieldtype": "Data",
+   "label": "Years",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gqscp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_months",
+   "fieldtype": "Data",
+   "label": "Months",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_guuch",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_nationality",
+   "fieldtype": "Data",
+   "label": "Nationality",
+   "reqd": 1
+  },
+  {
+   "fieldname": "groom_contact_details_and_id_proof_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details and ID Proof"
+  },
+  {
+   "fieldname": "groom_mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gk3sf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_email_id",
+   "fieldtype": "Data",
+   "label": "Email ID"
+  },
+  {
+   "fieldname": "column_break_gewwk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gciss",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_gagjw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_verify_btn",
+   "fieldtype": "Button",
+   "label": "Verify"
+  },
+  {
+   "fieldname": "groom_father_details_section",
+   "fieldtype": "Section Break",
+   "label": "Father Details"
+  },
+  {
+   "fieldname": "groom_father_salutation",
+   "fieldtype": "Link",
+   "label": "Salutation",
+   "options": "Male Salutation Config",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ggrnp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_father_first_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gbqpt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_father_middle_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_gw7wz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_father_last_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "groom_mother_details_section",
+   "fieldtype": "Section Break",
+   "label": "Mother Details"
+  },
+  {
+   "fieldname": "groom_mother_salutation",
+   "fieldtype": "Link",
+   "label": "Salutation",
+   "options": "Female Salutation Config",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_g8rjs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_mother_first_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gqeyx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_mother_middle_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_gblev",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_mother_last_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "section_break_hblm",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "bride_attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Bride Attachment"
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "groom_attachment_section",
+   "fieldtype": "Section Break",
+   "label": "Groom Attachment"
+  },
+  {
+   "fieldname": "column_break_suum",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_htzr",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "witness_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Witness Information"
+  },
+  {
+   "fieldname": "witness_1_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Witness 1"
+  },
+  {
+   "fieldname": "witness_one_mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_jnul",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_one_first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ozjx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "wittness_one_middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_cfnc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_one_last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "witness_one_address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "witness_2_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Witness 2"
+  },
+  {
+   "fieldname": "witness_two_mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_tztw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_two_first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ziej",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_two_middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "column_break_ofqv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_two_last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "witness_two_address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "venue_doc_attachment",
+   "fieldtype": "Table",
+   "label": "Document Attachment",
+   "options": "Marriage Certificate Document Template"
+  },
+  {
+   "fieldname": "bride_doc_attachment",
+   "fieldtype": "Table",
+   "label": "Document Attachment",
+   "options": "Marriage Certificate Document Template"
+  },
+  {
+   "fieldname": "groom_doc_attachment",
+   "fieldtype": "Table",
+   "label": "Document Attachment",
+   "options": "Marriage Certificate Document Template"
+  },
+  {
+   "fieldname": "workflow_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Workflow"
+  },
+  {
+   "fieldname": "track_documents_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Track Documents"
+  },
+  {
+   "fieldname": "documents_track_details",
+   "fieldtype": "Section Break",
+   "label": "Documents Track Details"
+  },
+  {
+   "fieldname": "document_track_details",
+   "fieldtype": "Table",
+   "label": "Document Track Details",
+   "options": "Marriage Track Document"
+  },
+  {
+   "fieldname": "approval_attachment",
+   "fieldtype": "Table",
+   "label": "Approval Attachment",
+   "options": "Marriage Workflow Approval Attachment"
+  },
+  {
+   "fieldname": "date_of_marriage",
+   "fieldtype": "Date",
+   "label": "Date of Marriage",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "e_mudra_section",
+   "fieldtype": "Section Break",
+   "label": "E Mudra"
+  },
+  {
+   "default": "0",
+   "description": "Set the default value to 1 temporarily; it will be removed once the e-Mudra integration is working properly.",
+   "fieldname": "e_signed",
+   "fieldtype": "Check",
+   "label": "E Signed"
+  },
+  {
+   "fieldname": "file",
+   "fieldtype": "Data",
+   "label": "File"
+  },
+  {
+   "fieldname": "column_break_pyui",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bzmm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fceb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_urko",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ntxs",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "column_break_mqdb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_xyrp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_uqrq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kvnf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qibx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qrif",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_uhsu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_aejr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_samagra",
+   "fieldtype": "Data",
+   "label": "Samagra No.",
+   "search_index": 1
+  },
+  {
+   "fieldname": "venue_address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "venue_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "venue_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "venue_district",
+   "fieldtype": "Data",
+   "label": "District",
+   "reqd": 1
+  },
+  {
+   "fieldname": "venue_pincode",
+   "fieldtype": "Data",
+   "label": "Pincode",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "bride_address_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Bride Address"
+  },
+  {
+   "fieldname": "bride_address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ouov",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "section_break_ewzk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "bride_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_blvk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_district",
+   "fieldtype": "Data",
+   "label": "District",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_weso",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_state",
+   "fieldtype": "Data",
+   "label": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_jhqt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bride_pincode",
+   "fieldtype": "Data",
+   "label": "Pincode",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "groom_samagra",
+   "fieldtype": "Data",
+   "label": "Samagra No.",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_cwkf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_qxur",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_pupd",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "groom_address",
+   "fieldtype": "Small Text",
+   "label": "Address",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_khoo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "section_break_kvac",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_pwcl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_district",
+   "fieldtype": "Data",
+   "label": "District",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_byhc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_state",
+   "fieldtype": "Data",
+   "label": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qtrf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_pincode",
+   "fieldtype": "Data",
+   "label": "Pincode",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_thbq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_eqwq",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "column_break_dulr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_one_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "section_break_gjdy",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "witness_one_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gjyi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_one_district",
+   "fieldtype": "Data",
+   "label": "District",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qlzf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_one_state",
+   "fieldtype": "Data",
+   "label": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_cxih",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_one_pincode",
+   "fieldtype": "Data",
+   "label": "Pincode",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_hpkp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_rhly",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "column_break_ewrn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_two_landmark",
+   "fieldtype": "Data",
+   "label": "Landmark"
+  },
+  {
+   "fieldname": "section_break_vuzp",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "witness_two_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ewoc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_two_district",
+   "fieldtype": "Data",
+   "label": "District",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_byht",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_two_state",
+   "fieldtype": "Data",
+   "label": "State",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_hsvl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_two_pincode",
+   "fieldtype": "Data",
+   "label": "Pincode",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "witness_one_sec_attachment",
+   "fieldtype": "Section Break",
+   "label": "Attachment"
+  },
+  {
+   "description": "(Supported formats: .jpg, .png, .svg, .pdf | Max file size: 10MB)",
+   "fieldname": "witness_two_sec_attachment",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "witness_one_doc_attachment",
+   "fieldtype": "Table",
+   "label": "Document Attachment",
+   "options": "Marriage Certificate Document Template"
+  },
+  {
+   "fieldname": "witness_two_doc_attachment",
+   "fieldtype": "Table",
+   "label": "Document Attachment",
+   "options": "Marriage Certificate Document Template"
+  },
+  {
+   "fieldname": "tab_break_azrw",
+   "fieldtype": "Tab Break",
+   "label": "Information"
+  },
+  {
+   "depends_on": "eval:doc.venue_type==\"Others\"",
+   "fieldname": "venue",
+   "fieldtype": "Data",
+   "label": "Venue",
+   "mandatory_depends_on": "eval:doc.venue_type==\"Others\""
+  },
+  {
+   "fieldname": "review__submit_tab",
+   "fieldtype": "Tab Break",
+   "label": "Review  & Submit"
+  },
+  {
+   "fieldname": "review_html",
+   "fieldtype": "HTML",
+   "label": "Review HTML"
+  },
+  {
+   "fieldname": "section_break_nhrk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "terms_conditions",
+   "fieldtype": "Check",
+   "label": "I confirm that all the details given here are true and correct."
+  },
+  {
+   "fieldname": "groom_city_col_break",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_city",
+   "fieldtype": "Data",
+   "label": "City",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "bride_is_verified",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Bride Is Verified"
+  },
+  {
+   "default": "1",
+   "fieldname": "groom_is_verified",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Groom is verified"
+  },
+  {
+   "depends_on": "eval:doc.marriage_tradition==\"Others\"",
+   "fieldname": "tradition",
+   "fieldtype": "Data",
+   "label": "Tradition",
+   "mandatory_depends_on": "eval:doc.marriage_tradition==\"Others\""
+  },
+  {
+   "fieldname": "date_of_marriage_section",
+   "fieldtype": "Section Break",
+   "label": "Date of Marriage"
+  },
+  {
+   "fieldname": "column_break_euec",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_zycg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_abio",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "preview_section",
+   "fieldtype": "Section Break",
+   "label": "Preview"
+  },
+  {
+   "fieldname": "marriage_conducted_by_name",
+   "fieldtype": "Data",
+   "label": "Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "info_html",
+   "fieldtype": "HTML",
+   "options": "<div id=\"instructions-container\"></div>\n"
+  },
+  {
+   "fieldname": "section_break_dvdq",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "fieldname": "section_break_qwqp",
+   "fieldtype": "Section Break",
+   "hide_border": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "i_consent",
+   "fieldtype": "Check",
+   "label": "I confirm I have prepared all required documents before submitting.  ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "birde_vkyc_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Bride Vkyc Details"
+  },
+  {
+   "fieldname": "bride_vkyc_details",
+   "fieldtype": "Table",
+   "label": "Bride Vkyc Details",
+   "options": "Marriage VKYC Child"
+  },
+  {
+   "fieldname": "groom_vkyc_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Groom VKYC Details"
+  },
+  {
+   "fieldname": "groom_vkyc_details",
+   "fieldtype": "Table",
+   "label": "Groom VKYC Details",
+   "options": "Marriage VKYC Child"
+  },
+  {
+   "fieldname": "column_break_dyfi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "bride_vkyc_verified",
+   "fieldtype": "Check",
+   "label": "Bride Vkyc Verified"
+  },
+  {
+   "fieldname": "column_break_vuea",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "groom_vkyc_verified",
+   "fieldtype": "Check",
+   "label": "Groom Vkyc Verfied"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount"
+  },
+  {
+   "fieldname": "updated_file",
+   "fieldtype": "Data",
+   "label": "Updated File"
+  },
+  {
+   "fieldname": "section_break_qmlc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_old",
+   "fieldtype": "Check",
+   "label": "ENP Data"
+  },
+  {
+   "depends_on": "eval:doc.is_old",
+   "fieldname": "legacy_attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Legacy Attachments"
+  },
+  {
+   "fieldname": "legacy_attachments",
+   "fieldtype": "Table",
+   "label": "Legacy Attachments",
+   "mandatory_depends_on": "cur_frm.doc.is_old == 1",
+   "options": "Marriage Legacy Attachments Child"
+  },
+  {
+   "depends_on": "eval:!doc.__islocal",
+   "fieldname": "application_date_section",
+   "fieldtype": "Section Break",
+   "label": "Application Date"
+  },
+  {
+   "fieldname": "application_datetime",
+   "fieldtype": "Data",
+   "label": "Application Date and Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_vlzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ztjy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mbtx",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-12 11:31:39.352428",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage Certificate Registration",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Registrar",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Citizen",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

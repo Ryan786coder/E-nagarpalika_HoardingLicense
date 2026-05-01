@@ -1,0 +1,326 @@
+{
+ "actions": [],
+ "autoname": "MCC-.##########",
+ "creation": "2025-07-25 12:30:28.835993",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9fba",
+  "application_id",
+  "column_break_biiz",
+  "user_id",
+  "column_break_pzib",
+  "ulb_city_code",
+  "column_break_ljfh",
+  "section_break_czcf",
+  "bride_first_name",
+  "bride_last_name",
+  "bride_mobile_no",
+  "column_break_lkzd",
+  "groom_first_name",
+  "groom_last_name",
+  "groom_mobile_no",
+  "column_break_myed",
+  "section_break_otaf",
+  "remarks",
+  "payment_details_section",
+  "total_amount",
+  "column_break_czdo",
+  "payment_mode",
+  "column_break_qjst",
+  "column_break_htki",
+  "section_break_tflm",
+  "cheque_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "enp_payment_gateway",
+  "column_break_zmgo",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "epay_mobile_number",
+  "column_break_qdzk",
+  "cheque_drawer_name",
+  "bank_card_name",
+  "epay_bank_date",
+  "column_break_qxaa",
+  "cheque_bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "payment_transaction_details_section",
+  "payment_status",
+  "column_break_dvty",
+  "mode_of_collection"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9fba",
+   "fieldtype": "Section Break",
+   "label": "Application Details"
+  },
+  {
+   "fieldname": "application_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Marriage Certificate ID",
+   "options": "Marriage Certificate Registration",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_biiz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_pzib",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ljfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_otaf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Details"
+  },
+  {
+   "fieldname": "column_break_czdo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payment Mode",
+   "options": "Cash\nCheque\nPOS\nUPI\nChallan",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qjst",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_htki",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_tflm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number",
+   "search_index": 1
+  },
+  {
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Data",
+   "label": "ENP Payment Gateway"
+  },
+  {
+   "fieldname": "column_break_zmgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name"
+  },
+  {
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number"
+  },
+  {
+   "fieldname": "column_break_qdzk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date"
+  },
+  {
+   "fieldname": "column_break_qxaa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name"
+  },
+  {
+   "fieldname": "payment_transaction_details_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Transaction Details"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": "\nPending\nCompleted\nFailed"
+  },
+  {
+   "fieldname": "column_break_dvty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cheque_date",
+   "fieldtype": "Data",
+   "label": "Cheque Date"
+  },
+  {
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number"
+  },
+  {
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name"
+  },
+  {
+   "fieldname": "cheque_drawer_name",
+   "fieldtype": "Data",
+   "label": "Cheque Drawer Name"
+  },
+  {
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name"
+  },
+  {
+   "fieldname": "cheque_bank_name",
+   "fieldtype": "Data",
+   "label": "Cheque Bank Name"
+  },
+  {
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Data",
+   "label": "User ID",
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_czcf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "bride_first_name",
+   "fieldtype": "Data",
+   "label": "Bride First Name"
+  },
+  {
+   "fieldname": "bride_last_name",
+   "fieldtype": "Data",
+   "label": "Bride Last Name"
+  },
+  {
+   "fieldname": "bride_mobile_no",
+   "fieldtype": "Data",
+   "label": "Bride Mobile No."
+  },
+  {
+   "fieldname": "column_break_lkzd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "groom_first_name",
+   "fieldtype": "Data",
+   "label": "Groom First Name"
+  },
+  {
+   "fieldname": "groom_last_name",
+   "fieldtype": "Data",
+   "label": "Groom Last Name"
+  },
+  {
+   "fieldname": "groom_mobile_no",
+   "fieldtype": "Data",
+   "label": "Groom Mobile No."
+  },
+  {
+   "fieldname": "column_break_myed",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Data",
+   "label": "ULB/City ",
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-04 17:52:13.038583",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage Certificate Collection",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Marriage Registrar",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

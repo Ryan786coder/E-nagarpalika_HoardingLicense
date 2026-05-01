@@ -1,0 +1,54 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-21 11:41:32.888345",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "attachment",
+  "section_break_vvum",
+  "path_to_move"
+ ],
+ "fields": [
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "section_break_vvum",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Put the path in the given format\n\n/private/files/citizen_services/marriage_certificate/attachments\n\nIncludes no file name",
+   "fieldname": "path_to_move",
+   "fieldtype": "Small Text",
+   "label": "Path to Move"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_virtual": 1,
+ "links": [],
+ "modified": "2026-01-21 12:39:11.255007",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "MV File To Folder",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

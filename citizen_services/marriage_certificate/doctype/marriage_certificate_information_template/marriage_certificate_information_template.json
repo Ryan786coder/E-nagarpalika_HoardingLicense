@@ -1,0 +1,70 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-22 12:59:13.650952",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "english_information_section",
+  "eng_info",
+  "hindi_information_section",
+  "hindi_info"
+ ],
+ "fields": [
+  {
+   "fieldname": "english_information_section",
+   "fieldtype": "Section Break",
+   "label": "English Information"
+  },
+  {
+   "fieldname": "eng_info",
+   "fieldtype": "Code"
+  },
+  {
+   "fieldname": "hindi_information_section",
+   "fieldtype": "Section Break",
+   "label": "Hindi Information"
+  },
+  {
+   "fieldname": "hindi_info",
+   "fieldtype": "Code"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-02-05 15:51:13.448682",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "Marriage Certificate Information Template",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Marriage Clerk",
+   "share": 1
+  },
+  {
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Marriage Registrar",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

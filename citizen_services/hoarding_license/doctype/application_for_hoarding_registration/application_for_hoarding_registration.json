@@ -1,0 +1,658 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HRA-.YY.-.##########.",
+ "creation": "2025-10-16 13:58:00.188558",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "search_registration_details_section",
+  "ulb",
+  "column_break_mnzm",
+  "registration_number",
+  "column_break_vyzx",
+  "search",
+  "column_break_oplo",
+  "hoarding_license_id",
+  "from_legacy",
+  "applicant__owner_details_section",
+  "applicant_name",
+  "column_break_dben",
+  "mobile_number",
+  "column_break_dckm",
+  "email_id",
+  "processing_fee_section_section",
+  "table_vnyc",
+  "determination_of_license_fee_section",
+  "fetch_processing_fee_data",
+  "table_pgea",
+  "illumination_and_position_details_section",
+  "is_the_sign_single_or_double_sided",
+  "type_of_illumination",
+  "illumination_applied_for",
+  "position__location_omd",
+  "street_address",
+  "describe_position_on_the_site__property",
+  "application_processing_fee",
+  "column_break_yavu",
+  "application_processing_fee_demand_draft_cheque_details_section",
+  "demand_draft",
+  "column_break_dwnw",
+  "cheque",
+  "column_break_ysty",
+  "upload_document",
+  "column_break_wlgo",
+  "column_break_wgfb",
+  "upload_required_documents_section",
+  "attach_one",
+  "attach_two",
+  "attach_three",
+  "attach_four",
+  "attach_five",
+  "attach_six",
+  "column_break_vogd",
+  "section_break_kwal",
+  "column_break_bggu",
+  "column_break_ctai",
+  "column_break_rrwv",
+  "column_break_leya",
+  "preview",
+  "approval_status_section",
+  "table_kkmy",
+  "remarks_site_inspection",
+  "section_break_sora",
+  "demand_date",
+  "column_break_jdbc",
+  "payment_collected_date",
+  "approved_by",
+  "digital_signature",
+  "section_break_emcl",
+  "cash",
+  "column_break_jrmw",
+  "cheque_act",
+  "column_break_wdch",
+  "upi",
+  "column_break_eelh",
+  "pos",
+  "section_break_ejzl",
+  "cheque_issue_date",
+  "pos_reference_number",
+  "epay_transaction_number",
+  "cheque_status",
+  "column_break_lvxo",
+  "cheque_number",
+  "edc_bank_name",
+  "epay_bank_name",
+  "enp_payment_gateway",
+  "column_break_nlwb",
+  "account_holder_name",
+  "bank_card_name",
+  "epay_mobile_number",
+  "epay_bank_date",
+  "column_break_sple",
+  "bank_name",
+  "card_last_four_digits",
+  "organization_name",
+  "mode_of_collection"
+ ],
+ "fields": [
+  {
+   "fieldname": "registration_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Registration Number",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_mnzm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search",
+   "fieldtype": "Button",
+   "label": "Search"
+  },
+  {
+   "fieldname": "column_break_vyzx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oplo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search_registration_details_section",
+   "fieldtype": "Section Break",
+   "label": "Search Registration Details"
+  },
+  {
+   "fieldname": "applicant__owner_details_section",
+   "fieldtype": "Section Break",
+   "label": "Applicant / Owner Details"
+  },
+  {
+   "fieldname": "applicant_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name of the owner of the property/Applicant Name",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_dben",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_dckm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "applicant_name",
+   "fieldname": "processing_fee_section_section",
+   "fieldtype": "Section Break",
+   "label": "Processing Fee Section"
+  },
+  {
+   "fieldname": "table_vnyc",
+   "fieldtype": "Table",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "options": "Processing Fee Section Details"
+  },
+  {
+   "depends_on": "applicant_name",
+   "fieldname": "determination_of_license_fee_section",
+   "fieldtype": "Section Break",
+   "label": "Determination of License Fee"
+  },
+  {
+   "description": "Data to be filled up at Site Inspection",
+   "fieldname": "table_pgea",
+   "fieldtype": "Table",
+   "options": "Determination of License Fee"
+  },
+  {
+   "depends_on": "applicant_name",
+   "fieldname": "illumination_and_position_details_section",
+   "fieldtype": "Section Break",
+   "label": "Illumination and Position Details"
+  },
+  {
+   "fieldname": "is_the_sign_single_or_double_sided",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Is the sign single or double sided",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "options": "Single\nDouble"
+  },
+  {
+   "fieldname": "type_of_illumination",
+   "fieldtype": "Select",
+   "label": "Type of Illumination",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "options": "External\nInternal\nOther"
+  },
+  {
+   "fieldname": "illumination_applied_for",
+   "fieldtype": "Select",
+   "label": "Illumination applied for",
+   "mandatory_depends_on": "eval:doc.from_legacy==0",
+   "options": "Yes\nNo"
+  },
+  {
+   "fieldname": "position__location_omd",
+   "fieldtype": "Data",
+   "label": "Position / Location OMD",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "street_address",
+   "fieldtype": "Small Text",
+   "label": "Street Address",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "column_break_yavu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "describe_position_on_the_site__property",
+   "fieldtype": "Data",
+   "label": "Describe position on the site / Property",
+   "mandatory_depends_on": "eval:doc.from_legacy==0"
+  },
+  {
+   "fieldname": "application_processing_fee",
+   "fieldtype": "Currency",
+   "label": "Application Processing Fee",
+   "read_only": 1
+  },
+  {
+   "depends_on": "applicant_name",
+   "fieldname": "application_processing_fee_demand_draft_cheque_details_section",
+   "fieldtype": "Section Break",
+   "label": "Application Processing Fee Demand Draft/ Cheque Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "demand_draft",
+   "fieldtype": "Check",
+   "label": "Demand Draft"
+  },
+  {
+   "fieldname": "column_break_dwnw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque",
+   "fieldtype": "Check",
+   "label": "Cheque"
+  },
+  {
+   "fieldname": "column_break_ysty",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "upload_document",
+   "fieldtype": "Attach",
+   "label": "Upload Document",
+   "mandatory_depends_on": "eval:doc.demand_draft==1 || doc.cheque==1"
+  },
+  {
+   "fieldname": "column_break_wlgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wgfb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "applicant_name",
+   "description": "<div style=\"color: gray; font-weight: bold;\">Supported Formats: .jpg, .png, .svg, .pdf | Max File Size: 10MB</div>",
+   "fieldname": "upload_required_documents_section",
+   "fieldtype": "Section Break",
+   "label": "Upload Required Documents"
+  },
+  {
+   "fieldname": "attach_one",
+   "fieldtype": "Attach",
+   "label": "A drawing showing the locatlity plan, marginal open spaces (MOS)",
+   "mandatory_depends_on": "eval:doc.from_legacy == 0"
+  },
+  {
+   "fieldname": "attach_two",
+   "fieldtype": "Attach",
+   "label": "Complete specification and drawing showing dimension of outdoor media device, if applicable",
+   "mandatory_depends_on": "eval:doc.from_legacy == 0"
+  },
+  {
+   "fieldname": "attach_three",
+   "fieldtype": "Attach",
+   "label": "Design and structure certified by a structural engineer, if applicable",
+   "mandatory_depends_on": "eval:doc.from_legacy == 0"
+  },
+  {
+   "fieldname": "attach_four",
+   "fieldtype": "Attach",
+   "label": "Approved building plan approved by competent authority, if applicable",
+   "mandatory_depends_on": "eval:doc.from_legacy == 0"
+  },
+  {
+   "fieldname": "attach_five",
+   "fieldtype": "Attach",
+   "label": "Any other updated information in the application form (Form-III) as required by the competent authority",
+   "mandatory_depends_on": "eval:doc.from_legacy == 0"
+  },
+  {
+   "fieldname": "attach_six",
+   "fieldtype": "Attach",
+   "label": "Self-certification confirming the property is not in any prohibited zone for the purpose of advertisement",
+   "mandatory_depends_on": "eval:doc.from_legacy == 0"
+  },
+  {
+   "fieldname": "column_break_vogd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "applicant_name",
+   "fieldname": "section_break_kwal",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_bggu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ctai",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_rrwv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_leya",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "preview",
+   "fieldtype": "Button",
+   "label": "Preview"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "fetch_processing_fee_data",
+   "fieldtype": "Button",
+   "label": "Fetch Processing Fee Data"
+  },
+  {
+   "fieldname": "approval_status_section",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Approval Status"
+  },
+  {
+   "fieldname": "table_kkmy",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "options": "Hoarding Workflow Status"
+  },
+  {
+   "fieldname": "section_break_sora",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "demand_date",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Demand Date"
+  },
+  {
+   "fieldname": "column_break_jdbc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_collected_date",
+   "fieldtype": "Date",
+   "hidden": 1,
+   "label": "Payment Collected Date"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Final Approved By"
+  },
+  {
+   "fieldname": "section_break_emcl",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "cash",
+   "fieldtype": "Check",
+   "label": "Cash",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jrmw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "cheque_act",
+   "fieldtype": "Check",
+   "label": "Cheque",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_wdch",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "upi",
+   "fieldtype": "Check",
+   "label": "UPI",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_eelh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "pos",
+   "fieldtype": "Check",
+   "label": "POS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_ejzl",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "cheque_issue_date",
+   "fieldtype": "Date",
+   "label": "Cheque Issue date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pos_reference_number",
+   "fieldtype": "Data",
+   "label": "POS Reference Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "epay_transaction_number",
+   "fieldtype": "Data",
+   "label": "Epay Transaction Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cheque_status",
+   "fieldtype": "Data",
+   "label": "Cheque Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_lvxo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cheque_number",
+   "fieldtype": "Data",
+   "label": "Cheque Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "edc_bank_name",
+   "fieldtype": "Data",
+   "label": "EDC Bank Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "epay_bank_name",
+   "fieldtype": "Data",
+   "label": "Epay Bank Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "enp_payment_gateway",
+   "fieldtype": "Link",
+   "label": "ENP Payment Gateway",
+   "options": "ENP Payment Gateway",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_nlwb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "account_holder_name",
+   "fieldtype": "Data",
+   "label": "Account Holder Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bank_card_name",
+   "fieldtype": "Data",
+   "label": "Bank Card Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "epay_mobile_number",
+   "fieldtype": "Data",
+   "label": "Epay Mobile Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "epay_bank_date",
+   "fieldtype": "Date",
+   "label": "Epay Bank Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_sple",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "card_last_four_digits",
+   "fieldtype": "Data",
+   "label": "Card Last Four Digits",
+   "read_only": 1
+  },
+  {
+   "fieldname": "organization_name",
+   "fieldtype": "Data",
+   "label": "Organization Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "mode_of_collection",
+   "fieldtype": "Select",
+   "label": "Mode of Collection",
+   "options": "ULB\nCitizen Web\nCitizen Mobile\nPOS",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "digital_signature",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Digital Signature"
+  },
+  {
+   "fieldname": "remarks_site_inspection",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "Remarks Site Inspection"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hoarding_license_id",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Hoarding License ID",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "from_legacy",
+   "fieldtype": "Check",
+   "label": "From Legacy",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-07 11:57:15.253960",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Application For Hoarding Registration",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License HOD",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Inspector",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

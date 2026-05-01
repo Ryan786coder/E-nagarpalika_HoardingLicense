@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Trade License Certificate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet"> -->
+  <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #fff;
+        font-family: "Inter", sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      @page {
+        size: A4;
+        margin: 5mm; /* Reduced margin for print */
+      }
+
+      .page-container {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        background: url("{{ borderimage }}") no-repeat center center;
+        background-size: 100% 100%;
+        margin: 0;
+        padding: 10mm; /* Add spacing between border and content */
+        overflow: hidden;
+        border: none;
+      }
+
+      .certificate-bg {
+        border: 0px;
+        position: absolute;
+        top: 0; 
+        left: 0;
+        width: 80%; 
+        height: 80%;
+        background-image: url("{{ state_blurred_logo }}");
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: 100%;
+        background-origin: content-box;
+        opacity: 0.14;
+        z-index: -1;
+        filter: blur(0.2px);
+        padding: 0;
+        margin-top: 14rem;
+        margin-left: 5rem;
+        overflow: hidden;
+      }
+
+      .certificate-bg-aggressive {
+        border: 0px;
+        position: absolute;
+        top: 0; 
+        left: 0;
+        width: 50%; 
+        height: 50%;
+        background-image: url("{{ state_blurred_logo }}");
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: 130%;
+        background-origin: content-box;
+        opacity: 0.14;
+        z-index: -1;
+        filter: blur(0.2px);
+        padding: 0;
+        margin-top: 22rem;
+        margin-left: 11rem;
+        overflow: hidden;
+      }
+
+      /* If the camera logo PNG itself has borders, this alternative approach clips them */
+      .certificate-bg-alternative {
+        border: 0px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80%; /* Adjust to crop borders */
+        height: 80%; /* Adjust to crop borders */
+        background-image: url("{{ state_blurred_logo }}");
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: 120%; /* Zoom in to crop borders */
+        opacity: 0.14;
+        z-index: -1;
+        filter: blur(0.2px);
+        overflow: hidden; /* Clips anything outside */
+      }
+
+      @media print {
+        .certificate-bg,
+        .certificate-bg-alternative {
+          opacity: 0.17;
+        }
+      }
+
+      .certificate {
+        background: transparent;
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .page-container.single-page {
+        page-break-after: auto;
+      }
+
+      .page-container:last-child {
+        page-break-after: auto;
+      }
+
+      .certificate-content {
+        position: relative;
+        z-index: -1;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+
+      .single-page .certificate {
+        min-height: auto;
+      }
+
+      .certificate-header {
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .certificate-header img {
+        width: 60px;
+        height: 60px;
+      }
+
+      .certificate-header h2 {
+        margin: 5px 0;
+        font-size: 18px;
+      }
+
+      .certificate-header p {
+        font-size: 12px;
+        margin: 2px 0;
+      }
+
+      .certificate-table,
+      .certificate-table-top,
+      .certificate-table-item {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .certificate-table {
+        margin-top: 10px;
+      }
+
+      .certificate-table th,
+      .certificate-table td {
+        padding: 4px;
+        text-align: left;
+        font-size: 12px;
+      }
+
+      .certificate-table-top {
+        margin-top: 5px;
+        background-color: #F2F3F4;
+        border-top: 1px solid #000;
+        border-bottom: 1px solid #000;
+      }
+
+      .certificate-table-top th,
+      .certificate-table-top td {
+        text-align: center;
+        font-size: 12px;
+        background-color: rgb(231, 231, 231);
+        padding: 4px 2px;
+      }
+
+      .certificate-table-item {
+        margin-top: 10px;
+      }
+
+      .certificate-table-item th {
+        background-color: #fff;
+        border-top: 2px solid black;
+        border-bottom: 2px solid black;
+        padding: 6px;
+        text-align: left;
+        font-size: 12px;
+        color: #000;
+      }
+
+      .certificate-table-item td {
+        border-bottom: 1px solid black;
+        padding: 6px;
+        font-size: 12px;
+      }
+
+      .sign-box {
+        width: 150px;
+        height: 100px;
+        border: 1px solid #000;
+        background-color: #f9f9f9;
+        margin-left: 75px;
+        font-size: 14px;
+        color: #333;
+      }
+
+      .notes {
+        font-size: 8px;
+        margin-top: 15px;
+      }
+
+      .notes ol {
+        padding-left: 20px;
+        margin: 5px 0;
+      }
+
+      .footer {
+        width: 100%;
+        overflow: hidden;
+        margin-top: auto;
+        margin-bottom: 10px;
+        padding-top: 20px;
+      }
+
+      .qr-code {
+        float: left;
+        width: 45%;
+        margin-top: 30px;
+      }
+
+      .qr-code img {
+        height: 80px;
+        width: 80px;
+      }
+
+      .footer-text {
+        float: right;
+        width: 50%;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 12px;
+      }
+
+      .font-heading {
+        font-weight: 600;
+        font-size: 13px;
+      }
+
+      .font-value {
+        font-weight: 400;
+        font-size: 13px;
+      }
+
+      .bottom-text {
+        margin-top: 0px;
+      }
+
+      .second-page-content {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .table-container {
+        flex-grow: 1;
+      }
+
+      .bottom-footer {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        left: 7px;
+      }
+
+      @media (max-width: 700px) {
+        .page-container {
+          padding: 30px;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .page-container {
+          padding: 20px;
+        }
+
+        .certificate {
+          padding: 10px;
+        }
+      }
+
+      @media print {
+        body {
+          padding: 0;
+          margin: 0;
+        }
+
+        .page-container {
+          width: 100%;
+          height: 100%;
+          padding: 8mm; /* Keep spacing for print */
+          margin: 0;
+          border: none;
+          border-radius: 0;
+          background-size: 100% 100%;
+        }
+
+        .certificate {
+          border-radius: 0;
+        }
+      }
+  </style>
+
+
+</head>
+
+<body>
+<div class="page-container">
+
+  <div class="certificate-bg"></div>
+
+  <div class="certificate-content">
+    <div class="certificate">
+      <div class="certificate-header">
+        <img src="{{ logo_photo }}" alt="State Logo"
+            style="height: 65px; width: 60px; border: 0px solid #ffffff; z-index: 5;" />
+        <p style="margin-bottom: -2px;">प्रारूप क्रमांक ०१ ज्ञापन का प्रोफार्मा में नियम ७ (१)(क)देखिये</p>
+        <h1>
+          <span style="font-family: serif; font-weight: lighter; font-size: 18px;">Government of Madhya Pradesh</span>
+          <span style="font-size: 18px; font-weight: bold;"> / मध्य प्रदेश शासन, भारत</span>
+        </h1>
+        <h4 style="font-family: serif; font-weight: 600; font-size: 10px; margin-top: 6px;">DEPARTMENT OF PLANNING, ECONOMICS & STATISTICS</h4>
+        <p style="font-weight: bolder; font-size: 12px; margin-top: 6px;">योजना, आर्थिक एवं सांख्यिकी विभाग</p>
+        <h4><span style="font-family: serif; font-weight: normal;">Marriage Certificate</span> / विवाह प्रमाण-पत्र</h4>
+      </div>
+
+      <hr>
+
+      <div style="background-color: #f2f3f4; padding: 8px 12px; text-align: center; font-size: 12px; line-height: 1.5; margin: 2px 0;">
+        <p style="margin: 4px 0; font-weight:200;">
+          ( M.P. COMPULSORY REGISTRATION OF MARRIAGE RULE 2008, 10(2) )<br>
+          ( म.प्र. विवाह का अनिवार्य पंजीकरण नियम 2008, नियम 10 (2) )
+        </p>
+        <p style="margin: 4px 0; font-weight:100; font-size: 8.5px;">
+          THIS IS TO CERTIFY THAT THE FOLLOWING INFORMATION HAS BEEN TAKEN FROM THE ORIGINAL RECORDS OF MARRIAGE WHICH<br>
+          IS REGISTERED IN MUNICIPALITY {{ ulb_full_name }} OF STATE MADHYA PRADESH, INDIA.
+        </p>
+        <p style="margin: 4px 0; font-size: 9px;">
+          यह प्रमाणित किया जाता है कि निम्नलिखित सूचना विवाह के मूल लेख से ली गई है, जो कि (स्थानीय क्षेत्र) {{ ulb_name_in_hindi }}, राज्य मध्यप्रदेश (भारत) के रजिस्टर में उल्लिखित है
+        </p>
+      </div>
+      <hr>
+
+      <table style="width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 10px;">
+        <tr>
+          <th style="width: 45%; text-align: left; padding: 4px; vertical-align: top; font-weight: normal; word-wrap: break-word;">
+            Reg No./<br>पंजीकरण संख्या :
+          </th>
+          <td style="width: 40%; padding: 4px; vertical-align: top;">{{ reg_no }}</td>
+          <td rowspan="3" style="width: 20%; padding: 0; margin: 0;">
+            <img src="{{ groom_photo }}" 
+                style="width: 100px; height: 100px; object-fit: cover; border: 1px solid #000;">
+          </td>
+          <td rowspan="3" style="width: 20%; padding: 0; margin: 0;">
+            <div style="display: flex; gap: 10px; justify-content: center; align-items: center;">
+              <img src="{{ bride_photo }}" 
+                  style="width: 100px; height: 100px; object-fit: cover; border: 1px solid #000;">
+            </div>
+          </td>
+
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal; word-wrap: break-word;">
+            Application No./<br>आवेदक क्र.:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ application_id }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; width: 20px; vertical-align: top; font-weight: normal; word-wrap: break-word;">
+            Marriage Certificate Issued Date/<br>विवाह प्रमाण पत्र जारी करने की तिथि:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ issued_date }}</td>
+        </tr>
+      </table>
+
+      <hr>
+
+      <table style="width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 10px;">
+        <tr>
+          <th style="width: 25%; text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Groom Name /<br>वर का नाम:
+          </th>
+          <td style="width: 25%; padding: 4px; vertical-align: top;">{{ groom_name }}</td>
+          <th style="width: 25%; text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Bride Name /<br>वधू का नाम:
+          </th>
+          <td style="width: 25%; padding: 4px; vertical-align: top;">{{ bride_name }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Age Of Groom /<br>वर की उम्र:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ groom_age }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Age Of Bride /<br>वधू की उम्र:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ bride_age }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Father's Name Of Groom /<br>वर के पिता का नाम:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ groom_father_name }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Father's Name Of Bride /<br>वधू के पिता का नाम:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ bride_father_name }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Mother's Name Of Groom /<br>वर की माता का नाम:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ groom_mother_name }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Mother's Name Of Bride /<br>वधू की माता का नाम:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ bride_mother_name }}</td>
+        </tr>
+        <tr>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Permanent Address Groom /<br>वर का स्थायी पता:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ groom_address }}</td>
+          <th style="text-align: left; padding: 4px; vertical-align: top; font-weight: normal;">
+            Permanent Address Bride /<br>वधू का स्थायी पता:
+          </th>
+          <td style="padding: 4px; vertical-align: top;">{{ bride_address }}</td>
+        </tr>
+      </table>
+
+      <hr>
+
+      <div style="width: 100%; margin-top: 15px; font-size: 10px;">
+
+        <p style="text-align: center; margin: 4px 0;">
+          The Couple tied the knot on date {{ date_of_marriage}} at {{ venue}}
+        </p>
+        <p style="text-align: center; margin: 4px 0;">
+          इनका विवाह संस्कार तिथि {{ date_of_marriage}} विवाह स्थल {{ venue }} में सम्पन्न हुआ
+        </p>
+
+        <table style="width: 100%; margin-top: 12px; border-collapse: collapse;">
+          <tr>
+            <!-- QR box (centered inside left cell) -->
+            <td style="width: 50%; vertical-align: middle; text-align: left; padding-left: 20px;">
+              <div style="
+                  width: 90px;
+                  height: 90px;
+                  display: inline-block;">
+                <img src="{{ qr_code }}" alt="QR Code" style="width: 100%; height: 100%; object-fit: contain;">
+              </div>
+            </td>
+
+
+            <!-- Signature box -->
+            <td style="width: 50%; text-align: right; vertical-align: top; padding-right: 30px;">
+              <div style="width: 120px; height: 100px; display: inline-block; padding: 6px; box-sizing: border-box;">
+                <table style="width: 100%; font-size: 10px; border-collapse: collapse;">
+                  </tr>
+                </table>
+              </div>
+                <p style="font-weight: 600; font-size: 14px; margin: 0 0 4px; text-align: center; padding-left: 150px;">E-sign</p>
+            </td>
+          </tr>
+        </table>
+
+
+        <p style="margin: 6px 0; margin-top: 20px; font-size: 9.2px; font-weight: bold; text-align: center;">
+          THIS IS A COMPUTER GENERATED CERTIFICATE. THIS CERTIFICATE IS A VALID LEGAL DOCUMENT FOR ALL OFFICIAL PURPOSE
+        </p>
+        <p style="margin: 4px 0; text-align: center;">
+          "यह केवल कंप्यूटर द्वारा जारी किया गया प्रमाण पत्र है, जो सभी शासकीय कार्यों हेतु मान्य दस्तावेज़ है"
+        </p>
+        <p style="margin: 4px 0; font-weight: bold; text-align: center;">
+          “ENSURE REGISTRATION OF EVERY MARRIAGE”/“प्रत्येक विवाह का पंजीकरण सुनिश्चित करें”
+        </p>
+        <p style="margin: 4px 0; text-align: center;">
+          THE AUTHENTICITY OF THE CERTIFICATE CAN BE VERIFIED FROM THE WEBSITE www.enagarapalika.mp.gov.in
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+</html>

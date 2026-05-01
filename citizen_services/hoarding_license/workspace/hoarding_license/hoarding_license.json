@@ -1,0 +1,203 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"onKPCzJezl\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Hoarding License</span>\",\"col\":12}},{\"id\":\"t9d5xazaM0\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Hoarding Company Count Card\",\"col\":6}},{\"id\":\"Z1VFoO9QkY\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Hoarding Status Count Card\",\"col\":6}},{\"id\":\"pt-JhAiLe_\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Hoarding Action List\",\"col\":12}},{\"id\":\"zBt78l3sUH\",\"type\":\"card\",\"data\":{\"card_name\":\"Cash Desk\",\"col\":4}},{\"id\":\"qhJmcdzhDT\",\"type\":\"card\",\"data\":{\"card_name\":\"Receipt and Certificate\",\"col\":4}},{\"id\":\"0q5EwzUjeW\",\"type\":\"card\",\"data\":{\"card_name\":\"Registration & Work\",\"col\":4}},{\"id\":\"7dUNl2XSOQ\",\"type\":\"card\",\"data\":{\"card_name\":\"MIS Report\",\"col\":4}}]",
+ "creation": "2025-10-15 13:29:58.736797",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Hoarding Company Count Card",
+   "label": "Hoarding Company Count Card"
+  },
+  {
+   "custom_block_name": "Hoarding Action List",
+   "label": "Hoarding Action List"
+  },
+  {
+   "custom_block_name": "Hoarding Status Count Card",
+   "label": "Hoarding Status Count Card"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Hoarding License",
+ "links": [
+  {
+   "card_icon": "add_notes",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Desk",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#169439",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cashdesk",
+   "link_count": 0,
+   "link_to": "hoarding-cashdesk",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "lab_profile",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Receipt and Certificate",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#C64ABA",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Duplicate Receipt",
+   "link_count": 0,
+   "link_to": "hoarding-duplicate-r",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Download Certificate",
+   "link_count": 0,
+   "link_to": "hoarding-certificate",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "recommend_green",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "MIS Report",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#761ACB",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection Report",
+   "link_count": 0,
+   "link_to": "hoarding-collection-",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "card_icon": "select_check_box",
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registration & Work",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "title_color": "#ABA632",
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hoarding Company Registration ",
+   "link_count": 0,
+   "link_to": "hoarding-co-applicat",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hoarding Registration",
+   "link_count": 0,
+   "link_to": "hoarding-application",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Action Item",
+   "link_count": 0,
+   "link_to": "hoarding-license-action-item",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Digital Signature",
+   "link_count": 0,
+   "link_to": "hoard-generate-certi",
+   "link_type": "Page",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-02-26 17:17:58.288026",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding License",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Hoarding License Clerk"
+  },
+  {
+   "role": "Hoarding License HOD"
+  },
+  {
+   "role": "Hoarding License Inspector"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 74.0,
+ "shortcuts": [],
+ "title": "Hoarding License"
+}

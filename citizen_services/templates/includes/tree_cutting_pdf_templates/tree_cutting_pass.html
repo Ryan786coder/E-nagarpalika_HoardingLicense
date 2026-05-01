@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Tree Transit Pass</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+    @page {
+        size: A4;
+        margin: 1cm;
+    }
+    
+    body {
+        font-family: Devanagari, "Noto Sans Devanagari", "Arial Unicode MS", sans-serif;
+        font-size: 13px;
+        color: #000;
+        line-height: 1.5;
+    }
+     .header {
+            position: relative;
+            padding: 8px 0;
+            margin-bottom: 5px; /* reduce from 12px to 5px */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    .header-left {
+        position: absolute;
+        left: 0;
+        transform: none;
+        top: -8px;
+        width: 80px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .header-left img {
+        display: block;
+        width: 80px;
+        height: auto;
+        max-height: 80px;
+        margin: 0 auto;
+    }
+    .header-title {
+        text-align: center;
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+    .sub-title {
+        text-align: center;
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 10px;
+    }
+    td, th {
+        padding: 4px 6px;
+        border: 1px solid #444;
+        vertical-align: top;
+    }
+    .no-border td, .no-border th {
+        border: none !important;
+    }
+    .bold {
+        font-weight: bold;
+    }
+    .section-title {
+        background-color: #f1f1f1;
+        font-weight: bold;
+        padding: 4px 6px;
+    }
+     .sign-section {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .sign-table td {
+        border: none;
+        padding-top: 15px;
+    }
+
+    .footer-note {
+        font-size: 10px;
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .digitally-signed {
+        font-size: 11px;
+        color: #333;
+    }
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #fff;
+        font-family: "Inter", sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      @page {
+        size: A4;
+        margin: 5mm; /* Reduced margin for print */
+      }
+
+      .page-container {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        background: url("{{ borderimage }}") no-repeat center center;
+        background-size: 100% 100%;
+        margin: 0;
+        padding: 10mm; /* Add spacing between border and content */
+        overflow: hidden;
+        border: none;
+      }
+
+      .certificate {
+        background: transparent;
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .page-container.single-page {
+        page-break-after: auto;
+      }
+
+      .page-container:last-child {
+        page-break-after: auto;
+      }
+
+      .certificate-content {
+        position: relative;
+        z-index: -1;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+
+      .single-page .certificate {
+        min-height: auto;
+      }
+
+      .certificate-header {
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .certificate-header img {
+        width: 60px;
+        height: 60px;
+      }
+
+      .certificate-header h2 {
+        margin: 5px 0;
+        font-size: 18px;
+      }
+
+      .certificate-header p {
+        font-size: 12px;
+        margin: 2px 0;
+      }
+
+      .certificate-table,
+      .certificate-table-top,
+      .certificate-table-item {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .certificate-table {
+        margin-top: 10px;
+      }
+
+      .certificate-table th,
+      .certificate-table td {
+        padding: 4px;
+        text-align: left;
+        font-size: 12px;
+      }
+
+      .certificate-table-top {
+        margin-top: 5px;
+        background-color: #F2F3F4;
+        border-top: 1px solid #000;
+        border-bottom: 1px solid #000;
+      }
+
+      .certificate-table-top th,
+      .certificate-table-top td {
+        text-align: center;
+        font-size: 12px;
+        background-color: rgb(231, 231, 231);
+        padding: 4px 2px;
+      }
+
+      .certificate-table-item {
+        margin-top: 10px;
+      }
+
+      .certificate-table-item th {
+        background-color: #fff;
+        border-top: 2px solid black;
+        border-bottom: 2px solid black;
+        padding: 6px;
+        text-align: left;
+        font-size: 12px;
+        color: #000;
+      }
+
+      .certificate-table-item td {
+        border-bottom: 1px solid black;
+        padding: 6px;
+        font-size: 12px;
+      }
+
+      .sign-box {
+        width: 150px;
+        height: 100px;
+        border: 1px solid #000;
+        background-color: #f9f9f9;
+        margin-left: 75px;
+        font-size: 14px;
+        color: #333;
+      }
+
+      .notes {
+        font-size: 8px;
+        margin-top: 15px;
+      }
+
+      .notes ol {
+        padding-left: 20px;
+        margin: 5px 0;
+      }
+
+      .footer {
+        width: 100%;
+        overflow: hidden;
+        margin-top: auto;
+        margin-bottom: 10px;
+        padding-top: 20px;
+      }
+
+      .qr-code {
+        float: left;
+        width: 45%;
+        margin-top: 30px;
+      }
+
+      .qr-code img {
+        height: 80px;
+        width: 80px;
+      }
+
+      .footer-text {
+        float: right;
+        width: 50%;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 12px;
+      }
+
+      .font-heading {
+        font-weight: 600;
+        font-size: 13px;
+      }
+
+      .font-value {
+        font-weight: 400;
+        font-size: 13px;
+      }
+
+      .bottom-text {
+        margin-top: 0px;
+      }
+
+      .second-page-content {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .table-container {
+        flex-grow: 1;
+      }
+
+      .bottom-footer {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        left: 7px;
+      }
+
+      @media (max-width: 700px) {
+        .page-container {
+          padding: 30px;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .page-container {
+          padding: 20px;
+        }
+
+        .certificate {
+          padding: 10px;
+        }
+      }
+
+      @media print {
+        body {
+          padding: 0;
+          margin: 0;
+        }
+
+        .page-container {
+          width: 100%;
+          height: 100%;
+          padding: 8mm; /* Keep spacing for print */
+          margin: 0;
+          border: none;
+          border-radius: 0;
+          background-size: 100% 100%;
+        }
+
+        .certificate {
+          border-radius: 0;
+        }
+      }
+</style>
+</head>
+
+<body>
+    <div class="page-container">
+    <div class="certificate-content">
+        <div class="certificate">
+    <div class="certificate-header">
+        <img src="{{ logo_photo }}" alt="State Logo"
+            style="height: 65px; width: 60px; border: 0px solid #ffffff; z-index: 5;" />
+    </div>
+<div class="header-title">
+    म. प्र. शासन <br>
+    Government of Madhya Pradesh
+</div>
+
+<div class="sub-title bold">
+    वनोपज अभिवहन पास<br>
+    (Under Rule 6(2) of M.P. Abhivahan (Vanopaj) Rules, 2000)
+</div>
+
+<table class="no-border">
+    <tr>
+        <td>टिप्पणी - आवेदक प्रति</td>
+    </tr>
+    <tr>
+        <td><b>पुस्तक क्र. / Book No. :</b> {{application_id or ''}}</td>
+    </tr>
+</table>
+
+<h4 class="section-title">१. वनोपज के भंडारण का स्थान / Storage Location</h4>
+<table>
+    <tr>
+        <td><b>(क) पता / Address :</b></td><td> {{ doc.transplant_address or "" }}</td>
+    </tr>
+    <tr>
+        <td><b>(ख) वार्ड नं. / Ward No. :</b></td><td> {{ doc.transplant_ward or "" }}</td>
+    </tr>
+    <tr>
+        <td><b>(ग) जोन नं. / Zone No. :</b></td><td> {{ doc.transplant_zone or "" }}</td>
+    </tr>
+</table>
+
+<h4 class="section-title">२. वनोपज के स्वामी का नाम एवं पता / Owner Details</h4>
+<table>
+    <tr>
+        <td colspan="3">{{ doc.concatenation_name or "" }}</td>
+    </tr>
+    <tr>
+        <td colspan="2">{{ doc.address or "" }}</td>
+        <td><b>Mobile:</b> {{ doc.mobile_number or "" }}</td>
+    </tr>
+</table>
+
+<h4 class="section-title">४. जहाँ वनोपज का अभिवहन किया जाना है / Destination</h4>
+<table>
+    <tr>
+        <td><b>(क) पता / Address :</b></td><td> {{ doc.transported_address or "" }}</td>
+    </tr>
+    <tr>
+        <td><b>(ख) वार्ड नं. / Ward :</b></td><td> {{ doc.transported_ward or "" }}</td>
+    </tr>
+    <tr>
+        <td><b>(ग) जोन नं. / Zone :</b></td><td> {{ doc.transported_zone or "" }}</td>
+    </tr>
+</table>
+
+<h4 class="section-title">५. मार्ग / Route :</h4>
+<p style="margin-left:10px;">{{ doc.transplant_ward or "" }} to {{doc.transported_ward or ""}}</p>
+
+<h4 class="section-title">६. नाका (Barrier) :</h4>
+<p style="margin-left:10px;"></p>
+
+<h4 class="section-title">७. पास के अवसान की तिथि एवं समय / Valid Till :</h4>
+<p style="margin-left:10px;">
+    {{ frappe.utils.format_date(doc.proposed_date_of_transport, "dd-MM-yyyy") if doc.proposed_date_of_transport else "" }}
+</p>
+
+<h4 class="section-title">८. वाहन का प्रकार / Vehicle Details :</h4>
+<table>
+    <tr>
+        <td><b>प्रकार / Type :</b></td><td> {{ doc.type_of_vehicle or "" }}</td>
+        <td><b>रजिस्ट्रेशन नं. / Registration No. :</b></td><td> {{ doc.registration_no or "" }}</td>
+        <td><b>मेक / Make :</b></td><td> {{ doc.makemodel or "" }}</td>
+    </tr>
+</table>
+
+<h4 class="section-title">९. ट्रिप की संख्या / Trip Count :</h4>
+<p style="margin-left:10px;">{{ doc.no_of_trip_required or "1 of 1" }}</p>
+
+<h4 class="section-title">१०. वनोपज की मात्रा एवं विवरण / Timber Details</h4>
+<table>
+    <thead>
+        <tr>
+            <th>Sr.</th>
+            <th>Species</th>
+            <th>Length (m)</th>
+            <th>Girth (m)</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in timber_details %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ row.species or "" }}</td>
+            <td>{{ row.length or 0 }}</td>
+            <td>{{ row.girth or 0 }}</td>
+        </tr>
+        {% endfor %}
+        {% if not timber_details %}
+        <tr><td colspan="4" style="text-align:center;">No timber details available</td></tr>
+        {% endif %}
+    </tbody>
+</table>
+
+<h4 class="section-title">ईंधन लकड़ी का विवरण / Fuel Wood Details</h4>
+<table>
+    <thead>
+        <tr>
+            <th>Sr.</th>
+            <th>Species</th>
+            <th>Weight (qtl)</th>
+            <th>Volume (m³)</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in wood_details %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ row.species or "" }}</td>
+            <td>{{ row.width or 0 }}</td>
+            <td>{{ row.volume or 0 }}</td>
+        </tr>
+        {% endfor %}
+        {% if not wood_details %}
+        <tr><td colspan="4" style="text-align:center;">No fuel wood details available</td></tr>
+        {% endif %}
+    </tbody>
+</table>
+
+<h4 class="section-title">वनोपज अभिवहन की शर्तें / Conditions</h4>
+<ol style="margin-left:20px;">
+    <li>यह अनुज्ञा नगरीय निकाय की सीमा के अंतर्गत ही वैध है।</li>
+    <li>किसी अभिवहन पास में मार्ग और कालावधि के विषय को छोड़कर मुद्रित या लिखित किसी बात मे कोई परिवर्तन नहीं किया जाएगा।</li>
+    <li>यह अभिवहन पास एक ट्रिप के लिये ही वैध रहेगा।</li>
+    <li>वनोपज को सूर्यास्त के पश्चात तथा सूर्योदय के पहले अभिवहन नहीं किया जाएगा।</li>
+    <li>काष्ठ पर दर्ज अभिवहन चिह्न मिटाया, परिवर्तित या संशोधित नहीं किया जायेगा।</li>
+    <li>अभिवहन के दौरान वाहन का निरीक्षण वन पुलिस या निकाय अधिकारियों द्वारा किसी भी स्थान पर किया जा सकेगा।</li>
+    <li>प्रत्येक वनोपज मार्ग पर जांच हेतु प्रस्तुत की जाएगी।</li>
+    <li>यह पास मध्य प्रदेश अभिवहन (वनोपज) नियम, २००० के अंतर्गत जारी किया गया है।</li>
+</ol>
+
+<br>
+<table class="no-border" style="padding-top: 20px;">
+    <tr>
+        <td style="width:50%;">
+            <b>स्थान / Place :</b> {{ doc.ulb_name or "" }}<br>
+            <b>जारी करने की तिथि / Issue Date :</b> {{ frappe.utils.format_date(frappe.utils.now_datetime(), "dd-MM-yyyy") }}
+<br>
+            <b>समय / Time :</b> {{ frappe.utils.format_time(frappe.utils.now_datetime(), "HH:mm:ss") }}
+        </td>
+        <td style="width: 50%; text-align: right; vertical-align: top; padding-right: 30px;">
+            <div style="width: 120px; height: 100px; display: inline-block; padding: 6px; box-sizing: border-box;">
+            <table style="width: 100%; font-size: 10px; border-collapse: collapse;">
+                </tr>
+            </table>
+            </div>
+            <p style="font-weight: 600; font-size: 14px; margin: 0 0 4px; text-align: center; padding-left: 150px;">E-sign</p>
+        </td>
+    </tr>
+</table>
+</div></div>
+</body>
+</html>

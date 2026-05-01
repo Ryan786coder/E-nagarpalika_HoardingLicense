@@ -1,0 +1,152 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-24 13:31:28.820741",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "typology",
+  "typology_name",
+  "hoarding_type",
+  "type_name",
+  "sub_type",
+  "sub_type_name",
+  "height",
+  "width",
+  "area",
+  "number_of_omds",
+  "amount_per_omd",
+  "processing_fees",
+  "license_fee",
+  "total_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "typology",
+   "fieldtype": "Link",
+   "label": "Typology ID",
+   "options": "Typology",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "typology.typology_name",
+   "fieldname": "typology_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Typology",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hoarding_type",
+   "fieldtype": "Link",
+   "label": "Type ID",
+   "options": "Hoarding Type",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fetch_from": "hoarding_type.hoarding_type_name",
+   "fieldname": "type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sub_type",
+   "fieldtype": "Link",
+   "label": "Sub Type ID",
+   "options": "Hoarding Sub Type",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "columns": 1,
+   "fetch_from": "sub_type.sub_type_name",
+   "fieldname": "sub_type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Sub Type",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Height (m)",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "width",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Width (m)",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "area",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Area (Sq.m)",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "number_of_omds",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "No. of OMDs",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "amount_per_omd",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amt. per OMD",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Amount",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "processing_fees",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Processing Fees",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "license_fee",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "License Fee",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-12-09 17:43:41.470357",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Processing Fee Section Details ReadOnly",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

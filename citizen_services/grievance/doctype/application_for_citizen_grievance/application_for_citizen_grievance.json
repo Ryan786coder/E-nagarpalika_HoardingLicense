@@ -1,0 +1,516 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-10-09 11:28:52.928151",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "application_datetime",
+  "column_break_aotv",
+  "naming_series",
+  "column_break_rzmc",
+  "column_break_hrve",
+  "complaint_information_section",
+  "column_break_yhjc",
+  "ulb_city_code",
+  "column_break_ehfn",
+  "column_break_bphx",
+  "section_break_zxjz",
+  "complaint_type",
+  "column_break_acdg",
+  "complaint_subtype",
+  "column_break_grjp",
+  "is_hindi",
+  "section_break_bxes",
+  "complaint_description",
+  "location_of_the_issue_section",
+  "house_flat_no",
+  "street_name",
+  "column_break_jbfc",
+  "building_house_name",
+  "area_locality",
+  "section_break_xwra",
+  "ward",
+  "column_break_slrc",
+  "zone",
+  "column_break_uuil",
+  "towncity",
+  "column_break_zvvz",
+  "pincode",
+  "section_break_lkcs",
+  "landmark",
+  "column_break_csac",
+  "remark1",
+  "complainant_information_section",
+  "first_name",
+  "mobile_number",
+  "telephone_office",
+  "column_break_nyue",
+  "middle_name",
+  "alternate_mobile_number",
+  "column_break_uatd",
+  "last_name",
+  "email_address",
+  "your_address_if_different_from_complaint_location_section",
+  "same_as_complaint_location",
+  "houseflat_no",
+  "street_name1",
+  "column_break_ofzf",
+  "check_psmc",
+  "buildinghouse_name",
+  "area_locality1",
+  "section_break_pwph",
+  "ward1",
+  "column_break_aekw",
+  "zone1",
+  "column_break_mmjx",
+  "towncity1",
+  "column_break_pmtj",
+  "pincode1",
+  "attachments_section",
+  "attach_smpn",
+  "column_break_fdhm",
+  "column_break_lmcm",
+  "column_break_hhad",
+  "section_break_cozf",
+  "remark",
+  "column_break_qtpi",
+  "completion_remark",
+  "section_break_vsel",
+  "log_details",
+  "section_break_hcgf",
+  "log_header"
+ ],
+ "fields": [
+  {
+   "fieldname": "application_datetime",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Application Date & Time"
+  },
+  {
+   "fieldname": "complaint_information_section",
+   "fieldtype": "Section Break",
+   "label": "Complaint Information"
+  },
+  {
+   "fieldname": "column_break_yhjc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb_city_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Select ULB/City",
+   "options": "ULB",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_ehfn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_bphx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Tell us where the problem is occurring .",
+   "fieldname": "location_of_the_issue_section",
+   "fieldtype": "Section Break",
+   "is_virtual": 1,
+   "label": "Location of the Issue"
+  },
+  {
+   "fieldname": "house_flat_no",
+   "fieldtype": "Data",
+   "label": "House/Flat No"
+  },
+  {
+   "fieldname": "column_break_jbfc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "building_house_name",
+   "fieldtype": "Data",
+   "label": "Building/House Name"
+  },
+  {
+   "fieldname": "street_name",
+   "fieldtype": "Data",
+   "label": "Street Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "area_locality",
+   "fieldtype": "Data",
+   "label": "Area Locality",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_xwra",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_slrc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_uuil",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pincode",
+   "fieldtype": "Data",
+   "label": "Pincode",
+   "length": 6,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_lkcs",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "landmark",
+   "fieldtype": "Data",
+   "label": "Landmark (if any)"
+  },
+  {
+   "fieldname": "column_break_csac",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark"
+  },
+  {
+   "description": "Provide your contact details so we can follow up if needed.",
+   "fieldname": "complainant_information_section",
+   "fieldtype": "Section Break",
+   "label": "Complainant Information"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "length": 10,
+   "reqd": 1
+  },
+  {
+   "fieldname": "telephone_office",
+   "fieldtype": "Data",
+   "label": "Telephone (Office) (optional)"
+  },
+  {
+   "fieldname": "column_break_nyue",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alternate_mobile_number",
+   "fieldtype": "Data",
+   "label": "Alternate Mobile Number",
+   "length": 10
+  },
+  {
+   "fieldname": "column_break_uatd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "description": "This is used for contact and verification purposes.",
+   "fieldname": "your_address_if_different_from_complaint_location_section",
+   "fieldtype": "Section Break",
+   "label": "Your Address (if different from complaint location)"
+  },
+  {
+   "default": "0",
+   "fieldname": "same_as_complaint_location",
+   "fieldtype": "Check",
+   "label": "Same as complaint location"
+  },
+  {
+   "fieldname": "houseflat_no",
+   "fieldtype": "Data",
+   "label": "House/Flat No"
+  },
+  {
+   "fieldname": "street_name1",
+   "fieldtype": "Data",
+   "label": "Street Name1",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ofzf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "check_psmc",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "buildinghouse_name",
+   "fieldtype": "Data",
+   "label": "Building/House Name"
+  },
+  {
+   "fieldname": "area_locality1",
+   "fieldtype": "Data",
+   "label": "Area Locality1",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_pwph",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ward1",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_aekw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "zone1",
+   "fieldtype": "Link",
+   "label": "Zone",
+   "options": "Zone",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_mmjx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pincode1",
+   "fieldtype": "Data",
+   "label": "Pincode",
+   "length": 6
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "attach_smpn",
+   "fieldtype": "Attach"
+  },
+  {
+   "fieldname": "column_break_fdhm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_lmcm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hhad",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "complaint_type",
+   "fieldtype": "Link",
+   "label": "Complaint Type",
+   "options": "Grievance Complaint Type",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "description": "Help us to understand Nature of your complaint",
+   "fieldname": "section_break_zxjz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_acdg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_grjp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_bxes",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Max 500 character ",
+   "fieldname": "complaint_description",
+   "fieldtype": "Small Text",
+   "label": "Complaint Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_aotv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_rzmc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_hrve",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "CG.-.YY.-.##########",
+   "fieldname": "naming_series",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Series"
+  },
+  {
+   "fieldname": "remark1",
+   "fieldtype": "Data",
+   "label": "Remark (if any)"
+  },
+  {
+   "fieldname": "section_break_cozf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_qtpi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "completion_remark",
+   "fieldtype": "Data",
+   "label": "Completion Remark"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name (Optional)"
+  },
+  {
+   "fieldname": "towncity",
+   "fieldtype": "Data",
+   "label": "Town/City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_pmtj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_zvvz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "towncity1",
+   "fieldtype": "Data",
+   "label": "Town/City",
+   "reqd": 1
+  },
+  {
+   "fieldname": "complaint_subtype",
+   "fieldtype": "Link",
+   "label": "Complaint Sub-Type",
+   "options": "Grievance Sub Type",
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_vsel",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "log_details",
+   "fieldtype": "Table",
+   "label": "Log Details",
+   "options": "Grievance logs Table"
+  },
+  {
+   "fieldname": "section_break_hcgf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "log_header",
+   "fieldtype": "Small Text",
+   "label": "Log Header"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_hindi",
+   "fieldtype": "Check",
+   "label": "Is Hindi"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-30 16:08:29.591649",
+ "modified_by": "Administrator",
+ "module": "Grievance",
+ "name": "Application for Citizen Grievance",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grievance Clerk",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grievance CMO",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

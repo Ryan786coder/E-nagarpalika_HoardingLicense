@@ -1,0 +1,127 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"C-RJuTpJSl\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Hoarding License Configuration</span>\",\"col\":12}},{\"id\":\"Ffdho0nUbN\",\"type\":\"card\",\"data\":{\"card_name\":\"Hoarding Company\",\"col\":4}},{\"id\":\"sRwVUguH1e\",\"type\":\"card\",\"data\":{\"card_name\":\"Hoarding License Registration\",\"col\":4}}]",
+ "creation": "2025-10-27 12:50:17.326903",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Hoarding License Configuration",
+ "links": [
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hoarding Company",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hoarding Company Registration Charges",
+   "link_count": 0,
+   "link_to": "Hoarding Company Registration Charges",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hoarding License Attachment Templates",
+   "link_count": 0,
+   "link_to": "Hoarding License Attachment Templates",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hoarding License Registration",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Card Break"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Typology",
+   "link_count": 0,
+   "link_to": "Typology",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Type",
+   "link_count": 0,
+   "link_to": "Hoarding Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sub Type",
+   "link_count": 0,
+   "link_to": "Hoarding Sub Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  },
+  {
+   "doctype_view": "",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "OMD Rate Config",
+   "link_count": 0,
+   "link_to": "OMD Rate Config",
+   "link_type": "DocType",
+   "onboard": 0,
+   "restrict_on_lok_adalat": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-12-18 22:19:37.658067",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding License Configuration",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 78.0,
+ "shortcuts": [],
+ "title": "Hoarding License Configuration"
+}

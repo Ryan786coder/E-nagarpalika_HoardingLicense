@@ -1,0 +1,210 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "HL-D-.{ulb}.-.#######",
+ "creation": "2025-10-22 17:38:07.513052",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "is_system_generated",
+  "posting_date",
+  "reference_no",
+  "column_break_aahn",
+  "demand_generation_method",
+  "demand_generation_reference_document",
+  "section_break_jwqo",
+  "license_number",
+  "application_number",
+  "month",
+  "assessment_year",
+  "amount",
+  "cleared",
+  "cleared_date",
+  "column_break_yhjs",
+  "ulb",
+  "ulb_name",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "is_system_generated",
+   "fieldtype": "Check",
+   "label": "Is System Generated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date",
+   "read_only": 1
+  },
+  {
+   "description": "Legacy Data Reference",
+   "fieldname": "reference_no",
+   "fieldtype": "Data",
+   "label": "Reference No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_aahn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "demand_generation_method",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Demand Generation Method",
+   "options": "Auto Generated\nCompany Registration Number\nCompany Application Number\nHoarding Application Number\nHoarding Registration Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "demand_generation_reference_document",
+   "fieldtype": "Data",
+   "label": "Demand Generation Reference Document",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "section_break_jwqo",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Registration Number",
+   "read_only": 1
+  },
+  {
+   "fieldname": "application_number",
+   "fieldtype": "Data",
+   "label": "Application Number",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_yhjs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ulb",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "ULB",
+   "options": "ULB",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fetch_from": "ulb.ulb_name",
+   "fieldname": "ulb_name",
+   "fieldtype": "Data",
+   "label": "ULB Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "assessment_year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assessment Year",
+   "options": "Fiscal Year",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "cleared",
+   "fieldtype": "Check",
+   "label": "Cleared",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cleared_date",
+   "fieldtype": "Datetime",
+   "label": "Cleared Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks",
+   "read_only": 1
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-25 13:40:12.021538",
+ "modified_by": "Administrator",
+ "module": "Hoarding License",
+ "name": "Hoarding Demand",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Clerk",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License HOD",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hoarding License Inspector",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

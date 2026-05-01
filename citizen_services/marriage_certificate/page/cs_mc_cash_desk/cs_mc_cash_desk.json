@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-07-11 12:33:36.909528",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-08-22 18:03:09.566858",
+ "modified_by": "Administrator",
+ "module": "Marriage Certificate",
+ "name": "cs-mc-cash-desk",
+ "owner": "Administrator",
+ "page_name": "cs-mc-cash-desk",
+ "roles": [
+  {
+   "role": "Marriage Clerk"
+  },
+  {
+   "role": "Marriage Registrar"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Cash Desk"
+}
